@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-11-28 13:57 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-11-28 21:34 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **42** strategy matches passed.
+Screened **75** companies · **27** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| PSIX | POWER SOLUTIONS INTERNATIONA | greenblatt | ✅ | 100% | 33.76 | 6.83 | 4.36 | 63.82 | 3.15 | 1.38 | 170,187 | — |
-| PSIX | POWER SOLUTIONS INTERNATIONA | piotroski | ✅ | 89% | 33.76 | 6.83 | 4.36 | 63.82 | 3.15 | 1.38 | 170,187 | — |
-| LPG | DORIAN LPG LTD. | lynch | ✅ | 100% | 45.83 | 10.09 | 1.71 | 17.00 | 2.67 | 0.64 | 165,150 | — |
-| LPG | DORIAN LPG LTD. | piotroski | ✅ | 89% | 45.83 | 10.09 | 1.71 | 17.00 | 2.67 | 0.64 | 165,150 | — |
-| SON | Sonoco Products Company | piotroski | ✅ | 89% | 49.09 | 4.87 | 1.35 | 27.75 | 1.05 | 2.08 | 330,775 | — |
-| SON | Sonoco Products Company | lynch | ✅ | 75% | 49.09 | 4.87 | 1.35 | 27.75 | 1.05 | 2.08 | 330,775 | — |
-| TOL | Toll Brothers, Inc. | lynch | ✅ | 100% | 155 | 11.46 | 1.86 | 16.28 | — | 0.75 | 265,612 | — |
-| TOL | Toll Brothers, Inc. | buffett | ✅ | 83% | 155 | 11.46 | 1.86 | 16.28 | — | 0.75 | 265,612 | — |
-| ESE | ESCO TECHNOLOGIES INC. | lynch | ✅ | 100% | 215 | 18.59 | 3.61 | 19.42 | 1.35 | 0.56 | 117,586 | — |
-| REX | REX AMERICAN RESOURCES CORPO | lynch | ✅ | 75% | 34.34 | 13.74 | 1.87 | 15.57 | 5.94 | — | 118,376 | — |
-| OTTR | OTTER TAIL CORPORATION | lynch | ✅ | 75% | 79.63 | 12.16 | 1.80 | 14.82 | 2.28 | — | 81,899 | — |
-| PATH | UiPath, Inc. | piotroski | ✅ | 89% | 12.65 | 24.33 | 3.31 | 13.56 | 2.48 | 0.53 | 11M | — |
-| WLDN | WILLDAN GROUP, INC. | piotroski | ✅ | 78% | 69.76 | 19.99 | 3.45 | 17.24 | 1.56 | 0.79 | 111,606 | — |
-| NJR | NEW JERSEY RESOURCES CORPORA | piotroski | ✅ | 89% | 56.38 | 15.57 | 2.19 | 14.04 | 0.73 | — | 281,642 | — |
-| NJR | NEW JERSEY RESOURCES CORPORA | lynch | ✅ | 75% | 56.38 | 15.57 | 2.19 | 14.04 | 0.73 | — | 281,642 | — |
-| WMG | Warner Music Group Corp. | piotroski | ✅ | 89% | 32.40 | — | — | 79.51 | 0.74 | 10.33 | 1M | — |
-| CVCO | CAVCO INDUSTRIES, INC. | piotroski | ✅ | 89% | 710 | 29.61 | 5.11 | 17.27 | 2.46 | 0.35 | 48,993 | — |
-| CVCO | CAVCO INDUSTRIES, INC. | buffett | ✅ | 83% | 710 | 29.61 | 5.11 | 17.27 | 2.46 | 0.35 | 48,993 | — |
-| CVCO | CAVCO INDUSTRIES, INC. | lynch | ✅ | 75% | 710 | 29.61 | 5.11 | 17.27 | 2.46 | 0.35 | 48,993 | — |
-| LMB | LIMBACH HOLDINGS, INC. | piotroski | ✅ | 78% | 55.33 | 17.13 | 3.42 | 19.97 | 1.44 | 0.95 | 40,679 | — |
-| LMB | LIMBACH HOLDINGS, INC. | lynch | ✅ | 75% | 55.33 | 17.13 | 3.42 | 19.97 | 1.44 | 0.95 | 40,679 | — |
-| FSS | FEDERAL SIGNAL CORPORATION | lynch | ✅ | 75% | 118 | 29.38 | 5.24 | 17.84 | 3.02 | 0.73 | 125,765 | — |
-| GPK | Graphic Packaging Holding Co | lynch | ✅ | 75% | 11.90 | 8.04 | 1.07 | 13.31 | 1.30 | — | 2M | — |
+| NBR | NABORS INDUSTRIES LTD | piotroski | ✅ | 78% | 77.00 | 4.43 | 1.88 | 48.52 | 1.56 | 5.67 | 116,727 | — |
+| ANNAW | AleAnna, Inc. | piotroski | ✅ | 78% | 0.21 | 5.26 | 0.15 | 4.91 | 1.93 | 0.73 | 50,258 | — |
+| HBANP | Huntington Bancshares Incorp | lynch | ✅ | 75% | 15.41 | 11.09 | 0.95 | 9.08 | — | 8.25 | 101,751 | — |
+| FICO | Fair Isaac Corp | piotroski | ✅ | 89% | 709 | 19.51 | — | -21.56 | 0.99 | -1.54 | 217,540 | — |
+| FICO | Fair Isaac Corp | lynch | ✅ | 75% | 709 | 19.51 | — | -21.56 | 0.99 | -1.54 | 217,540 | — |
 | JOE | The St. Joe Company | piotroski | ✅ | 89% | 66.25 | 33.29 | 5.01 | 15.09 | — | 0.97 | 95,620 | — |
-| TTEK | TETRA TECH, INC. | piotroski | ✅ | 78% | 37.88 | 22.41 | 5.23 | 23.40 | 1.26 | — | 1M | — |
-| HRB | H&R BLOCK INC | greenblatt | ✅ | 100% | 47.15 | 8.33 | 51.72 | 624 | 1.13 | 26.72 | 643,956 | — |
-| HRB | H&R BLOCK INC | piotroski | ✅ | 89% | 47.15 | 8.33 | 51.72 | 624 | 1.13 | 26.72 | 643,956 | — |
-| TRN | TRINITY INDUSTRIES INC | greenblatt | ✅ | 100% | 30.62 | 10.04 | 2.36 | 23.50 | — | 6.76 | 383,249 | — |
-| TRN | TRINITY INDUSTRIES INC | piotroski | ✅ | 78% | 30.62 | 10.04 | 2.36 | 23.50 | — | 6.76 | 383,249 | — |
-| SPSC | SPS COMMERCE, INC. | piotroski | ✅ | 89% | 81.76 | 33.24 | 3.19 | 9.58 | 2.17 | 0.20 | 79,071 | — |
-| SPSC | SPS COMMERCE, INC. | lynch | ✅ | 75% | 81.76 | 33.24 | 3.19 | 9.58 | 2.17 | 0.20 | 79,071 | — |
-| SBH | SALLY BEAUTY HOLDINGS, INC. | piotroski | ✅ | 89% | 18.33 | 9.07 | 2.04 | 22.51 | 2.37 | 2.27 | 534,818 | — |
-| GRC | The Gorman-Rupp Company | piotroski | ✅ | 89% | 69.33 | 34.32 | 4.40 | 12.78 | 2.37 | 1.07 | 90,226 | — |
-| MYRG | MYR GROUP INC. | piotroski | ✅ | 89% | 271 | 36.04 | 6.46 | 17.93 | 1.33 | 1.49 | 80,385 | — |
-| MD | Pediatrix Medical Group, Inc | piotroski | ✅ | 78% | 30.64 | 15.79 | 3.02 | 19.10 | 1.66 | 1.59 | 314,760 | — |
-| CFFN | Capitol Federal Financial, I | piotroski | ✅ | 78% | 8.11 | 11.75 | 1.01 | 8.59 | — | 8.62 | 323,743 | — |
-| FAF | FIRST AMERICAN FINANCIAL COR | piotroski | ✅ | 89% | 66.33 | 11.05 | 1.25 | 11.31 | — | 1.95 | 428,485 | — |
-| JJSF | J&J SNACK FOODS CORP. | piotroski | ✅ | 78% | 95.62 | 25.30 | 1.98 | 7.84 | 2.29 | — | 73,075 | — |
-| MPAA | Motorcar Parts of America, I | piotroski | ✅ | 78% | 7.76 | 12.52 | 0.58 | 4.66 | 1.46 | 2.83 | 55,399 | — |
-| LW | LAMB WESTON HOLDINGS, INC. | piotroski | ✅ | 78% | 52.40 | 25.19 | 3.99 | 15.89 | 1.42 | — | 467,441 | — |
-| BNED | BARNES & NOBLE EDUCATION, IN | piotroski | ✅ | 89% | 12.47 | 25.45 | 1.47 | 5.73 | 1.71 | 1.51 | 61,961 | — |
-| DAR | DARLING INGREDIENTS INC. | piotroski | ✅ | 78% | 48.89 | 125 | 1.65 | 1.33 | 1.50 | 1.16 | 1M | — |
-| PSIX | POWER SOLUTIONS INTERNATIONA | graham | ▫️ | 56% | 33.76 | 6.83 | 4.36 | 63.82 | 3.15 | 1.38 | 170,187 | — |
-| PSIX | POWER SOLUTIONS INTERNATIONA | netnet | ▫️ | 50% | 33.76 | 6.83 | 4.36 | 63.82 | 3.15 | 1.38 | 170,187 | — |
-| PSIX | POWER SOLUTIONS INTERNATIONA | buffett | ▫️ | 33% | 33.76 | 6.83 | 4.36 | 63.82 | 3.15 | 1.38 | 170,187 | — |
-| PSIX | POWER SOLUTIONS INTERNATIONA | lynch | ▫️ | 25% | 33.76 | 6.83 | 4.36 | 63.82 | 3.15 | 1.38 | 170,187 | — |
-| PSIX | POWER SOLUTIONS INTERNATIONA | custom | ▫️ | 0% | 33.76 | 6.83 | 4.36 | 63.82 | 3.15 | 1.38 | 170,187 | — |
-| LPG | DORIAN LPG LTD. | graham | ▫️ | 67% | 45.83 | 10.09 | 1.71 | 17.00 | 2.67 | 0.64 | 165,150 | — |
-| LPG | DORIAN LPG LTD. | buffett | ▫️ | 67% | 45.83 | 10.09 | 1.71 | 17.00 | 2.67 | 0.64 | 165,150 | — |
-| LPG | DORIAN LPG LTD. | greenblatt | ▫️ | 67% | 45.83 | 10.09 | 1.71 | 17.00 | 2.67 | 0.64 | 165,150 | — |
+| AIR | AAR CORP | piotroski | ✅ | 78% | 108 | 22.21 | 2.43 | 11.02 | 2.84 | — | 158,915 | — |
+| AIR | AAR CORP | lynch | ✅ | 75% | 108 | 22.21 | 2.43 | 11.02 | 2.84 | — | 158,915 | — |
+| SHOE | Shoe Station Group, Inc. | graham | ✅ | 89% | 11.34 | 5.97 | 0.45 | 7.58 | 3.76 | 0.74 | 446,465 | — |
+| WCC | WESCO International, Inc. | lynch | ✅ | 75% | 303 | 23.19 | 2.98 | 12.72 | 2.20 | 2.28 | 233,346 | — |
+| BCPC | Balchem Corporation | piotroski | ✅ | 100% | 168 | 35.34 | 4.35 | 12.31 | 2.07 | 0.34 | 88,374 | — |
+| EHC | Encompass Health Corporation | piotroski | ✅ | 100% | 139 | 25.13 | 5.84 | 23.22 | 1.08 | 1.56 | 247,991 | — |
+| OGE | OGE ENERGY CORP. | piotroski | ✅ | 78% | 51.16 | 22.05 | 2.08 | 9.46 | 0.78 | 1.89 | 726,674 | — |
+| RBC | RBC BEARINGS INCORPORATED | piotroski | ✅ | 78% | 489 | 53.81 | 4.60 | 8.56 | 2.18 | 0.52 | 186,387 | — |
+| RBC | RBC BEARINGS INCORPORATED | lynch | ✅ | 75% | 489 | 53.81 | 4.60 | 8.56 | 2.18 | 0.52 | 186,387 | — |
+| DLX | DELUXE CORPORATION | piotroski | ✅ | 78% | 26.86 | 14.92 | 1.80 | 12.06 | 1.04 | — | 215,182 | — |
+| DPZ | Domino’s Pizza, Inc. | piotroski | ✅ | 89% | 358 | 20.39 | — | -15.42 | 1.65 | -1.44 | 269,259 | — |
+| SPOK | SPOK HOLDINGS, INC. | piotroski | ✅ | 78% | 10.65 | 14.20 | 1.53 | 10.85 | 1.18 | 0.41 | 87,761 | — |
+| SCI | SERVICE CORPORATION INTERNAT | piotroski | ✅ | 78% | 73.84 | 19.43 | 6.43 | 33.12 | 0.55 | — | 707,878 | — |
+| BBY | Best Buy Co., Inc. | piotroski | ✅ | 89% | 104 | 20.67 | 7.45 | 36.07 | 1.11 | — | 2M | — |
+| AMCX | AMC Global Media Inc. | piotroski | ✅ | 78% | 9.23 | 5.56 | 0.53 | 9.11 | 1.67 | 2.98 | 221,527 | — |
+| AMCR | Amcor plc | piotroski | ✅ | 89% | 45.56 | 19.14 | 1.79 | 9.38 | 1.25 | 2.15 | 2M | — |
+| PHIN | PHINIA INC. | piotroski | ✅ | 89% | 69.63 | 21.49 | 1.76 | 8.19 | 1.86 | 1.41 | 257,639 | — |
+| PBI | PITNEY BOWES INC | piotroski | ✅ | 78% | 15.56 | 18.52 | — | -18.03 | 0.71 | -4.95 | 819,909 | — |
+| WGO | WINNEBAGO INDUSTRIES, INC. | piotroski | ✅ | 78% | 32.86 | 27.16 | 0.75 | 2.79 | 2.17 | 0.70 | 168,520 | — |
+| ADT | ADT Inc. | piotroski | ✅ | 89% | 9.95 | — | — | 15.77 | 0.93 | 3.19 | 7M | — |
+| ADNT | Adient plc | piotroski | ✅ | 78% | 15.31 | — | 0.73 | -1.04 | 1.09 | — | 611,052 | — |
+| NBR | NABORS INDUSTRIES LTD | greenblatt | ▫️ | 67% | 77.00 | 4.43 | 1.88 | 48.52 | 1.56 | 5.67 | 116,727 | — |
+| NBR | NABORS INDUSTRIES LTD | graham | ▫️ | 44% | 77.00 | 4.43 | 1.88 | 48.52 | 1.56 | 5.67 | 116,727 | — |
+| NBR | NABORS INDUSTRIES LTD | lynch | ▫️ | 25% | 77.00 | 4.43 | 1.88 | 48.52 | 1.56 | 5.67 | 116,727 | — |
+| NBR | NABORS INDUSTRIES LTD | netnet | ▫️ | 25% | 77.00 | 4.43 | 1.88 | 48.52 | 1.56 | 5.67 | 116,727 | — |
+| NBR | NABORS INDUSTRIES LTD | buffett | ▫️ | 17% | 77.00 | 4.43 | 1.88 | 48.52 | 1.56 | 5.67 | 116,727 | — |
+| NBR | NABORS INDUSTRIES LTD | custom | ▫️ | 0% | 77.00 | 4.43 | 1.88 | 48.52 | 1.56 | 5.67 | 116,727 | — |
+| ANNAW | AleAnna, Inc. | greenblatt | ▫️ | 67% | 0.21 | 5.26 | 0.15 | 4.91 | 1.93 | 0.73 | 50,258 | — |
+| ANNAW | AleAnna, Inc. | graham | ▫️ | 56% | 0.21 | 5.26 | 0.15 | 4.91 | 1.93 | 0.73 | 50,258 | — |
+| ANNAW | AleAnna, Inc. | lynch | ▫️ | 50% | 0.21 | 5.26 | 0.15 | 4.91 | 1.93 | 0.73 | 50,258 | — |
+| ANNAW | AleAnna, Inc. | netnet | ▫️ | 25% | 0.21 | 5.26 | 0.15 | 4.91 | 1.93 | 0.73 | 50,258 | — |
+| ANNAW | AleAnna, Inc. | buffett | ▫️ | 17% | 0.21 | 5.26 | 0.15 | 4.91 | 1.93 | 0.73 | 50,258 | — |
+| ANNAW | AleAnna, Inc. | custom | ▫️ | 0% | 0.21 | 5.26 | 0.15 | 4.91 | 1.93 | 0.73 | 50,258 | — |
+| GRDN | Guardian Pharmacy Services,  | greenblatt | ▫️ | 67% | 52.82 | — | — | 22.59 | 1.38 | 0.89 | 678,078 | — |
+| GRDN | Guardian Pharmacy Services,  | graham | ▫️ | 33% | 52.82 | — | — | 22.59 | 1.38 | 0.89 | 678,078 | — |
+| GRDN | Guardian Pharmacy Services,  | piotroski | ▫️ | 33% | 52.82 | — | — | 22.59 | 1.38 | 0.89 | 678,078 | — |
+| GRDN | Guardian Pharmacy Services,  | lynch | ▫️ | 25% | 52.82 | — | — | 22.59 | 1.38 | 0.89 | 678,078 | — |
+| GRDN | Guardian Pharmacy Services,  | netnet | ▫️ | 25% | 52.82 | — | — | 22.59 | 1.38 | 0.89 | 678,078 | — |
+| GRDN | Guardian Pharmacy Services,  | buffett | ▫️ | 17% | 52.82 | — | — | 22.59 | 1.38 | 0.89 | 678,078 | — |
+| GRDN | Guardian Pharmacy Services,  | custom | ▫️ | 0% | 52.82 | — | — | 22.59 | 1.38 | 0.89 | 678,078 | — |
+| HBANP | Huntington Bancshares Incorp | graham | ▫️ | 78% | 15.41 | 11.09 | 0.95 | 9.08 | — | 8.25 | 101,751 | — |
+| HBANP | Huntington Bancshares Incorp | piotroski | ▫️ | 67% | 15.41 | 11.09 | 0.95 | 9.08 | — | 8.25 | 101,751 | — |
+| HBANP | Huntington Bancshares Incorp | greenblatt | ▫️ | 67% | 15.41 | 11.09 | 0.95 | 9.08 | — | 8.25 | 101,751 | — |
+| HBANP | Huntington Bancshares Incorp | buffett | ▫️ | 50% | 15.41 | 11.09 | 0.95 | 9.08 | — | 8.25 | 101,751 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
