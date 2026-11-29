@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-NBR,NABORS INDUSTRIES LTD,piotroski,True,7,9,77.8,77.00,4.43,1.88,48.52,1.56,5.67,127,"116,727",—
-ANNAW,"AleAnna, Inc.",piotroski,True,7,9,77.8,0.21,5.26,0.15,4.91,1.93,0.73,1.14,"50,258",—
+GOOGN,Alphabet Inc.,graham,True,9,9,100.0,40.82,3.78,1.20,31.83,2.01,0.43,90.88,"447,055",—
+GOOGN,Alphabet Inc.,buffett,True,6,6,100.0,40.82,3.78,1.20,31.83,2.01,0.43,90.88,"447,055",—
+GOOGN,Alphabet Inc.,greenblatt,True,3,3,100.0,40.82,3.78,1.20,31.83,2.01,0.43,90.88,"447,055",—
+GOOGN,Alphabet Inc.,lynch,True,4,4,100.0,40.82,3.78,1.20,31.83,2.01,0.43,90.88,"447,055",—
+TDW,TIDEWATER INC,piotroski,True,8,9,88.9,78.19,11.78,2.89,24.51,2.90,—,63.60,"229,976",—
+ERIE,ERIE INDEMNITY COMPANY,buffett,True,6,6,100.0,280,—,—,24.50,1.27,0.47,—,"56,478",—
+AWI,"ARMSTRONG WORLD INDUSTRIES, INC.",piotroski,True,9,9,100.0,186,26.23,8.99,34.27,1.46,—,57.37,"199,808",—
+BOOT,"Boot Barn Holdings, Inc.",piotroski,True,8,9,88.9,140,19.05,3.26,17.13,2.65,0.86,84.23,"453,387",—
+BOOT,"Boot Barn Holdings, Inc.",lynch,True,3,4,75.0,140,19.05,3.26,17.13,2.65,0.86,84.23,"453,387",—
+BKE,"BUCKLE, INC",greenblatt,True,3,3,100.0,44.41,10.73,5.30,49.39,1.89,1.33,27.93,"201,125",—
+BKE,"BUCKLE, INC",buffett,True,5,6,83.3,44.41,10.73,5.30,49.39,1.89,1.33,27.93,"201,125",—
 HBANP,Huntington Bancshares Incorporated,lynch,True,3,4,75.0,15.41,11.09,0.95,9.08,—,8.25,22.49,"101,751",—
-FICO,Fair Isaac Corp,piotroski,True,8,9,88.9,709,19.51,—,-21.56,0.99,-1.54,—,"217,540",—
-FICO,Fair Isaac Corp,lynch,True,3,4,75.0,709,19.51,—,-21.56,0.99,-1.54,—,"217,540",—
-JOE,The St. Joe Company,piotroski,True,8,9,88.9,66.25,33.29,5.01,15.09,—,0.97,24.33,"95,620",—
-AIR,AAR CORP,piotroski,True,7,9,77.8,108,22.21,2.43,11.02,2.84,—,69.66,"158,915",—
-AIR,AAR CORP,lynch,True,3,4,75.0,108,22.21,2.43,11.02,2.84,—,69.66,"158,915",—
-SHOE,"Shoe Station Group, Inc.",graham,True,8,9,88.9,11.34,5.97,0.45,7.58,3.76,0.74,32.72,"446,465",—
-WCC,"WESCO International, Inc.",lynch,True,3,4,75.0,303,23.19,2.98,12.72,2.20,2.28,173,"233,346",—
-BCPC,Balchem Corporation,piotroski,True,9,9,100.0,168,35.34,4.35,12.31,2.07,0.34,64.20,"88,374",—
-EHC,Encompass Health Corporation,piotroski,True,9,9,100.0,139,25.13,5.84,23.22,1.08,1.56,54.53,"247,991",—
-OGE,OGE ENERGY CORP.,piotroski,True,7,9,77.8,51.16,22.05,2.08,9.46,0.78,1.89,35.82,"726,674",—
-RBC,RBC BEARINGS INCORPORATED,piotroski,True,7,9,77.8,489,53.81,4.60,8.56,2.18,0.52,147,"186,387",—
-RBC,RBC BEARINGS INCORPORATED,lynch,True,3,4,75.0,489,53.81,4.60,8.56,2.18,0.52,147,"186,387",—
-DLX,DELUXE CORPORATION,piotroski,True,7,9,77.8,26.86,14.92,1.80,12.06,1.04,—,24.61,"215,182",—
-DPZ,"Domino’s Pizza, Inc.",piotroski,True,8,9,88.9,358,20.39,—,-15.42,1.65,-1.44,—,"269,259",—
-SPOK,"SPOK HOLDINGS, INC.",piotroski,True,7,9,77.8,10.65,14.20,1.53,10.85,1.18,0.41,10.83,"87,761",—
-SCI,SERVICE CORPORATION INTERNATIONAL,piotroski,True,7,9,77.8,73.84,19.43,6.43,33.12,0.55,—,31.33,"707,878",—
-BBY,"Best Buy Co., Inc.",piotroski,True,8,9,88.9,104,20.67,7.45,36.07,1.11,—,39.81,2M,—
-AMCX,AMC Global Media Inc.,piotroski,True,7,9,77.8,9.23,5.56,0.53,9.11,1.67,2.98,25.46,"221,527",—
-AMCR,Amcor plc,piotroski,True,8,9,88.9,45.56,19.14,1.79,9.38,1.25,2.15,36.90,2M,—
-PHIN,PHINIA INC.,piotroski,True,8,9,88.9,69.63,21.49,1.76,8.19,1.86,1.41,53.71,"257,639",—
-PBI,PITNEY BOWES INC,piotroski,True,7,9,77.8,15.56,18.52,—,-18.03,0.71,-4.95,—,"819,909",—
-WGO,"WINNEBAGO INDUSTRIES, INC.",piotroski,True,7,9,77.8,32.86,27.16,0.75,2.79,2.17,0.70,34.43,"168,520",—
-ADT,ADT Inc.,piotroski,True,8,9,88.9,9.95,—,—,15.77,0.93,3.19,—,7M,—
-ADNT,Adient plc,piotroski,True,7,9,77.8,15.31,—,0.73,-1.04,1.09,—,—,"611,052",—
-NBR,NABORS INDUSTRIES LTD,greenblatt,False,2,3,66.7,77.00,4.43,1.88,48.52,1.56,5.67,127,"116,727",—
-NBR,NABORS INDUSTRIES LTD,graham,False,4,9,44.4,77.00,4.43,1.88,48.52,1.56,5.67,127,"116,727",—
-NBR,NABORS INDUSTRIES LTD,lynch,False,1,4,25.0,77.00,4.43,1.88,48.52,1.56,5.67,127,"116,727",—
-NBR,NABORS INDUSTRIES LTD,netnet,False,1,4,25.0,77.00,4.43,1.88,48.52,1.56,5.67,127,"116,727",—
-NBR,NABORS INDUSTRIES LTD,buffett,False,1,6,16.7,77.00,4.43,1.88,48.52,1.56,5.67,127,"116,727",—
-NBR,NABORS INDUSTRIES LTD,custom,False,0,0,0.0,77.00,4.43,1.88,48.52,1.56,5.67,127,"116,727",—
-ANNAW,"AleAnna, Inc.",greenblatt,False,2,3,66.7,0.21,5.26,0.15,4.91,1.93,0.73,1.14,"50,258",—
-ANNAW,"AleAnna, Inc.",graham,False,5,9,55.6,0.21,5.26,0.15,4.91,1.93,0.73,1.14,"50,258",—
-ANNAW,"AleAnna, Inc.",lynch,False,2,4,50.0,0.21,5.26,0.15,4.91,1.93,0.73,1.14,"50,258",—
-ANNAW,"AleAnna, Inc.",netnet,False,1,4,25.0,0.21,5.26,0.15,4.91,1.93,0.73,1.14,"50,258",—
-ANNAW,"AleAnna, Inc.",buffett,False,1,6,16.7,0.21,5.26,0.15,4.91,1.93,0.73,1.14,"50,258",—
-ANNAW,"AleAnna, Inc.",custom,False,0,0,0.0,0.21,5.26,0.15,4.91,1.93,0.73,1.14,"50,258",—
-GRDN,"Guardian Pharmacy Services, Inc.",greenblatt,False,2,3,66.7,52.82,—,—,22.59,1.38,0.89,—,"678,078",—
-GRDN,"Guardian Pharmacy Services, Inc.",graham,False,3,9,33.3,52.82,—,—,22.59,1.38,0.89,—,"678,078",—
-GRDN,"Guardian Pharmacy Services, Inc.",piotroski,False,3,9,33.3,52.82,—,—,22.59,1.38,0.89,—,"678,078",—
-GRDN,"Guardian Pharmacy Services, Inc.",lynch,False,1,4,25.0,52.82,—,—,22.59,1.38,0.89,—,"678,078",—
-GRDN,"Guardian Pharmacy Services, Inc.",netnet,False,1,4,25.0,52.82,—,—,22.59,1.38,0.89,—,"678,078",—
-GRDN,"Guardian Pharmacy Services, Inc.",buffett,False,1,6,16.7,52.82,—,—,22.59,1.38,0.89,—,"678,078",—
-GRDN,"Guardian Pharmacy Services, Inc.",custom,False,0,0,0.0,52.82,—,—,22.59,1.38,0.89,—,"678,078",—
-HBANP,Huntington Bancshares Incorporated,graham,False,7,9,77.8,15.41,11.09,0.95,9.08,—,8.25,22.49,"101,751",—
-HBANP,Huntington Bancshares Incorporated,piotroski,False,6,9,66.7,15.41,11.09,0.95,9.08,—,8.25,22.49,"101,751",—
-HBANP,Huntington Bancshares Incorporated,greenblatt,False,2,3,66.7,15.41,11.09,0.95,9.08,—,8.25,22.49,"101,751",—
-HBANP,Huntington Bancshares Incorporated,buffett,False,3,6,50.0,15.41,11.09,0.95,9.08,—,8.25,22.49,"101,751",—
+PRDO,PERDOCEO EDUCATION CORP,piotroski,True,8,9,88.9,28.17,11.64,1.92,16.45,5.06,—,28.29,"249,754",—
+UTI,"UNIVERSAL TECHNICAL INSTITUTE, INC",piotroski,True,7,9,77.8,19.13,16.93,3.24,19.21,1.07,1.52,12.25,"503,160",—
+HALO,"HALOZYME THERAPEUTICS, INC.",buffett,True,5,6,83.3,94.80,37.03,241,649,4.66,50.73,4.76,"501,501",—
+SKY,"Champion Homes, Inc.",piotroski,True,8,9,88.9,99.38,27.15,3.57,13.15,2.48,—,47.88,"237,359",—
+BDC,BELDEN INC.,piotroski,True,8,9,88.9,103,17.46,3.28,18.78,1.93,—,64.66,"133,717",—
+KBR,"KBR, Inc.",piotroski,True,8,9,88.9,34.59,10.78,2.97,27.61,1.22,3.37,29.01,"577,516",—
+PCTY,PAYLOCITY HOLDING CORPORATION,piotroski,True,8,9,88.9,181,36.79,8.12,22.08,1.09,3.00,49.69,"217,511",—
+UMBF,UMB FINANCIAL CORP,lynch,True,3,4,75.0,130,14.01,1.25,9.13,—,8.50,148,"335,270",—
+AIZ,"Assurant, Inc.",piotroski,True,8,9,88.9,328,19.38,2.86,14.86,—,5.18,209,"145,693",—
+CPK,CHESAPEAKE UTILITIES CORP,piotroski,True,7,9,77.8,139,23.33,2.05,8.78,0.45,—,95.61,"44,849",—
+ALLY,Ally Financial Inc.,piotroski,True,7,9,77.8,38.75,16.35,0.78,5.50,—,11.65,51.38,1M,—
+NPKI,NPK International Inc.,piotroski,True,7,9,77.8,8.55,19.00,2.09,11.09,1.43,0.26,6.44,"420,204",—
+VMD,"Viemed Healthcare, Inc.",piotroski,True,7,9,77.8,9.15,24.73,2.64,10.55,1.18,0.39,5.37,"120,075",—
+KN,Knowles Corporation,piotroski,True,7,9,77.8,32.28,64.56,3.66,5.70,2.75,—,9.96,"220,304",—
+TRLV,TRULIEVE CANNABIS CORP.,piotroski,True,8,9,88.9,8.96,—,1.50,-10.70,4.43,1.36,—,1M,—
+DAR,DARLING INGREDIENTS INC.,piotroski,True,7,9,77.8,48.89,125,1.65,1.33,1.50,1.16,16.11,1M,—
+UNFI,"United Natural Foods, Inc.",piotroski,True,7,9,77.8,51.28,38.27,1.99,5.18,1.29,3.38,27.90,"234,929",—
+GOOGN,Alphabet Inc.,piotroski,False,6,9,66.7,40.82,3.78,1.20,31.83,2.01,0.43,90.88,"447,055",—
+GOOGN,Alphabet Inc.,netnet,False,2,4,50.0,40.82,3.78,1.20,31.83,2.01,0.43,90.88,"447,055",—
+GOOGN,Alphabet Inc.,custom,False,0,0,0.0,40.82,3.78,1.20,31.83,2.01,0.43,90.88,"447,055",—
+TDW,TIDEWATER INC,greenblatt,False,2,3,66.7,78.19,11.78,2.89,24.51,2.90,—,63.60,"229,976",—
+TDW,TIDEWATER INC,buffett,False,3,6,50.0,78.19,11.78,2.89,24.51,2.90,—,63.60,"229,976",—
+TDW,TIDEWATER INC,graham,False,4,9,44.4,78.19,11.78,2.89,24.51,2.90,—,63.60,"229,976",—
+TDW,TIDEWATER INC,lynch,False,1,4,25.0,78.19,11.78,2.89,24.51,2.90,—,63.60,"229,976",—
+TDW,TIDEWATER INC,netnet,False,1,4,25.0,78.19,11.78,2.89,24.51,2.90,—,63.60,"229,976",—
+TDW,TIDEWATER INC,custom,False,0,0,0.0,78.19,11.78,2.89,24.51,2.90,—,63.60,"229,976",—
+MGY,Magnolia Oil & Gas Corp,piotroski,False,6,9,66.7,23.18,13.23,2.15,16.27,1.54,—,20.61,1M,—
+MGY,Magnolia Oil & Gas Corp,buffett,False,3,6,50.0,23.18,13.23,2.15,16.27,1.54,—,20.61,1M,—
+MGY,Magnolia Oil & Gas Corp,graham,False,4,9,44.4,23.18,13.23,2.15,16.27,1.54,—,20.61,1M,—
+MGY,Magnolia Oil & Gas Corp,greenblatt,False,1,3,33.3,23.18,13.23,2.15,16.27,1.54,—,20.61,1M,—
+MGY,Magnolia Oil & Gas Corp,lynch,False,1,4,25.0,23.18,13.23,2.15,16.27,1.54,—,20.61,1M,—
+MGY,Magnolia Oil & Gas Corp,netnet,False,1,4,25.0,23.18,13.23,2.15,16.27,1.54,—,20.61,1M,—
+MGY,Magnolia Oil & Gas Corp,custom,False,0,0,0.0,23.18,13.23,2.15,16.27,1.54,—,20.61,1M,—
+ERIE,ERIE INDEMNITY COMPANY,greenblatt,False,2,3,66.7,280,—,—,24.50,1.27,0.47,—,"56,478",—
+ERIE,ERIE INDEMNITY COMPANY,graham,False,5,9,55.6,280,—,—,24.50,1.27,0.47,—,"56,478",—
+ERIE,ERIE INDEMNITY COMPANY,lynch,False,2,4,50.0,280,—,—,24.50,1.27,0.47,—,"56,478",—
+ERIE,ERIE INDEMNITY COMPANY,piotroski,False,4,9,44.4,280,—,—,24.50,1.27,0.47,—,"56,478",—
+ERIE,ERIE INDEMNITY COMPANY,netnet,False,1,4,25.0,280,—,—,24.50,1.27,0.47,—,"56,478",—
