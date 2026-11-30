@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-11-30 01:02 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-11-30 09:18 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **35** strategy matches passed.
+Screened **75** companies · **41** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| MLI | MUELLER INDUSTRIES, INC | buffett | ✅ | 100% | 54.13 | 7.89 | 1.88 | 23.84 | 5.92 | 0.15 | 2M | — |
-| MLI | MUELLER INDUSTRIES, INC | greenblatt | ✅ | 100% | 54.13 | 7.89 | 1.88 | 23.84 | 5.92 | 0.15 | 2M | — |
-| MLI | MUELLER INDUSTRIES, INC | lynch | ✅ | 100% | 54.13 | 7.89 | 1.88 | 23.84 | 5.92 | 0.15 | 2M | — |
-| MLI | MUELLER INDUSTRIES, INC | graham | ✅ | 89% | 54.13 | 7.89 | 1.88 | 23.84 | 5.92 | 0.15 | 2M | — |
-| MLI | MUELLER INDUSTRIES, INC | piotroski | ✅ | 78% | 54.13 | 7.89 | 1.88 | 23.84 | 5.92 | 0.15 | 2M | — |
-| PSIX | POWER SOLUTIONS INTERNATIONA | greenblatt | ✅ | 100% | 33.76 | 6.83 | 4.36 | 63.82 | 3.15 | 1.38 | 170,187 | — |
-| PSIX | POWER SOLUTIONS INTERNATIONA | piotroski | ✅ | 89% | 33.76 | 6.83 | 4.36 | 63.82 | 3.15 | 1.38 | 170,187 | — |
-| VRRM | VERRA MOBILITY CORPORATION | piotroski | ✅ | 100% | 1.72 | 2.02 | 0.95 | 46.64 | 2.09 | 4.62 | 1M | — |
-| PRI | Primerica, Inc. | piotroski | ✅ | 89% | 295 | 12.89 | 3.95 | 30.71 | — | 5.14 | 65,614 | — |
-| AWI | ARMSTRONG WORLD INDUSTRIES,  | piotroski | ✅ | 100% | 186 | 26.23 | 8.99 | 34.27 | 1.46 | — | 199,808 | — |
-| CSL | CARLISLE COMPANIES INCORPORA | buffett | ✅ | 83% | 414 | 24.21 | 9.97 | 41.26 | 3.09 | — | 155,043 | — |
-| FTDR | Frontdoor, Inc. | piotroski | ✅ | 89% | 93.83 | 27.44 | 28.89 | 105 | 1.55 | — | 225,404 | — |
-| FTDR | Frontdoor, Inc. | buffett | ✅ | 83% | 93.83 | 27.44 | 28.89 | 105 | 1.55 | — | 225,404 | — |
-| EWBC | EAST WEST BANCORP, INC. | lynch | ✅ | 75% | 125 | 13.17 | 1.96 | 14.89 | — | 8.04 | 287,253 | — |
-| TOST | Toast, Inc. | piotroski | ✅ | 78% | 34.67 | 61.91 | 9.91 | 16.10 | 2.75 | 0.48 | 3M | — |
-| PEN | Penumbra, Inc | piotroski | ✅ | 89% | 323 | 71.37 | 8.88 | 12.45 | 6.64 | 0.28 | 110,316 | — |
-| BCO | BRINK’S CO | piotroski | ✅ | 78% | 125 | 26.70 | 19.17 | 71.91 | 1.51 | 24.96 | 243,633 | — |
-| SSTK | SHUTTERSTOCK, INC. | piotroski | ✅ | 89% | 2.28 | 1.82 | 0.14 | 7.83 | 0.54 | 1.33 | 580,088 | — |
-| KNTK | KINETIK HOLDINGS INC. | lynch | ✅ | 75% | 59.76 | 22.72 | — | -31.53 | 0.69 | -7.37 | 2M | — |
-| PACS | PACS Group, Inc. | piotroski | ✅ | 89% | 46.27 | 37.93 | 7.66 | 20.23 | 1.07 | 4.89 | 319,306 | — |
-| RBA | RB Global, Inc | piotroski | ✅ | 78% | 97.42 | 47.75 | 3.27 | 7.69 | 1.10 | 1.09 | 581,773 | — |
-| SPOK | SPOK HOLDINGS, INC. | piotroski | ✅ | 78% | 10.65 | 14.20 | 1.53 | 10.85 | 1.18 | 0.41 | 87,761 | — |
-| NMRK | NEWMARK GROUP, INC. | piotroski | ✅ | 89% | 10.85 | 15.96 | 1.88 | 8.63 | 1.05 | 2.24 | 887,007 | — |
-| FIGS | FIGS, Inc. | piotroski | ✅ | 89% | 22.59 | 119 | 9.27 | 7.83 | 4.94 | 0.33 | 2M | — |
-| MAS | Masco Corporation | piotroski | ✅ | 78% | 87.23 | 22.60 | — | -438 | 1.81 | -27.70 | 765,590 | — |
-| SHAK | SHAKE SHACK INC. | piotroski | ✅ | 89% | 78.23 | 71.77 | 6.23 | 8.70 | 1.76 | 2.56 | 545,844 | — |
-| CHRW | C.H. Robinson Worldwide, Inc | piotroski | ✅ | 78% | 147 | 30.43 | 9.68 | 31.81 | 1.53 | 1.74 | 838,648 | — |
-| AMCR | Amcor plc | piotroski | ✅ | 89% | 45.56 | 19.14 | 1.79 | 9.38 | 1.25 | 2.15 | 2M | — |
-| FLS | FLOWSERVE CORP | piotroski | ✅ | 78% | 83.64 | 31.68 | 5.00 | 15.80 | 2.03 | — | 753,447 | — |
-| MOS | MOSAIC CO | piotroski | ✅ | 89% | 21.04 | 12.38 | 0.56 | 4.47 | 1.32 | — | 3M | — |
-| FUL | FULLER H B CO | piotroski | ✅ | 78% | 50.22 | 18.26 | 1.39 | 7.59 | 1.70 | 1.59 | 132,475 | — |
-| MYE | Myers Industries, Inc. | piotroski | ✅ | 78% | 27.90 | 30.00 | 3.56 | 11.87 | 1.67 | 1.89 | 141,356 | — |
-| SNDR | Schneider National, Inc. | piotroski | ✅ | 78% | 28.82 | 48.85 | 1.68 | 3.43 | 2.13 | 0.60 | 296,520 | — |
-| AVNW | AVIAT NETWORKS, INC. | piotroski | ✅ | 78% | 16.68 | 87.79 | 0.81 | 0.95 | 1.97 | 1.24 | 76,443 | — |
-| GXO | GXO Logistics, Inc. | piotroski | ✅ | 78% | 55.95 | 200 | 2.18 | 1.07 | 0.85 | — | 452,057 | — |
-| MLI | MUELLER INDUSTRIES, INC | netnet | ▫️ | 50% | 54.13 | 7.89 | 1.88 | 23.84 | 5.92 | 0.15 | 2M | — |
-| MLI | MUELLER INDUSTRIES, INC | custom | ▫️ | 0% | 54.13 | 7.89 | 1.88 | 23.84 | 5.92 | 0.15 | 2M | — |
-| PSIX | POWER SOLUTIONS INTERNATIONA | graham | ▫️ | 56% | 33.76 | 6.83 | 4.36 | 63.82 | 3.15 | 1.38 | 170,187 | — |
-| PSIX | POWER SOLUTIONS INTERNATIONA | netnet | ▫️ | 50% | 33.76 | 6.83 | 4.36 | 63.82 | 3.15 | 1.38 | 170,187 | — |
-| PSIX | POWER SOLUTIONS INTERNATIONA | buffett | ▫️ | 33% | 33.76 | 6.83 | 4.36 | 63.82 | 3.15 | 1.38 | 170,187 | — |
-| PSIX | POWER SOLUTIONS INTERNATIONA | lynch | ▫️ | 25% | 33.76 | 6.83 | 4.36 | 63.82 | 3.15 | 1.38 | 170,187 | — |
-| PSIX | POWER SOLUTIONS INTERNATIONA | custom | ▫️ | 0% | 33.76 | 6.83 | 4.36 | 63.82 | 3.15 | 1.38 | 170,187 | — |
-| VRRM | VERRA MOBILITY CORPORATION | graham | ▫️ | 78% | 1.72 | 2.02 | 0.95 | 46.64 | 2.09 | 4.62 | 1M | — |
-| VRRM | VERRA MOBILITY CORPORATION | greenblatt | ▫️ | 67% | 1.72 | 2.02 | 0.95 | 46.64 | 2.09 | 4.62 | 1M | — |
-| VRRM | VERRA MOBILITY CORPORATION | buffett | ▫️ | 50% | 1.72 | 2.02 | 0.95 | 46.64 | 2.09 | 4.62 | 1M | — |
-| VRRM | VERRA MOBILITY CORPORATION | lynch | ▫️ | 25% | 1.72 | 2.02 | 0.95 | 46.64 | 2.09 | 4.62 | 1M | — |
-| VRRM | VERRA MOBILITY CORPORATION | netnet | ▫️ | 25% | 1.72 | 2.02 | 0.95 | 46.64 | 2.09 | 4.62 | 1M | — |
-| VRRM | VERRA MOBILITY CORPORATION | custom | ▫️ | 0% | 1.72 | 2.02 | 0.95 | 46.64 | 2.09 | 4.62 | 1M | — |
-| PRI | Primerica, Inc. | buffett | ▫️ | 67% | 295 | 12.89 | 3.95 | 30.71 | — | 5.14 | 65,614 | — |
-| PRI | Primerica, Inc. | greenblatt | ▫️ | 67% | 295 | 12.89 | 3.95 | 30.71 | — | 5.14 | 65,614 | — |
+| DECK | DECKERS OUTDOOR CORP | greenblatt | ✅ | 100% | 86.94 | 12.38 | 5.07 | 40.97 | 3.54 | — | 2M | — |
+| DECK | DECKERS OUTDOOR CORP | buffett | ✅ | 83% | 86.94 | 12.38 | 5.07 | 40.97 | 3.54 | — | 2M | — |
+| DECK | DECKERS OUTDOOR CORP | piotroski | ✅ | 78% | 86.94 | 12.38 | 5.07 | 40.97 | 3.54 | — | 2M | — |
+| DECK | DECKERS OUTDOOR CORP | lynch | ✅ | 75% | 86.94 | 12.38 | 5.07 | 40.97 | 3.54 | — | 2M | — |
+| USLM | UNITED STATES LIME & MINERAL | lynch | ✅ | 100% | 106 | 22.66 | 4.82 | 21.29 | 19.27 | 0.08 | 40,422 | — |
+| USLM | UNITED STATES LIME & MINERAL | buffett | ✅ | 83% | 106 | 22.66 | 4.82 | 21.29 | 19.27 | 0.08 | 40,422 | — |
+| WHD | Cactus, Inc. | lynch | ✅ | 75% | 63.24 | — | — | 13.54 | 5.81 | 0.36 | 257,753 | — |
+| REX | REX AMERICAN RESOURCES CORPO | lynch | ✅ | 75% | 34.34 | 13.74 | 1.87 | 15.57 | 5.94 | — | 118,376 | — |
+| URBN | Urban Outfitters, Inc. | piotroski | ✅ | 100% | 79.54 | 15.72 | 2.59 | 16.51 | 1.51 | 0.78 | 1M | — |
+| URBN | Urban Outfitters, Inc. | lynch | ✅ | 75% | 79.54 | 15.72 | 2.59 | 16.51 | 1.51 | 0.78 | 1M | — |
+| PRIM | Primoris Services Corporatio | piotroski | ✅ | 89% | 58.02 | 11.56 | 1.89 | 16.35 | 1.26 | 1.62 | 497,698 | — |
+| PRIM | Primoris Services Corporatio | lynch | ✅ | 75% | 58.02 | 11.56 | 1.89 | 16.35 | 1.26 | 1.62 | 497,698 | — |
+| JOE | The St. Joe Company | piotroski | ✅ | 89% | 66.25 | 33.29 | 5.01 | 15.09 | — | 0.97 | 95,620 | — |
+| GL | GLOBE LIFE INC. | piotroski | ✅ | 78% | 157 | 11.17 | 2.17 | 19.44 | — | 4.16 | 159,268 | — |
+| AIR | AAR CORP | piotroski | ✅ | 78% | 108 | 22.21 | 2.43 | 11.02 | 2.84 | — | 158,915 | — |
+| AIR | AAR CORP | lynch | ✅ | 75% | 108 | 22.21 | 2.43 | 11.02 | 2.84 | — | 158,915 | — |
+| SSB | SOUTHSTATE BANK CORP | lynch | ✅ | 75% | 103 | 13.04 | 1.15 | 8.82 | — | 6.42 | 202,549 | — |
+| FIZZ | National Beverage Corp. | buffett | ✅ | 83% | 37.51 | 19.14 | 5.53 | 28.89 | 4.39 | 0.34 | 145,845 | — |
+| PCTY | PAYLOCITY HOLDING CORPORATIO | piotroski | ✅ | 89% | 181 | 36.79 | 8.12 | 22.08 | 1.09 | 3.00 | 217,511 | — |
+| SCSC | ScanSource, Inc. | graham | ✅ | 89% | 45.37 | 12.46 | 1.08 | 8.66 | 1.76 | 1.12 | 130,711 | — |
+| SCSC | ScanSource, Inc. | piotroski | ✅ | 78% | 45.37 | 12.46 | 1.08 | 8.66 | 1.76 | 1.12 | 130,711 | — |
+| AXTA | AXALTA COATING SYSTEMS LTD. | lynch | ✅ | 75% | 36.70 | 21.09 | 3.39 | 16.11 | 2.06 | 2.22 | 441,413 | — |
+| SCSC | ScanSource, Inc. | lynch | ✅ | 75% | 45.37 | 12.46 | 1.08 | 8.66 | 1.76 | 1.12 | 130,711 | — |
+| CPK | CHESAPEAKE UTILITIES CORP | piotroski | ✅ | 78% | 139 | 23.33 | 2.05 | 8.78 | 0.45 | — | 44,849 | — |
+| CMPR | Cimpress plc | piotroski | ✅ | 89% | 57.28 | 15.11 | — | -19.41 | 0.73 | -5.26 | 110,680 | — |
+| WOR | WORTHINGTON ENTERPRISES, INC | piotroski | ✅ | 89% | 59.09 | 18.82 | 2.86 | 15.20 | 2.37 | 0.80 | 67,090 | — |
+| RBBN | Ribbon Communications Inc. | piotroski | ✅ | 78% | 1.18 | 5.36 | 0.47 | 8.83 | 1.44 | 1.70 | 633,691 | — |
+| AMCX | AMC Global Media Inc. | piotroski | ✅ | 78% | 9.23 | 5.56 | 0.53 | 9.11 | 1.67 | 2.98 | 221,527 | — |
+| KN | Knowles Corporation | piotroski | ✅ | 78% | 32.28 | 64.56 | 3.66 | 5.70 | 2.75 | — | 220,304 | — |
+| LUV | SOUTHWEST AIRLINES CO | piotroski | ✅ | 78% | 47.21 | 59.76 | 3.30 | 5.53 | 0.52 | — | 2M | — |
+| HAYW | Hayward Holdings, Inc. | piotroski | ✅ | 100% | 16.69 | 24.54 | 2.33 | 9.51 | 2.94 | 0.98 | 1M | — |
+| CRI | CARTER’S, INC. | graham | ✅ | 89% | 36.91 | 14.59 | 1.41 | 9.92 | 2.51 | 1.77 | 470,793 | — |
+| ZUMZ | ZUMIEZ INC | piotroski | ✅ | 89% | 14.51 | 18.60 | 0.77 | 4.13 | 2.01 | 0.99 | 66,978 | — |
+| AEIS | ADVANCED ENERGY INDUSTRIES,  | piotroski | ✅ | 78% | 207 | 53.91 | 5.86 | 10.89 | 1.59 | 0.86 | 456,776 | — |
+| SHC | SOTERA HEALTH COMPANY | piotroski | ✅ | 78% | 16.35 | 60.56 | 7.73 | 12.86 | 2.46 | 4.38 | 976,174 | — |
+| J | Jacobs Solutions Inc. | piotroski | ✅ | 78% | 147 | 43.88 | 5.19 | 11.41 | 1.28 | — | 921,269 | — |
+| MMI | MARCUS & MILLICHAP, INC. | piotroski | ✅ | 78% | 23.92 | — | 1.54 | -0.32 | 2.55 | 0.37 | 157,103 | — |
+| CTRI | Centuri Holdings, Inc. | piotroski | ✅ | 78% | 22.50 | 90.00 | 2.33 | 2.57 | 1.78 | 1.75 | 2M | — |
+| ZG | ZILLOW GROUP, INC. | piotroski | ✅ | 89% | 31.26 | 347 | 1.63 | 0.47 | 3.13 | 0.16 | 441,331 | — |
+| VREX | VAREX IMAGING CORPORATION | piotroski | ✅ | 78% | 17.69 | 197 | 1.50 | 0.73 | 3.37 | 1.15 | 1M | — |
+| LILA | Liberty Latin America Ltd. | piotroski | ✅ | 78% | 9.76 | — | 3.50 | -110 | 1.14 | 20.09 | 290,210 | — |
+| DECK | DECKERS OUTDOOR CORP | graham | ▫️ | 78% | 86.94 | 12.38 | 5.07 | 40.97 | 3.54 | — | 2M | — |
+| DECK | DECKERS OUTDOOR CORP | netnet | ▫️ | 25% | 86.94 | 12.38 | 5.07 | 40.97 | 3.54 | — | 2M | — |
+| DECK | DECKERS OUTDOOR CORP | custom | ▫️ | 0% | 86.94 | 12.38 | 5.07 | 40.97 | 3.54 | — | 2M | — |
+| USLM | UNITED STATES LIME & MINERAL | piotroski | ▫️ | 67% | 106 | 22.66 | 4.82 | 21.29 | 19.27 | 0.08 | 40,422 | — |
+| USLM | UNITED STATES LIME & MINERAL | greenblatt | ▫️ | 67% | 106 | 22.66 | 4.82 | 21.29 | 19.27 | 0.08 | 40,422 | — |
+| USLM | UNITED STATES LIME & MINERAL | graham | ▫️ | 56% | 106 | 22.66 | 4.82 | 21.29 | 19.27 | 0.08 | 40,422 | — |
+| USLM | UNITED STATES LIME & MINERAL | netnet | ▫️ | 50% | 106 | 22.66 | 4.82 | 21.29 | 19.27 | 0.08 | 40,422 | — |
+| USLM | UNITED STATES LIME & MINERAL | custom | ▫️ | 0% | 106 | 22.66 | 4.82 | 21.29 | 19.27 | 0.08 | 40,422 | — |
+| WHD | Cactus, Inc. | graham | ▫️ | 67% | 63.24 | — | — | 13.54 | 5.81 | 0.36 | 257,753 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
