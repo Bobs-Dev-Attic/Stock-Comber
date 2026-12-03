@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-GOOGM,Alphabet Inc.,graham,True,9,9,100.0,43.53,4.03,1.28,31.83,2.01,0.43,90.88,2M,—
-GOOGM,Alphabet Inc.,buffett,True,6,6,100.0,43.53,4.03,1.28,31.83,2.01,0.43,90.88,2M,—
-GOOGM,Alphabet Inc.,greenblatt,True,3,3,100.0,43.53,4.03,1.28,31.83,2.01,0.43,90.88,2M,—
-GOOGM,Alphabet Inc.,lynch,True,4,4,100.0,43.53,4.03,1.28,31.83,2.01,0.43,90.88,2M,—
-GOOGN,Alphabet Inc.,graham,True,9,9,100.0,43.40,4.01,1.28,31.83,2.01,0.43,90.88,1M,—
-GOOGN,Alphabet Inc.,buffett,True,6,6,100.0,43.40,4.01,1.28,31.83,2.01,0.43,90.88,1M,—
-GOOGN,Alphabet Inc.,greenblatt,True,3,3,100.0,43.40,4.01,1.28,31.83,2.01,0.43,90.88,1M,—
-GOOGN,Alphabet Inc.,lynch,True,4,4,100.0,43.40,4.01,1.28,31.83,2.01,0.43,90.88,1M,—
-UCFIW,CN Healthy Food Tech Group Corp.,greenblatt,True,3,3,100.0,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-UCFIW,CN Healthy Food Tech Group Corp.,netnet,True,4,4,100.0,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-DECK,DECKERS OUTDOOR CORP,greenblatt,True,3,3,100.0,81.66,11.63,4.76,40.97,3.54,—,52.04,4M,—
-DECK,DECKERS OUTDOOR CORP,buffett,True,5,6,83.3,81.66,11.63,4.76,40.97,3.54,—,52.04,4M,—
-DECK,DECKERS OUTDOOR CORP,piotroski,True,7,9,77.8,81.66,11.63,4.76,40.97,3.54,—,52.04,4M,—
-DECK,DECKERS OUTDOOR CORP,lynch,True,3,4,75.0,81.66,11.63,4.76,40.97,3.54,—,52.04,4M,—
-SON,Sonoco Products Company,piotroski,True,8,9,88.9,47.66,4.73,1.31,27.75,1.05,2.08,90.68,"686,654",—
-SON,Sonoco Products Company,lynch,True,3,4,75.0,47.66,4.73,1.31,27.75,1.05,2.08,90.68,"686,654",—
-EXEL,"EXELIXIS, INC.",lynch,True,4,4,100.0,67.43,24.26,8.79,36.21,3.56,0.32,21.90,2M,—
-EXEL,"EXELIXIS, INC.",piotroski,True,8,9,88.9,67.43,24.26,8.79,36.21,3.56,0.32,21.90,2M,—
-EXEL,"EXELIXIS, INC.",buffett,True,5,6,83.3,67.43,24.26,8.79,36.21,3.56,0.32,21.90,2M,—
-PRI,"Primerica, Inc.",piotroski,True,8,9,88.9,291,12.69,3.89,30.71,—,5.14,196,"339,054",—
-MWA,"MUELLER WATER PRODUCTS, INC.",lynch,True,4,4,100.0,23.90,16.95,3.26,19.26,4.45,0.76,15.24,1M,—
-MWA,"MUELLER WATER PRODUCTS, INC.",piotroski,True,8,9,88.9,23.90,16.95,3.26,19.26,4.45,0.76,15.24,1M,—
-AREC,AMERICAN RESOURCES CORPORATION,greenblatt,True,3,3,100.0,1.36,2.16,1.25,58.44,2.19,0.80,3.92,4M,—
-FN,FABRINET,buffett,True,5,6,83.3,362,27.74,5.35,19.27,2.25,0.59,141,1M,—
-FN,FABRINET,lynch,True,3,4,75.0,362,27.74,5.35,19.27,2.25,0.59,141,1M,—
-AES,THE AES CORPORATION,greenblatt,True,3,3,100.0,15.04,11.94,2.64,22.40,0.77,—,12.70,75M,—
-DAKT,"Daktronics, Inc.",piotroski,True,8,9,88.9,18.94,20.59,3.11,15.09,2.31,—,11.23,"565,664",—
-DAKT,"Daktronics, Inc.",lynch,True,3,4,75.0,18.94,20.59,3.11,15.09,2.31,—,11.23,"565,664",—
-CIM,CHIMERA INVESTMENT CORPORATION,lynch,True,3,4,75.0,6.88,4.00,0.22,8.96,—,5.14,34.44,1M,—
-GL,GLOBE LIFE INC.,piotroski,True,7,9,77.8,152,10.77,2.09,19.44,—,4.16,151,"853,954",—
-SKY,"Champion Homes, Inc.",piotroski,True,8,9,88.9,97.96,26.77,3.52,13.15,2.48,—,47.88,1M,—
-ORI,OLD REPUBLIC INTERNATIONAL CORP,piotroski,True,7,9,77.8,39.92,10.73,1.70,15.82,—,4.05,44.38,2M,—
-BCPC,Balchem Corporation,piotroski,True,9,9,100.0,167,35.10,4.32,12.31,2.07,0.34,64.20,"257,723",—
-BKU,"BankUnited, Inc.",piotroski,True,8,9,88.9,41.53,11.76,1.01,8.79,—,10.47,57.13,"793,983",—
-CURB,Curbline Properties Corp.,piotroski,True,7,9,77.8,28.99,78.35,1.60,2.09,—,0.29,12.29,"887,749",—
-CURB,Curbline Properties Corp.,lynch,True,3,4,75.0,28.99,78.35,1.60,2.09,—,0.29,12.29,"887,749",—
-SPOK,"SPOK HOLDINGS, INC.",piotroski,True,7,9,77.8,10.47,13.96,1.51,10.85,1.18,0.41,10.83,"114,986",—
-AMCR,Amcor plc,piotroski,True,8,9,88.9,44.90,18.87,1.77,9.38,1.25,2.15,36.90,4M,—
-RRX,REGAL REXNORD CORP,piotroski,True,7,9,77.8,171,40.68,1.66,4.08,2.15,—,98.55,"971,308",—
-SHC,SOTERA HEALTH COMPANY,piotroski,True,7,9,77.8,16.06,59.48,7.59,12.86,2.46,4.38,3.59,2M,—
-TLYS,"TILLY’S, INC.",piotroski,True,7,9,77.8,4.04,—,1.43,-20.50,1.25,2.65,—,"168,673",—
-GOOGM,Alphabet Inc.,piotroski,False,6,9,66.7,43.53,4.03,1.28,31.83,2.01,0.43,90.88,2M,—
-GOOGN,Alphabet Inc.,piotroski,False,6,9,66.7,43.40,4.01,1.28,31.83,2.01,0.43,90.88,1M,—
-GOOGM,Alphabet Inc.,netnet,False,2,4,50.0,43.53,4.03,1.28,31.83,2.01,0.43,90.88,2M,—
-GOOGN,Alphabet Inc.,netnet,False,2,4,50.0,43.40,4.01,1.28,31.83,2.01,0.43,90.88,1M,—
-GOOGM,Alphabet Inc.,custom,False,0,0,0.0,43.53,4.03,1.28,31.83,2.01,0.43,90.88,2M,—
-GOOGN,Alphabet Inc.,custom,False,0,0,0.0,43.40,4.01,1.28,31.83,2.01,0.43,90.88,1M,—
-UCFIW,CN Healthy Food Tech Group Corp.,graham,False,5,9,55.6,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-UCFIW,CN Healthy Food Tech Group Corp.,piotroski,False,4,9,44.4,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-UCFIW,CN Healthy Food Tech Group Corp.,buffett,False,2,6,33.3,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
+GOOGN,Alphabet Inc.,graham,True,9,9,100.0,42.63,3.94,1.26,31.83,2.01,0.43,90.88,3M,—
+GOOGN,Alphabet Inc.,buffett,True,6,6,100.0,42.63,3.94,1.26,31.83,2.01,0.43,90.88,3M,—
+GOOGN,Alphabet Inc.,greenblatt,True,3,3,100.0,42.63,3.94,1.26,31.83,2.01,0.43,90.88,3M,—
+GOOGN,Alphabet Inc.,lynch,True,4,4,100.0,42.63,3.94,1.26,31.83,2.01,0.43,90.88,3M,—
+GRBK,"Green Brick Partners, Inc.",buffett,True,6,6,100.0,56.56,8.00,1.34,16.85,—,0.32,82.05,"212,592",—
+GRBK,"Green Brick Partners, Inc.",lynch,True,4,4,100.0,56.56,8.00,1.34,16.85,—,0.32,82.05,"212,592",—
+FRSH,Freshworks Inc.,piotroski,True,8,9,88.9,12.66,20.10,3.60,17.79,2.20,0.55,7.06,3M,—
+MCRI,"MONARCH CASINO & RESORT, INC.",piotroski,True,9,9,100.0,105,19.30,3.64,18.86,0.86,0.33,59.33,"95,529",—
+MCRI,"MONARCH CASINO & RESORT, INC.",lynch,True,4,4,100.0,105,19.30,3.64,18.86,0.86,0.33,59.33,"95,529",—
+MCRI,"MONARCH CASINO & RESORT, INC.",buffett,True,5,6,83.3,105,19.30,3.64,18.86,0.86,0.33,59.33,"95,529",—
+OLED,UNIVERSAL DISPLAY CORPORATION,piotroski,True,7,9,77.8,82.21,16.18,2.22,13.75,10.06,0.12,64.99,"384,927",—
+MTG,MGIC Investment Corp,lynch,True,3,4,75.0,26.86,8.55,1.23,14.34,—,0.29,39.33,3M,—
+AWI,"ARMSTRONG WORLD INDUSTRIES, INC.",piotroski,True,9,9,100.0,181,25.58,8.77,34.27,1.46,—,57.37,"642,305",—
+IPAR,"INTERPARFUMS, INC.",buffett,True,5,6,83.3,139,26.54,5.07,19.12,2.99,—,56.84,"196,121",—
+IPAR,"INTERPARFUMS, INC.",lynch,True,3,4,75.0,139,26.54,5.07,19.12,2.99,—,56.84,"196,121",—
+GFF,GRIFFON CORP,lynch,True,3,4,75.0,106,15.04,15.74,105,2.66,4.60,32.82,"221,380",—
+DFH,"DREAM FINDERS HOMES, INC.",lynch,True,3,4,75.0,10.82,5.06,0.77,15.25,—,1.49,26.02,"922,999",—
+EBF,"ENNIS, INC.",piotroski,True,7,9,77.8,19.21,11.57,1.60,13.81,3.72,0.16,21.19,"218,705",—
+EBF,"ENNIS, INC.",lynch,True,3,4,75.0,19.21,11.57,1.60,13.81,3.72,0.16,21.19,"218,705",—
+EVR,EVERCORE INC.,buffett,True,5,6,83.3,300,21.37,6.23,29.14,2.16,1.50,123,"414,162",—
+EVR,EVERCORE INC.,piotroski,True,7,9,77.8,300,21.37,6.23,29.14,2.16,1.50,123,"414,162",—
+LOPE,"GRAND CANYON EDUCATION, INC.",buffett,True,5,6,83.3,111,14.37,4.16,28.94,3.65,0.33,68.00,"304,191",—
+ACLS,AXCELIS TECHNOLOGIES INC,lynch,True,3,4,75.0,105,27.67,3.22,11.62,4.77,0.32,52.85,"294,600",—
+PLUS,ePlus inc.,piotroski,True,7,9,77.8,99.25,19.73,2.45,12.41,2.24,0.68,67.73,"180,570",—
+GEO,"The GEO Group, Inc.",piotroski,True,7,9,77.8,33.39,18.35,3.10,16.89,2.01,—,21.01,4M,—
+INVH,Invitation Homes Inc.,piotroski,True,7,9,77.8,27.96,29.13,1.80,6.17,—,0.96,18.32,5M,—
+DLX,DELUXE CORPORATION,piotroski,True,7,9,77.8,22.33,12.41,1.49,12.06,1.04,—,24.61,1M,—
+SIRI,SIRIUS XM HOLDINGS INC.,lynch,True,3,4,75.0,33.33,14.95,1.03,6.96,0.30,1.36,40.31,4M,—
+WOR,"WORTHINGTON ENTERPRISES, INC",piotroski,True,8,9,88.9,57.98,18.46,2.81,15.20,2.37,0.80,38.20,"292,085",—
+III,Information Services Group Inc.,piotroski,True,7,9,77.8,6.46,34.00,3.43,9.87,2.34,1.23,2.84,"257,747",—
+JJSF,J&J SNACK FOODS CORP.,piotroski,True,7,9,77.8,91.92,24.32,1.91,7.84,2.29,—,64.01,"204,803",—
+SONO,"SONOS, INC.",piotroski,True,7,9,77.8,18.92,25.92,5.97,23.12,1.50,1.42,7.21,2M,—
+HGV,Hilton Grand Vacations Inc.,piotroski,True,8,9,88.9,43.97,49.40,3.12,6.28,—,7.83,16.80,3M,—
+PBI,PITNEY BOWES INC,piotroski,True,7,9,77.8,15.23,18.13,—,-18.03,0.71,-4.95,—,2M,—
+WRBY,Warby Parker Inc.,piotroski,True,7,9,77.8,23.05,"2,305",7.84,0.45,2.35,0.96,0.81,2M,—
+EVCM,EverCommerce Inc.,piotroski,True,7,9,77.8,5.78,57.80,1.48,2.45,2.11,0.91,2.96,"225,955",—
+TRLV,TRULIEVE CANNABIS CORP.,piotroski,True,8,9,88.9,9.59,—,1.61,-10.70,4.43,1.36,—,2M,—
+AVNW,"AVIAT NETWORKS, INC.",piotroski,True,7,9,77.8,18.85,99.21,0.92,0.95,1.97,1.24,9.37,"229,852",—
+TDAY,"USA TODAY CO., INC.",piotroski,True,7,9,77.8,6.51,651,6.13,1.13,0.75,10.85,0.49,2M,—
+GOOGN,Alphabet Inc.,piotroski,False,6,9,66.7,42.63,3.94,1.26,31.83,2.01,0.43,90.88,3M,—
+GOOGN,Alphabet Inc.,netnet,False,2,4,50.0,42.63,3.94,1.26,31.83,2.01,0.43,90.88,3M,—
+GOOGN,Alphabet Inc.,custom,False,0,0,0.0,42.63,3.94,1.26,31.83,2.01,0.43,90.88,3M,—
+GRBK,"Green Brick Partners, Inc.",graham,False,7,9,77.8,56.56,8.00,1.34,16.85,—,0.32,82.05,"212,592",—
+GRBK,"Green Brick Partners, Inc.",greenblatt,False,2,3,66.7,56.56,8.00,1.34,16.85,—,0.32,82.05,"212,592",—
+GRBK,"Green Brick Partners, Inc.",piotroski,False,4,9,44.4,56.56,8.00,1.34,16.85,—,0.32,82.05,"212,592",—
+GRBK,"Green Brick Partners, Inc.",netnet,False,1,4,25.0,56.56,8.00,1.34,16.85,—,0.32,82.05,"212,592",—
+GRBK,"Green Brick Partners, Inc.",custom,False,0,0,0.0,56.56,8.00,1.34,16.85,—,0.32,82.05,"212,592",—
+FRSH,Freshworks Inc.,buffett,False,3,6,50.0,12.66,20.10,3.60,17.79,2.20,0.55,7.06,3M,—
+FRSH,Freshworks Inc.,lynch,False,2,4,50.0,12.66,20.10,3.60,17.79,2.20,0.55,7.06,3M,—
+FRSH,Freshworks Inc.,netnet,False,2,4,50.0,12.66,20.10,3.60,17.79,2.20,0.55,7.06,3M,—
