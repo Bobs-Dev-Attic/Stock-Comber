@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-LPG,DORIAN LPG LTD.,lynch,True,4,4,100.0,46.20,10.18,1.73,17.00,2.67,0.64,52.25,"535,980",—
-LPG,DORIAN LPG LTD.,piotroski,True,8,9,88.9,46.20,10.18,1.73,17.00,2.67,0.64,52.25,"535,980",—
-MWA,"MUELLER WATER PRODUCTS, INC.",lynch,True,4,4,100.0,23.85,16.91,3.26,19.26,4.45,0.76,15.24,1M,—
-MWA,"MUELLER WATER PRODUCTS, INC.",piotroski,True,8,9,88.9,23.85,16.91,3.26,19.26,4.45,0.76,15.24,1M,—
-BRBR,"BellRing Brands, Inc.",lynch,True,4,4,100.0,16.95,13.56,—,-34.64,3.20,-2.99,—,3M,—
-TRNO,Terreno Realty Corp,lynch,True,4,4,100.0,65.18,16.67,1.61,9.72,—,0.30,59.59,"597,607",—
-HL,HECLA MINING CO/DE/,piotroski,True,8,9,88.9,12.89,26.31,3.26,12.41,2.72,0.37,6.60,50M,—
-MHO,"M/I HOMES, INC.",lynch,True,3,4,75.0,129,8.76,1.12,12.73,—,0.51,196,"341,765",—
-CVCO,"CAVCO INDUSTRIES, INC.",piotroski,True,8,9,88.9,691,28.83,4.98,17.27,2.46,0.35,274,"135,615",—
-CVCO,"CAVCO INDUSTRIES, INC.",buffett,True,5,6,83.3,691,28.83,4.98,17.27,2.46,0.35,274,"135,615",—
-CVCO,"CAVCO INDUSTRIES, INC.",lynch,True,3,4,75.0,691,28.83,4.98,17.27,2.46,0.35,274,"135,615",—
-LMB,"LIMBACH HOLDINGS, INC.",piotroski,True,7,9,77.8,58.14,18.00,3.59,19.97,1.44,0.95,34.31,"100,600",—
-LMB,"LIMBACH HOLDINGS, INC.",lynch,True,3,4,75.0,58.14,18.00,3.59,19.97,1.44,0.95,34.31,"100,600",—
-WNC,WABASH NATIONAL CORPORATION,greenblatt,True,3,3,100.0,11.23,2.21,1.28,57.56,1.39,2.18,31.68,"412,835",—
-ACEL,"Accel Entertainment, Inc.",piotroski,True,7,9,77.8,13.53,22.55,4.33,19.09,2.61,—,6.49,"293,180",—
-TILE,INTERFACE INC,piotroski,True,8,9,88.9,30.51,15.57,2.82,18.12,2.34,0.88,21.85,"474,230",—
-EGP,"EASTGROUP PROPERTIES, INC.",piotroski,True,7,9,77.8,196,40.21,2.96,7.36,—,0.55,85.17,"546,041",—
-EGP,"EASTGROUP PROPERTIES, INC.",lynch,True,3,4,75.0,196,40.21,2.96,7.36,—,0.55,85.17,"546,041",—
-OGE,OGE ENERGY CORP.,piotroski,True,7,9,77.8,52.09,22.45,2.12,9.46,0.78,1.89,35.82,2M,—
-ESE,ESCO TECHNOLOGIES INC,piotroski,True,7,9,77.8,232,40.87,3.59,8.78,1.39,0.44,90.77,"354,355",—
-ESE,ESCO TECHNOLOGIES INC,lynch,True,3,4,75.0,232,40.87,3.59,8.78,1.39,0.44,90.77,"354,355",—
-NDSN,NORDSON CORPORATION,buffett,True,5,6,83.3,339,39.79,6.33,15.92,1.64,—,101,"320,544",—
-NDSN,NORDSON CORPORATION,piotroski,True,7,9,77.8,339,39.79,6.33,15.92,1.64,—,101,"320,544",—
-ROAD,"CONSTRUCTION PARTNERS, INC.",piotroski,True,7,9,77.8,78.62,31.08,3.93,12.62,1.60,2.48,33.76,"484,456",—
-ROAD,"CONSTRUCTION PARTNERS, INC.",lynch,True,3,4,75.0,78.62,31.08,3.93,12.62,1.60,2.48,33.76,"484,456",—
-BJ,"BJ’S WHOLESALE CLUB HOLDINGS, INC.",piotroski,True,8,9,88.9,101,23.08,6.08,26.32,0.75,2.42,40.50,2M,—
-CBU,"COMMUNITY FINANCIAL SYSTEM, INC.",piotroski,True,8,9,88.9,60.22,15.17,1.59,10.49,—,7.63,58.24,"387,708",—
-MD,"Pediatrix Medical Group, Inc.",piotroski,True,7,9,77.8,29.94,15.43,2.95,19.10,1.66,1.59,21.05,"505,300",—
-LB,LandBridge Corporation,piotroski,True,7,9,77.8,80.70,85.85,18.15,8.85,4.87,1.68,9.70,"297,565",—
-RH,RH,piotroski,True,8,9,88.9,98.39,15.59,32.13,206,1.19,78.80,20.85,1M,—
-PBI,PITNEY BOWES INC,piotroski,True,7,9,77.8,14.85,17.68,—,-18.03,0.71,-4.95,—,2M,—
-INNV,InnovAge Holding Corp.,piotroski,True,7,9,77.8,9.64,—,5.55,-1.08,1.05,1.23,—,"301,457",—
-VSAT,"VIASAT, INC.",piotroski,True,7,9,77.8,74.97,—,2.17,-0.73,2.41,2.25,—,3M,—
-J,Jacobs Solutions Inc.,piotroski,True,7,9,77.8,154,46.16,5.46,11.41,1.28,—,46.07,"721,667",—
-IAUM,iShares Gold Trust Micro,lynch,False,2,4,50.0,37.28,2.20,—,—,—,—,—,2M,—
-IAUM,iShares Gold Trust Micro,graham,False,3,9,33.3,37.28,2.20,—,—,—,—,—,2M,—
-IAUM,iShares Gold Trust Micro,greenblatt,False,1,3,33.3,37.28,2.20,—,—,—,—,—,2M,—
-IAUM,iShares Gold Trust Micro,netnet,False,1,4,25.0,37.28,2.20,—,—,—,—,—,2M,—
-IAUM,iShares Gold Trust Micro,buffett,False,1,6,16.7,37.28,2.20,—,—,—,—,—,2M,—
-IAUM,iShares Gold Trust Micro,piotroski,False,0,9,0.0,37.28,2.20,—,—,—,—,—,2M,—
-IAUM,iShares Gold Trust Micro,custom,False,0,0,0.0,37.28,2.20,—,—,—,—,—,2M,—
-LPG,DORIAN LPG LTD.,graham,False,6,9,66.7,46.20,10.18,1.73,17.00,2.67,0.64,52.25,"535,980",—
-LPG,DORIAN LPG LTD.,buffett,False,4,6,66.7,46.20,10.18,1.73,17.00,2.67,0.64,52.25,"535,980",—
-LPG,DORIAN LPG LTD.,greenblatt,False,2,3,66.7,46.20,10.18,1.73,17.00,2.67,0.64,52.25,"535,980",—
-LPG,DORIAN LPG LTD.,netnet,False,1,4,25.0,46.20,10.18,1.73,17.00,2.67,0.64,52.25,"535,980",—
-LPG,DORIAN LPG LTD.,custom,False,0,0,0.0,46.20,10.18,1.73,17.00,2.67,0.64,52.25,"535,980",—
-SABR,Sabre Corporation,greenblatt,False,2,3,66.7,1.96,1.46,—,-50.61,1.07,—,—,6M,—
-SABR,Sabre Corporation,piotroski,False,5,9,55.6,1.96,1.46,—,-50.61,1.07,—,—,6M,—
-SABR,Sabre Corporation,lynch,False,1,4,25.0,1.96,1.46,—,-50.61,1.07,—,—,6M,—
-SABR,Sabre Corporation,netnet,False,1,4,25.0,1.96,1.46,—,-50.61,1.07,—,—,6M,—
+GOOGN,Alphabet Inc.,graham,True,9,9,100.0,42.06,3.89,1.24,31.83,2.01,0.43,90.88,"237,224",—
+GOOGN,Alphabet Inc.,buffett,True,6,6,100.0,42.06,3.89,1.24,31.83,2.01,0.43,90.88,"237,224",—
+GOOGN,Alphabet Inc.,greenblatt,True,3,3,100.0,42.06,3.89,1.24,31.83,2.01,0.43,90.88,"237,224",—
+GOOGN,Alphabet Inc.,lynch,True,4,4,100.0,42.06,3.89,1.24,31.83,2.01,0.43,90.88,"237,224",—
+AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,greenblatt,True,3,3,100.0,26.84,8.80,2.12,24.09,2.39,0.33,29.47,1M,—
+SPIR,"SPIRE GLOBAL, INC.",greenblatt,True,3,3,100.0,8.54,5.73,2.42,45.43,1.30,0.87,10.89,"394,066",—
+TDW,TIDEWATER INC,piotroski,True,8,9,88.9,78.56,11.83,2.90,24.51,2.90,—,63.60,"567,145",—
+TOL,"Toll Brothers, Inc.",lynch,True,4,4,100.0,144,10.67,1.74,16.28,—,0.75,159,"996,057",—
+TOL,"Toll Brothers, Inc.",buffett,True,5,6,83.3,144,10.67,1.74,16.28,—,0.75,159,"996,057",—
+OTTR,OTTER TAIL CORPORATION,lynch,True,3,4,75.0,77.83,11.88,1.76,14.82,2.28,—,80.71,"25,036",—
+EZPW,"EZCORP, INC.",graham,True,8,9,88.9,23.95,11.57,1.68,13.91,4.54,0.87,25.76,1M,—
+EZPW,"EZCORP, INC.",piotroski,True,8,9,88.9,23.95,11.57,1.68,13.91,4.54,0.87,25.76,1M,—
+OTEX,OPEN TEXT CORP,piotroski,True,9,9,100.0,22.88,8.87,1.42,16.02,0.81,—,30.57,3M,—
+OTEX,OPEN TEXT CORP,lynch,True,3,4,75.0,22.88,8.87,1.42,16.02,0.81,—,30.57,3M,—
+EG,"EVEREST GROUP, LTD.",piotroski,True,7,9,77.8,418,11.07,1.13,10.29,—,3.04,562,"42,693",—
+EG,"EVEREST GROUP, LTD.",lynch,True,3,4,75.0,418,11.07,1.13,10.29,—,3.04,562,"42,693",—
+ACLS,AXCELIS TECHNOLOGIES INC,lynch,True,3,4,75.0,104,27.27,3.17,11.62,4.77,0.32,52.85,"83,620",—
+AYI,ACUITY INC,piotroski,True,8,9,88.9,333,19.56,3.49,17.86,1.69,0.64,191,"329,169",—
+OPY,OPPENHEIMER HOLDINGS INC.,piotroski,True,7,9,77.8,86.10,6.60,1.00,15.08,—,2.77,159,"43,722",—
+USAC,"USA Compression Partners, LP",piotroski,True,7,9,77.8,24.03,—,—,—,1.27,—,—,"261,278",—
+BBWI,"BATH & BODY WORKS, INC.",greenblatt,True,3,3,100.0,18.04,5.80,—,-50.66,1.27,—,—,1M,—
+RH,RH,piotroski,True,8,9,88.9,101,16.00,32.97,206,1.19,78.80,20.85,"379,673",—
+BBY,"BEST BUY CO., INC.",piotroski,True,8,9,88.9,104,20.72,7.47,36.07,1.11,—,39.81,2M,—
+AIOT,"POWERFLEET, INC.",piotroski,True,7,9,77.8,2.30,—,0.65,-4.32,1.13,1.00,—,"973,223",—
+SENS,"Senseonics Holdings, Inc.",piotroski,True,7,9,77.8,9.01,—,6.16,-113,4.83,1.07,—,"804,488",—
+USNA,"USANA HEALTH SCIENCES, INC.",piotroski,True,7,9,77.8,13.25,22.84,0.46,2.02,2.24,0.29,19.35,"80,293",—
+VREX,VAREX IMAGING CORPORATION,piotroski,True,7,9,77.8,18.18,202,1.54,0.73,3.37,1.15,4.89,"638,726",—
+TLYS,"TILLY’S, INC.",piotroski,True,7,9,77.8,2.87,—,1.01,-20.50,1.25,2.65,—,"328,633",—
+GOOGN,Alphabet Inc.,piotroski,False,6,9,66.7,42.06,3.89,1.24,31.83,2.01,0.43,90.88,"237,224",—
+GOOGN,Alphabet Inc.,netnet,False,2,4,50.0,42.06,3.89,1.24,31.83,2.01,0.43,90.88,"237,224",—
+GOOGN,Alphabet Inc.,custom,False,0,0,0.0,42.06,3.89,1.24,31.83,2.01,0.43,90.88,"237,224",—
+AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,buffett,False,4,6,66.7,26.84,8.80,2.12,24.09,2.39,0.33,29.47,1M,—
+AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,piotroski,False,6,9,66.7,26.84,8.80,2.12,24.09,2.39,0.33,29.47,1M,—
+AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,graham,False,5,9,55.6,26.84,8.80,2.12,24.09,2.39,0.33,29.47,1M,—
+AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,lynch,False,2,4,50.0,26.84,8.80,2.12,24.09,2.39,0.33,29.47,1M,—
+AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,netnet,False,2,4,50.0,26.84,8.80,2.12,24.09,2.39,0.33,29.47,1M,—
+AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,custom,False,0,0,0.0,26.84,8.80,2.12,24.09,2.39,0.33,29.47,1M,—
+SPIR,"SPIRE GLOBAL, INC.",piotroski,False,5,9,55.6,8.54,5.73,2.42,45.43,1.30,0.87,10.89,"394,066",—
+SPIR,"SPIRE GLOBAL, INC.",graham,False,4,9,44.4,8.54,5.73,2.42,45.43,1.30,0.87,10.89,"394,066",—
+SPIR,"SPIRE GLOBAL, INC.",buffett,False,2,6,33.3,8.54,5.73,2.42,45.43,1.30,0.87,10.89,"394,066",—
+SPIR,"SPIRE GLOBAL, INC.",lynch,False,1,4,25.0,8.54,5.73,2.42,45.43,1.30,0.87,10.89,"394,066",—
+SPIR,"SPIRE GLOBAL, INC.",netnet,False,1,4,25.0,8.54,5.73,2.42,45.43,1.30,0.87,10.89,"394,066",—
+SPIR,"SPIRE GLOBAL, INC.",custom,False,0,0,0.0,8.54,5.73,2.42,45.43,1.30,0.87,10.89,"394,066",—
+TDW,TIDEWATER INC,greenblatt,False,2,3,66.7,78.56,11.83,2.90,24.51,2.90,—,63.60,"567,145",—
+TDW,TIDEWATER INC,buffett,False,3,6,50.0,78.56,11.83,2.90,24.51,2.90,—,63.60,"567,145",—
+TDW,TIDEWATER INC,graham,False,4,9,44.4,78.56,11.83,2.90,24.51,2.90,—,63.60,"567,145",—
+TDW,TIDEWATER INC,lynch,False,1,4,25.0,78.56,11.83,2.90,24.51,2.90,—,63.60,"567,145",—
+TDW,TIDEWATER INC,netnet,False,1,4,25.0,78.56,11.83,2.90,24.51,2.90,—,63.60,"567,145",—
+TDW,TIDEWATER INC,custom,False,0,0,0.0,78.56,11.83,2.90,24.51,2.90,—,63.60,"567,145",—
+TOL,"Toll Brothers, Inc.",graham,False,6,9,66.7,144,10.67,1.74,16.28,—,0.75,159,"996,057",—

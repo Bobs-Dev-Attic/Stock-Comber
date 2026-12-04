@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-04 07:27 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-04 16:09 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **34** strategy matches passed.
+Screened **75** companies · **28** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| LPG | DORIAN LPG LTD. | lynch | ✅ | 100% | 46.20 | 10.18 | 1.73 | 17.00 | 2.67 | 0.64 | 535,980 | — |
-| LPG | DORIAN LPG LTD. | piotroski | ✅ | 89% | 46.20 | 10.18 | 1.73 | 17.00 | 2.67 | 0.64 | 535,980 | — |
-| MWA | MUELLER WATER PRODUCTS, INC. | lynch | ✅ | 100% | 23.85 | 16.91 | 3.26 | 19.26 | 4.45 | 0.76 | 1M | — |
-| MWA | MUELLER WATER PRODUCTS, INC. | piotroski | ✅ | 89% | 23.85 | 16.91 | 3.26 | 19.26 | 4.45 | 0.76 | 1M | — |
-| BRBR | BellRing Brands, Inc. | lynch | ✅ | 100% | 16.95 | 13.56 | — | -34.64 | 3.20 | -2.99 | 3M | — |
-| TRNO | Terreno Realty Corp | lynch | ✅ | 100% | 65.18 | 16.67 | 1.61 | 9.72 | — | 0.30 | 597,607 | — |
-| HL | HECLA MINING CO/DE/ | piotroski | ✅ | 89% | 12.89 | 26.31 | 3.26 | 12.41 | 2.72 | 0.37 | 50M | — |
-| MHO | M/I HOMES, INC. | lynch | ✅ | 75% | 129 | 8.76 | 1.12 | 12.73 | — | 0.51 | 341,765 | — |
-| CVCO | CAVCO INDUSTRIES, INC. | piotroski | ✅ | 89% | 691 | 28.83 | 4.98 | 17.27 | 2.46 | 0.35 | 135,615 | — |
-| CVCO | CAVCO INDUSTRIES, INC. | buffett | ✅ | 83% | 691 | 28.83 | 4.98 | 17.27 | 2.46 | 0.35 | 135,615 | — |
-| CVCO | CAVCO INDUSTRIES, INC. | lynch | ✅ | 75% | 691 | 28.83 | 4.98 | 17.27 | 2.46 | 0.35 | 135,615 | — |
-| LMB | LIMBACH HOLDINGS, INC. | piotroski | ✅ | 78% | 58.14 | 18.00 | 3.59 | 19.97 | 1.44 | 0.95 | 100,600 | — |
-| LMB | LIMBACH HOLDINGS, INC. | lynch | ✅ | 75% | 58.14 | 18.00 | 3.59 | 19.97 | 1.44 | 0.95 | 100,600 | — |
-| WNC | WABASH NATIONAL CORPORATION | greenblatt | ✅ | 100% | 11.23 | 2.21 | 1.28 | 57.56 | 1.39 | 2.18 | 412,835 | — |
-| ACEL | Accel Entertainment, Inc. | piotroski | ✅ | 78% | 13.53 | 22.55 | 4.33 | 19.09 | 2.61 | — | 293,180 | — |
-| TILE | INTERFACE INC | piotroski | ✅ | 89% | 30.51 | 15.57 | 2.82 | 18.12 | 2.34 | 0.88 | 474,230 | — |
-| EGP | EASTGROUP PROPERTIES, INC. | piotroski | ✅ | 78% | 196 | 40.21 | 2.96 | 7.36 | — | 0.55 | 546,041 | — |
-| EGP | EASTGROUP PROPERTIES, INC. | lynch | ✅ | 75% | 196 | 40.21 | 2.96 | 7.36 | — | 0.55 | 546,041 | — |
-| OGE | OGE ENERGY CORP. | piotroski | ✅ | 78% | 52.09 | 22.45 | 2.12 | 9.46 | 0.78 | 1.89 | 2M | — |
-| ESE | ESCO TECHNOLOGIES INC | piotroski | ✅ | 78% | 232 | 40.87 | 3.59 | 8.78 | 1.39 | 0.44 | 354,355 | — |
-| ESE | ESCO TECHNOLOGIES INC | lynch | ✅ | 75% | 232 | 40.87 | 3.59 | 8.78 | 1.39 | 0.44 | 354,355 | — |
-| NDSN | NORDSON CORPORATION | buffett | ✅ | 83% | 339 | 39.79 | 6.33 | 15.92 | 1.64 | — | 320,544 | — |
-| NDSN | NORDSON CORPORATION | piotroski | ✅ | 78% | 339 | 39.79 | 6.33 | 15.92 | 1.64 | — | 320,544 | — |
-| ROAD | CONSTRUCTION PARTNERS, INC. | piotroski | ✅ | 78% | 78.62 | 31.08 | 3.93 | 12.62 | 1.60 | 2.48 | 484,456 | — |
-| ROAD | CONSTRUCTION PARTNERS, INC. | lynch | ✅ | 75% | 78.62 | 31.08 | 3.93 | 12.62 | 1.60 | 2.48 | 484,456 | — |
-| BJ | BJ’S WHOLESALE CLUB HOLDINGS | piotroski | ✅ | 89% | 101 | 23.08 | 6.08 | 26.32 | 0.75 | 2.42 | 2M | — |
-| CBU | COMMUNITY FINANCIAL SYSTEM,  | piotroski | ✅ | 89% | 60.22 | 15.17 | 1.59 | 10.49 | — | 7.63 | 387,708 | — |
-| MD | Pediatrix Medical Group, Inc | piotroski | ✅ | 78% | 29.94 | 15.43 | 2.95 | 19.10 | 1.66 | 1.59 | 505,300 | — |
-| LB | LandBridge Corporation | piotroski | ✅ | 78% | 80.70 | 85.85 | 18.15 | 8.85 | 4.87 | 1.68 | 297,565 | — |
-| RH | RH | piotroski | ✅ | 89% | 98.39 | 15.59 | 32.13 | 206 | 1.19 | 78.80 | 1M | — |
-| PBI | PITNEY BOWES INC | piotroski | ✅ | 78% | 14.85 | 17.68 | — | -18.03 | 0.71 | -4.95 | 2M | — |
-| INNV | InnovAge Holding Corp. | piotroski | ✅ | 78% | 9.64 | — | 5.55 | -1.08 | 1.05 | 1.23 | 301,457 | — |
-| VSAT | VIASAT, INC. | piotroski | ✅ | 78% | 74.97 | — | 2.17 | -0.73 | 2.41 | 2.25 | 3M | — |
-| J | Jacobs Solutions Inc. | piotroski | ✅ | 78% | 154 | 46.16 | 5.46 | 11.41 | 1.28 | — | 721,667 | — |
-| IAUM | iShares Gold Trust Micro | lynch | ▫️ | 50% | 37.28 | 2.20 | — | — | — | — | 2M | — |
-| IAUM | iShares Gold Trust Micro | graham | ▫️ | 33% | 37.28 | 2.20 | — | — | — | — | 2M | — |
-| IAUM | iShares Gold Trust Micro | greenblatt | ▫️ | 33% | 37.28 | 2.20 | — | — | — | — | 2M | — |
-| IAUM | iShares Gold Trust Micro | netnet | ▫️ | 25% | 37.28 | 2.20 | — | — | — | — | 2M | — |
-| IAUM | iShares Gold Trust Micro | buffett | ▫️ | 17% | 37.28 | 2.20 | — | — | — | — | 2M | — |
-| IAUM | iShares Gold Trust Micro | piotroski | ▫️ | 0% | 37.28 | 2.20 | — | — | — | — | 2M | — |
-| IAUM | iShares Gold Trust Micro | custom | ▫️ | 0% | 37.28 | 2.20 | — | — | — | — | 2M | — |
-| LPG | DORIAN LPG LTD. | graham | ▫️ | 67% | 46.20 | 10.18 | 1.73 | 17.00 | 2.67 | 0.64 | 535,980 | — |
-| LPG | DORIAN LPG LTD. | buffett | ▫️ | 67% | 46.20 | 10.18 | 1.73 | 17.00 | 2.67 | 0.64 | 535,980 | — |
-| LPG | DORIAN LPG LTD. | greenblatt | ▫️ | 67% | 46.20 | 10.18 | 1.73 | 17.00 | 2.67 | 0.64 | 535,980 | — |
-| LPG | DORIAN LPG LTD. | netnet | ▫️ | 25% | 46.20 | 10.18 | 1.73 | 17.00 | 2.67 | 0.64 | 535,980 | — |
-| LPG | DORIAN LPG LTD. | custom | ▫️ | 0% | 46.20 | 10.18 | 1.73 | 17.00 | 2.67 | 0.64 | 535,980 | — |
-| SABR | Sabre Corporation | greenblatt | ▫️ | 67% | 1.96 | 1.46 | — | -50.61 | 1.07 | — | 6M | — |
-| SABR | Sabre Corporation | piotroski | ▫️ | 56% | 1.96 | 1.46 | — | -50.61 | 1.07 | — | 6M | — |
-| SABR | Sabre Corporation | lynch | ▫️ | 25% | 1.96 | 1.46 | — | -50.61 | 1.07 | — | 6M | — |
-| SABR | Sabre Corporation | netnet | ▫️ | 25% | 1.96 | 1.46 | — | -50.61 | 1.07 | — | 6M | — |
+| GOOGN | Alphabet Inc. | graham | ✅ | 100% | 42.06 | 3.89 | 1.24 | 31.83 | 2.01 | 0.43 | 237,224 | — |
+| GOOGN | Alphabet Inc. | buffett | ✅ | 100% | 42.06 | 3.89 | 1.24 | 31.83 | 2.01 | 0.43 | 237,224 | — |
+| GOOGN | Alphabet Inc. | greenblatt | ✅ | 100% | 42.06 | 3.89 | 1.24 | 31.83 | 2.01 | 0.43 | 237,224 | — |
+| GOOGN | Alphabet Inc. | lynch | ✅ | 100% | 42.06 | 3.89 | 1.24 | 31.83 | 2.01 | 0.43 | 237,224 | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | greenblatt | ✅ | 100% | 26.84 | 8.80 | 2.12 | 24.09 | 2.39 | 0.33 | 1M | — |
+| SPIR | SPIRE GLOBAL, INC. | greenblatt | ✅ | 100% | 8.54 | 5.73 | 2.42 | 45.43 | 1.30 | 0.87 | 394,066 | — |
+| TDW | TIDEWATER INC | piotroski | ✅ | 89% | 78.56 | 11.83 | 2.90 | 24.51 | 2.90 | — | 567,145 | — |
+| TOL | Toll Brothers, Inc. | lynch | ✅ | 100% | 144 | 10.67 | 1.74 | 16.28 | — | 0.75 | 996,057 | — |
+| TOL | Toll Brothers, Inc. | buffett | ✅ | 83% | 144 | 10.67 | 1.74 | 16.28 | — | 0.75 | 996,057 | — |
+| OTTR | OTTER TAIL CORPORATION | lynch | ✅ | 75% | 77.83 | 11.88 | 1.76 | 14.82 | 2.28 | — | 25,036 | — |
+| EZPW | EZCORP, INC. | graham | ✅ | 89% | 23.95 | 11.57 | 1.68 | 13.91 | 4.54 | 0.87 | 1M | — |
+| EZPW | EZCORP, INC. | piotroski | ✅ | 89% | 23.95 | 11.57 | 1.68 | 13.91 | 4.54 | 0.87 | 1M | — |
+| OTEX | OPEN TEXT CORP | piotroski | ✅ | 100% | 22.88 | 8.87 | 1.42 | 16.02 | 0.81 | — | 3M | — |
+| OTEX | OPEN TEXT CORP | lynch | ✅ | 75% | 22.88 | 8.87 | 1.42 | 16.02 | 0.81 | — | 3M | — |
+| EG | EVEREST GROUP, LTD. | piotroski | ✅ | 78% | 418 | 11.07 | 1.13 | 10.29 | — | 3.04 | 42,693 | — |
+| EG | EVEREST GROUP, LTD. | lynch | ✅ | 75% | 418 | 11.07 | 1.13 | 10.29 | — | 3.04 | 42,693 | — |
+| ACLS | AXCELIS TECHNOLOGIES INC | lynch | ✅ | 75% | 104 | 27.27 | 3.17 | 11.62 | 4.77 | 0.32 | 83,620 | — |
+| AYI | ACUITY INC | piotroski | ✅ | 89% | 333 | 19.56 | 3.49 | 17.86 | 1.69 | 0.64 | 329,169 | — |
+| OPY | OPPENHEIMER HOLDINGS INC. | piotroski | ✅ | 78% | 86.10 | 6.60 | 1.00 | 15.08 | — | 2.77 | 43,722 | — |
+| USAC | USA Compression Partners, LP | piotroski | ✅ | 78% | 24.03 | — | — | — | 1.27 | — | 261,278 | — |
+| BBWI | BATH & BODY WORKS, INC. | greenblatt | ✅ | 100% | 18.04 | 5.80 | — | -50.66 | 1.27 | — | 1M | — |
+| RH | RH | piotroski | ✅ | 89% | 101 | 16.00 | 32.97 | 206 | 1.19 | 78.80 | 379,673 | — |
+| BBY | BEST BUY CO., INC. | piotroski | ✅ | 89% | 104 | 20.72 | 7.47 | 36.07 | 1.11 | — | 2M | — |
+| AIOT | POWERFLEET, INC. | piotroski | ✅ | 78% | 2.30 | — | 0.65 | -4.32 | 1.13 | 1.00 | 973,223 | — |
+| SENS | Senseonics Holdings, Inc. | piotroski | ✅ | 78% | 9.01 | — | 6.16 | -113 | 4.83 | 1.07 | 804,488 | — |
+| USNA | USANA HEALTH SCIENCES, INC. | piotroski | ✅ | 78% | 13.25 | 22.84 | 0.46 | 2.02 | 2.24 | 0.29 | 80,293 | — |
+| VREX | VAREX IMAGING CORPORATION | piotroski | ✅ | 78% | 18.18 | 202 | 1.54 | 0.73 | 3.37 | 1.15 | 638,726 | — |
+| TLYS | TILLY’S, INC. | piotroski | ✅ | 78% | 2.87 | — | 1.01 | -20.50 | 1.25 | 2.65 | 328,633 | — |
+| GOOGN | Alphabet Inc. | piotroski | ▫️ | 67% | 42.06 | 3.89 | 1.24 | 31.83 | 2.01 | 0.43 | 237,224 | — |
+| GOOGN | Alphabet Inc. | netnet | ▫️ | 50% | 42.06 | 3.89 | 1.24 | 31.83 | 2.01 | 0.43 | 237,224 | — |
+| GOOGN | Alphabet Inc. | custom | ▫️ | 0% | 42.06 | 3.89 | 1.24 | 31.83 | 2.01 | 0.43 | 237,224 | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | buffett | ▫️ | 67% | 26.84 | 8.80 | 2.12 | 24.09 | 2.39 | 0.33 | 1M | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | piotroski | ▫️ | 67% | 26.84 | 8.80 | 2.12 | 24.09 | 2.39 | 0.33 | 1M | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | graham | ▫️ | 56% | 26.84 | 8.80 | 2.12 | 24.09 | 2.39 | 0.33 | 1M | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | lynch | ▫️ | 50% | 26.84 | 8.80 | 2.12 | 24.09 | 2.39 | 0.33 | 1M | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | netnet | ▫️ | 50% | 26.84 | 8.80 | 2.12 | 24.09 | 2.39 | 0.33 | 1M | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | custom | ▫️ | 0% | 26.84 | 8.80 | 2.12 | 24.09 | 2.39 | 0.33 | 1M | — |
+| SPIR | SPIRE GLOBAL, INC. | piotroski | ▫️ | 56% | 8.54 | 5.73 | 2.42 | 45.43 | 1.30 | 0.87 | 394,066 | — |
+| SPIR | SPIRE GLOBAL, INC. | graham | ▫️ | 44% | 8.54 | 5.73 | 2.42 | 45.43 | 1.30 | 0.87 | 394,066 | — |
+| SPIR | SPIRE GLOBAL, INC. | buffett | ▫️ | 33% | 8.54 | 5.73 | 2.42 | 45.43 | 1.30 | 0.87 | 394,066 | — |
+| SPIR | SPIRE GLOBAL, INC. | lynch | ▫️ | 25% | 8.54 | 5.73 | 2.42 | 45.43 | 1.30 | 0.87 | 394,066 | — |
+| SPIR | SPIRE GLOBAL, INC. | netnet | ▫️ | 25% | 8.54 | 5.73 | 2.42 | 45.43 | 1.30 | 0.87 | 394,066 | — |
+| SPIR | SPIRE GLOBAL, INC. | custom | ▫️ | 0% | 8.54 | 5.73 | 2.42 | 45.43 | 1.30 | 0.87 | 394,066 | — |
+| TDW | TIDEWATER INC | greenblatt | ▫️ | 67% | 78.56 | 11.83 | 2.90 | 24.51 | 2.90 | — | 567,145 | — |
+| TDW | TIDEWATER INC | buffett | ▫️ | 50% | 78.56 | 11.83 | 2.90 | 24.51 | 2.90 | — | 567,145 | — |
+| TDW | TIDEWATER INC | graham | ▫️ | 44% | 78.56 | 11.83 | 2.90 | 24.51 | 2.90 | — | 567,145 | — |
+| TDW | TIDEWATER INC | lynch | ▫️ | 25% | 78.56 | 11.83 | 2.90 | 24.51 | 2.90 | — | 567,145 | — |
+| TDW | TIDEWATER INC | netnet | ▫️ | 25% | 78.56 | 11.83 | 2.90 | 24.51 | 2.90 | — | 567,145 | — |
+| TDW | TIDEWATER INC | custom | ▫️ | 0% | 78.56 | 11.83 | 2.90 | 24.51 | 2.90 | — | 567,145 | — |
+| TOL | Toll Brothers, Inc. | graham | ▫️ | 67% | 144 | 10.67 | 1.74 | 16.28 | — | 0.75 | 996,057 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
