@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-GOOGN,Alphabet Inc.,graham,True,9,9,100.0,42.06,3.89,1.24,31.83,2.01,0.43,90.88,"237,224",—
-GOOGN,Alphabet Inc.,buffett,True,6,6,100.0,42.06,3.89,1.24,31.83,2.01,0.43,90.88,"237,224",—
-GOOGN,Alphabet Inc.,greenblatt,True,3,3,100.0,42.06,3.89,1.24,31.83,2.01,0.43,90.88,"237,224",—
-GOOGN,Alphabet Inc.,lynch,True,4,4,100.0,42.06,3.89,1.24,31.83,2.01,0.43,90.88,"237,224",—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,greenblatt,True,3,3,100.0,26.84,8.80,2.12,24.09,2.39,0.33,29.47,1M,—
-SPIR,"SPIRE GLOBAL, INC.",greenblatt,True,3,3,100.0,8.54,5.73,2.42,45.43,1.30,0.87,10.89,"394,066",—
-TDW,TIDEWATER INC,piotroski,True,8,9,88.9,78.56,11.83,2.90,24.51,2.90,—,63.60,"567,145",—
-TOL,"Toll Brothers, Inc.",lynch,True,4,4,100.0,144,10.67,1.74,16.28,—,0.75,159,"996,057",—
-TOL,"Toll Brothers, Inc.",buffett,True,5,6,83.3,144,10.67,1.74,16.28,—,0.75,159,"996,057",—
-OTTR,OTTER TAIL CORPORATION,lynch,True,3,4,75.0,77.83,11.88,1.76,14.82,2.28,—,80.71,"25,036",—
-EZPW,"EZCORP, INC.",graham,True,8,9,88.9,23.95,11.57,1.68,13.91,4.54,0.87,25.76,1M,—
-EZPW,"EZCORP, INC.",piotroski,True,8,9,88.9,23.95,11.57,1.68,13.91,4.54,0.87,25.76,1M,—
-OTEX,OPEN TEXT CORP,piotroski,True,9,9,100.0,22.88,8.87,1.42,16.02,0.81,—,30.57,3M,—
-OTEX,OPEN TEXT CORP,lynch,True,3,4,75.0,22.88,8.87,1.42,16.02,0.81,—,30.57,3M,—
-EG,"EVEREST GROUP, LTD.",piotroski,True,7,9,77.8,418,11.07,1.13,10.29,—,3.04,562,"42,693",—
-EG,"EVEREST GROUP, LTD.",lynch,True,3,4,75.0,418,11.07,1.13,10.29,—,3.04,562,"42,693",—
-ACLS,AXCELIS TECHNOLOGIES INC,lynch,True,3,4,75.0,104,27.27,3.17,11.62,4.77,0.32,52.85,"83,620",—
-AYI,ACUITY INC,piotroski,True,8,9,88.9,333,19.56,3.49,17.86,1.69,0.64,191,"329,169",—
-OPY,OPPENHEIMER HOLDINGS INC.,piotroski,True,7,9,77.8,86.10,6.60,1.00,15.08,—,2.77,159,"43,722",—
-USAC,"USA Compression Partners, LP",piotroski,True,7,9,77.8,24.03,—,—,—,1.27,—,—,"261,278",—
-BBWI,"BATH & BODY WORKS, INC.",greenblatt,True,3,3,100.0,18.04,5.80,—,-50.66,1.27,—,—,1M,—
-RH,RH,piotroski,True,8,9,88.9,101,16.00,32.97,206,1.19,78.80,20.85,"379,673",—
-BBY,"BEST BUY CO., INC.",piotroski,True,8,9,88.9,104,20.72,7.47,36.07,1.11,—,39.81,2M,—
-AIOT,"POWERFLEET, INC.",piotroski,True,7,9,77.8,2.30,—,0.65,-4.32,1.13,1.00,—,"973,223",—
-SENS,"Senseonics Holdings, Inc.",piotroski,True,7,9,77.8,9.01,—,6.16,-113,4.83,1.07,—,"804,488",—
-USNA,"USANA HEALTH SCIENCES, INC.",piotroski,True,7,9,77.8,13.25,22.84,0.46,2.02,2.24,0.29,19.35,"80,293",—
-VREX,VAREX IMAGING CORPORATION,piotroski,True,7,9,77.8,18.18,202,1.54,0.73,3.37,1.15,4.89,"638,726",—
-TLYS,"TILLY’S, INC.",piotroski,True,7,9,77.8,2.87,—,1.01,-20.50,1.25,2.65,—,"328,633",—
-GOOGN,Alphabet Inc.,piotroski,False,6,9,66.7,42.06,3.89,1.24,31.83,2.01,0.43,90.88,"237,224",—
-GOOGN,Alphabet Inc.,netnet,False,2,4,50.0,42.06,3.89,1.24,31.83,2.01,0.43,90.88,"237,224",—
-GOOGN,Alphabet Inc.,custom,False,0,0,0.0,42.06,3.89,1.24,31.83,2.01,0.43,90.88,"237,224",—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,buffett,False,4,6,66.7,26.84,8.80,2.12,24.09,2.39,0.33,29.47,1M,—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,piotroski,False,6,9,66.7,26.84,8.80,2.12,24.09,2.39,0.33,29.47,1M,—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,graham,False,5,9,55.6,26.84,8.80,2.12,24.09,2.39,0.33,29.47,1M,—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,lynch,False,2,4,50.0,26.84,8.80,2.12,24.09,2.39,0.33,29.47,1M,—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,netnet,False,2,4,50.0,26.84,8.80,2.12,24.09,2.39,0.33,29.47,1M,—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,custom,False,0,0,0.0,26.84,8.80,2.12,24.09,2.39,0.33,29.47,1M,—
-SPIR,"SPIRE GLOBAL, INC.",piotroski,False,5,9,55.6,8.54,5.73,2.42,45.43,1.30,0.87,10.89,"394,066",—
-SPIR,"SPIRE GLOBAL, INC.",graham,False,4,9,44.4,8.54,5.73,2.42,45.43,1.30,0.87,10.89,"394,066",—
-SPIR,"SPIRE GLOBAL, INC.",buffett,False,2,6,33.3,8.54,5.73,2.42,45.43,1.30,0.87,10.89,"394,066",—
-SPIR,"SPIRE GLOBAL, INC.",lynch,False,1,4,25.0,8.54,5.73,2.42,45.43,1.30,0.87,10.89,"394,066",—
-SPIR,"SPIRE GLOBAL, INC.",netnet,False,1,4,25.0,8.54,5.73,2.42,45.43,1.30,0.87,10.89,"394,066",—
-SPIR,"SPIRE GLOBAL, INC.",custom,False,0,0,0.0,8.54,5.73,2.42,45.43,1.30,0.87,10.89,"394,066",—
-TDW,TIDEWATER INC,greenblatt,False,2,3,66.7,78.56,11.83,2.90,24.51,2.90,—,63.60,"567,145",—
-TDW,TIDEWATER INC,buffett,False,3,6,50.0,78.56,11.83,2.90,24.51,2.90,—,63.60,"567,145",—
-TDW,TIDEWATER INC,graham,False,4,9,44.4,78.56,11.83,2.90,24.51,2.90,—,63.60,"567,145",—
-TDW,TIDEWATER INC,lynch,False,1,4,25.0,78.56,11.83,2.90,24.51,2.90,—,63.60,"567,145",—
-TDW,TIDEWATER INC,netnet,False,1,4,25.0,78.56,11.83,2.90,24.51,2.90,—,63.60,"567,145",—
-TDW,TIDEWATER INC,custom,False,0,0,0.0,78.56,11.83,2.90,24.51,2.90,—,63.60,"567,145",—
-TOL,"Toll Brothers, Inc.",graham,False,6,9,66.7,144,10.67,1.74,16.28,—,0.75,159,"996,057",—
+LFMD,"LIFEMD, INC.",greenblatt,True,3,3,100.0,1.54,6.16,3.00,61.99,1.25,2.04,1.70,"501,336",—
+SON,Sonoco Products Company,piotroski,True,8,9,88.9,48.15,4.78,1.33,27.75,1.05,2.08,90.68,"780,905",—
+SON,Sonoco Products Company,lynch,True,3,4,75.0,48.15,4.78,1.33,27.75,1.05,2.08,90.68,"780,905",—
+VEL,"Velocity Financial, Inc.",lynch,True,3,4,75.0,14.97,5.44,0.85,15.62,—,9.97,33.01,"140,295",—
+BKE,"BUCKLE, INC",greenblatt,True,3,3,100.0,40.84,9.86,4.88,49.39,1.89,1.33,27.93,"501,919",—
+BKE,"BUCKLE, INC",buffett,True,5,6,83.3,40.84,9.86,4.88,49.39,1.89,1.33,27.93,"501,919",—
+UHS,"UNIVERSAL HEALTH SERVICES, INC.",piotroski,True,8,9,88.9,178,7.71,1.58,20.46,1.05,—,242,"377,777",—
+AGX,ARGAN INC,lynch,True,3,4,75.0,315,32.30,9.63,29.80,1.59,1.57,84.62,"424,985",—
+BYND,"BEYOND MEAT, INC.",greenblatt,True,3,3,100.0,7.95,—,—,"-21,968",4.56,—,—,7M,—
+BURL,"BURLINGTON STORES, INC.",piotroski,True,7,9,77.8,227,23.82,8.04,33.76,1.23,—,77.66,1M,—
+KRT,Karat Packaging Inc.,piotroski,True,7,9,77.8,36.65,23.49,4.95,21.07,2.30,0.88,16.12,"251,802",—
+TRN,TRINITY INDUSTRIES INC,greenblatt,True,3,3,100.0,30.83,10.11,2.37,23.50,—,6.76,29.86,"494,909",—
+TRN,TRINITY INDUSTRIES INC,piotroski,True,7,9,77.8,30.83,10.11,2.37,23.50,—,6.76,29.86,"494,909",—
+STRA,"Strategic Education, Inc.",graham,True,8,9,88.9,51.70,9.56,0.73,7.69,1.27,0.24,92.54,"289,184",—
+STRA,"Strategic Education, Inc.",piotroski,True,8,9,88.9,51.70,9.56,0.73,7.69,1.27,0.24,92.54,"289,184",—
+JLL,Jones Lang LaSalle Incorporated,piotroski,True,9,9,100.0,368,22.42,2.37,10.56,1.11,1.36,239,"418,080",—
+PACS,"PACS Group, Inc.",piotroski,True,8,9,88.9,49.79,40.81,8.24,20.23,1.07,4.89,12.88,"769,369",—
+RBBN,Ribbon Communications Inc.,piotroski,True,7,9,77.8,1.23,5.59,0.49,8.83,1.44,1.70,3.52,"725,440",—
+GSHD,"GOOSEHEAD INSURANCE, INC.",lynch,True,3,4,75.0,45.05,43.32,—,-29.14,1.60,-6.05,—,"299,634",—
+HGV,Hilton Grand Vacations Inc.,piotroski,True,8,9,88.9,43.75,49.16,3.11,6.28,—,7.83,16.80,1M,—
+HCSG,"HEALTHCARE SERVICES GROUP, INC.",piotroski,True,9,9,100.0,26.11,32.23,3.74,11.58,3.38,—,11.28,"264,188",—
+SYM,SYMBOTIC INC.,piotroski,True,7,9,77.8,39.30,187,7.06,3.76,1.30,3.63,5.13,1M,—
+NEOG,Neogen Corporation,piotroski,True,8,9,88.9,11.07,—,1.15,-0.38,3.82,0.60,—,1M,—
+USNA,"USANA HEALTH SCIENCES, INC.",piotroski,True,7,9,77.8,13.70,23.62,0.48,2.02,2.24,0.29,19.35,"412,966",—
+DAR,DARLING INGREDIENTS INC.,piotroski,True,7,9,77.8,50.50,129,1.71,1.33,1.50,1.16,16.11,1M,—
+J,Jacobs Solutions Inc.,piotroski,True,7,9,77.8,155,46.54,5.50,11.41,1.28,—,46.07,"519,226",—
+LFMD,"LIFEMD, INC.",piotroski,False,6,9,66.7,1.54,6.16,3.00,61.99,1.25,2.04,1.70,"501,336",—
+LFMD,"LIFEMD, INC.",netnet,False,2,4,50.0,1.54,6.16,3.00,61.99,1.25,2.04,1.70,"501,336",—
+LFMD,"LIFEMD, INC.",graham,False,4,9,44.4,1.54,6.16,3.00,61.99,1.25,2.04,1.70,"501,336",—
+LFMD,"LIFEMD, INC.",buffett,False,2,6,33.3,1.54,6.16,3.00,61.99,1.25,2.04,1.70,"501,336",—
+LFMD,"LIFEMD, INC.",lynch,False,1,4,25.0,1.54,6.16,3.00,61.99,1.25,2.04,1.70,"501,336",—
+LFMD,"LIFEMD, INC.",custom,False,0,0,0.0,1.54,6.16,3.00,61.99,1.25,2.04,1.70,"501,336",—
+MGY,Magnolia Oil & Gas Corp,piotroski,False,6,9,66.7,22.94,13.09,2.13,16.27,1.54,—,20.61,3M,—
+MGY,Magnolia Oil & Gas Corp,buffett,False,3,6,50.0,22.94,13.09,2.13,16.27,1.54,—,20.61,3M,—
+MGY,Magnolia Oil & Gas Corp,graham,False,4,9,44.4,22.94,13.09,2.13,16.27,1.54,—,20.61,3M,—
+MGY,Magnolia Oil & Gas Corp,greenblatt,False,1,3,33.3,22.94,13.09,2.13,16.27,1.54,—,20.61,3M,—
+MGY,Magnolia Oil & Gas Corp,lynch,False,1,4,25.0,22.94,13.09,2.13,16.27,1.54,—,20.61,3M,—
+MGY,Magnolia Oil & Gas Corp,netnet,False,1,4,25.0,22.94,13.09,2.13,16.27,1.54,—,20.61,3M,—
+MGY,Magnolia Oil & Gas Corp,custom,False,0,0,0.0,22.94,13.09,2.13,16.27,1.54,—,20.61,3M,—
+SON,Sonoco Products Company,graham,False,6,9,66.7,48.15,4.78,1.33,27.75,1.05,2.08,90.68,"780,905",—
+SON,Sonoco Products Company,buffett,False,4,6,66.7,48.15,4.78,1.33,27.75,1.05,2.08,90.68,"780,905",—
+SON,Sonoco Products Company,greenblatt,False,2,3,66.7,48.15,4.78,1.33,27.75,1.05,2.08,90.68,"780,905",—
+SON,Sonoco Products Company,netnet,False,1,4,25.0,48.15,4.78,1.33,27.75,1.05,2.08,90.68,"780,905",—
+SON,Sonoco Products Company,custom,False,0,0,0.0,48.15,4.78,1.33,27.75,1.05,2.08,90.68,"780,905",—
+VEL,"Velocity Financial, Inc.",graham,False,6,9,66.7,14.97,5.44,0.85,15.62,—,9.97,33.01,"140,295",—
+VEL,"Velocity Financial, Inc.",greenblatt,False,2,3,66.7,14.97,5.44,0.85,15.62,—,9.97,33.01,"140,295",—
+VEL,"Velocity Financial, Inc.",buffett,False,3,6,50.0,14.97,5.44,0.85,15.62,—,9.97,33.01,"140,295",—
+VEL,"Velocity Financial, Inc.",piotroski,False,4,9,44.4,14.97,5.44,0.85,15.62,—,9.97,33.01,"140,295",—
+VEL,"Velocity Financial, Inc.",netnet,False,1,4,25.0,14.97,5.44,0.85,15.62,—,9.97,33.01,"140,295",—
+VEL,"Velocity Financial, Inc.",custom,False,0,0,0.0,14.97,5.44,0.85,15.62,—,9.97,33.01,"140,295",—
