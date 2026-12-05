@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-GOOGN,Alphabet Inc.,graham,True,9,9,100.0,41.90,3.88,1.23,31.83,2.01,0.43,90.88,"615,543",—
-GOOGN,Alphabet Inc.,buffett,True,6,6,100.0,41.90,3.88,1.23,31.83,2.01,0.43,90.88,"615,543",—
-GOOGN,Alphabet Inc.,greenblatt,True,3,3,100.0,41.90,3.88,1.23,31.83,2.01,0.43,90.88,"615,543",—
-GOOGN,Alphabet Inc.,lynch,True,4,4,100.0,41.90,3.88,1.23,31.83,2.01,0.43,90.88,"615,543",—
+HLNE,HAMILTON LANE INC,buffett,True,5,6,83.3,87.52,—,—,27.23,—,0.92,—,"352,398",—
+SPIR,"SPIRE GLOBAL, INC.",greenblatt,True,3,3,100.0,7.98,5.36,2.26,45.43,1.30,0.87,10.89,"882,474",—
+UCFIW,CN Healthy Food Tech Group Corp.,greenblatt,True,3,3,100.0,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
+UCFIW,CN Healthy Food Tech Group Corp.,netnet,True,4,4,100.0,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
 BBW,BUILD-A-BEAR WORKSHOP INC,greenblatt,True,3,3,100.0,19.13,4.79,1.61,33.67,1.55,—,32.62,2M,—
-YELP,YELP INC.,greenblatt,True,3,3,100.0,19.34,8.63,1.77,20.48,2.99,0.35,23.46,"687,125",—
-YELP,YELP INC.,piotroski,True,8,9,88.9,19.34,8.63,1.77,20.48,2.99,0.35,23.46,"687,125",—
-WHD,"Cactus, Inc.",lynch,True,3,4,75.0,62.85,—,—,13.54,5.81,0.36,—,"367,649",—
-BKE,"BUCKLE, INC",greenblatt,True,3,3,100.0,40.84,9.86,4.88,49.39,1.89,1.33,27.93,"525,735",—
-BKE,"BUCKLE, INC",buffett,True,5,6,83.3,40.84,9.86,4.88,49.39,1.89,1.33,27.93,"525,735",—
-AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",piotroski,True,7,9,77.8,302,27.62,6.15,22.27,2.58,0.62,110,"210,621",—
-AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",lynch,True,3,4,75.0,302,27.62,6.15,22.27,2.58,0.62,110,"210,621",—
-CSTM,Constellium SE,piotroski,True,9,9,100.0,20.90,10.89,3.12,28.68,1.29,4.60,17.02,1M,—
-ALLE,Allegion plc,buffett,True,5,6,83.3,192,25.86,8.06,31.14,1.84,1.53,63.22,1M,—
-KALU,KAISER ALUMINUM CORPORATION,piotroski,True,7,9,77.8,103,15.28,2.08,13.62,2.95,2.10,87.01,"196,646",—
-KALU,KAISER ALUMINUM CORPORATION,lynch,True,3,4,75.0,103,15.28,2.08,13.62,2.95,2.10,87.01,"196,646",—
-DRVN,Driven Brands Holdings Inc.,piotroski,True,7,9,77.8,11.01,12.95,2.35,18.27,0.75,4.42,9.46,"943,387",—
-WAFD,"WAFD, INC.",piotroski,True,7,9,77.8,25.46,7.93,0.64,8.53,—,8.08,53.68,"910,658",—
-ACMR,"ACM Research, Inc.",lynch,True,4,4,100.0,41.62,30.38,1.91,6.42,3.27,0.64,25.90,1M,—
-SCSC,"ScanSource, Inc.",graham,True,8,9,88.9,43.57,11.97,1.04,8.66,1.76,1.12,58.64,"396,584",—
-SCSC,"ScanSource, Inc.",piotroski,True,7,9,77.8,43.57,11.97,1.04,8.66,1.76,1.12,58.64,"396,584",—
-SCSC,"ScanSource, Inc.",lynch,True,3,4,75.0,43.57,11.97,1.04,8.66,1.76,1.12,58.64,"396,584",—
-INVH,Invitation Homes Inc.,piotroski,True,7,9,77.8,27.75,28.91,1.79,6.17,—,0.96,18.32,5M,—
-JLL,Jones Lang LaSalle Incorporated,piotroski,True,9,9,100.0,368,22.42,2.37,10.56,1.11,1.36,239,"418,244",—
-DRS,"Leonardo DRS, Inc.",piotroski,True,8,9,88.9,35.46,34.43,3.49,10.18,1.89,—,15.34,"761,539",—
-FIGS,"FIGS, Inc.",piotroski,True,8,9,88.9,22.25,117,9.13,7.83,4.94,0.33,3.23,2M,—
-IRT,"INDEPENDENCE REALTY TRUST, INC.",piotroski,True,7,9,77.8,15.11,62.96,1.03,1.63,—,0.70,8.92,3M,—
-IRT,"INDEPENDENCE REALTY TRUST, INC.",lynch,True,3,4,75.0,15.11,62.96,1.03,1.63,—,0.70,8.92,3M,—
-VCEL,VERICEL CORPORATION,piotroski,True,9,9,100.0,63.04,197,9.27,4.66,5.03,0.38,7.00,"511,509",—
-VCEL,VERICEL CORPORATION,lynch,True,3,4,75.0,63.04,197,9.27,4.66,5.03,0.38,7.00,"511,509",—
-NPKI,NPK International Inc.,piotroski,True,7,9,77.8,8.92,19.82,2.18,11.09,1.43,0.26,6.44,"780,591",—
-RGEN,REPLIGEN CORP,netnet,True,4,4,100.0,173,201,0.00,2.32,8.37,0.40,849,"443,013",—
-GSHD,"GOOSEHEAD INSURANCE, INC.",lynch,True,3,4,75.0,45.05,43.32,—,-29.14,1.60,-6.05,—,"299,636",—
-AMCX,AMC Global Media Inc.,piotroski,True,7,9,77.8,9.50,5.72,0.55,9.11,1.67,2.98,25.46,"401,223",—
-FUL,FULLER H B CO,piotroski,True,7,9,77.8,50.21,18.26,1.39,7.59,1.70,1.59,47.32,"358,885",—
+VITL,"Vital Farms, Inc.",graham,True,9,9,100.0,9.04,6.28,1.18,18.87,2.16,0.48,15.73,1M,—
+VITL,"Vital Farms, Inc.",lynch,True,4,4,100.0,9.04,6.28,1.18,18.87,2.16,0.48,15.73,1M,—
+FSLR,"First Solar, Inc.",lynch,True,4,4,100.0,150,10.53,1.69,16.02,2.67,0.40,168,2M,—
+FSLR,"First Solar, Inc.",piotroski,True,8,9,88.9,150,10.53,1.69,16.02,2.67,0.40,168,2M,—
+SKYW,SKYWEST INC,piotroski,True,8,9,88.9,80.14,7.74,1.21,15.60,0.65,—,124,"319,851",—
+PNR,Pentair plc,buffett,True,5,6,83.3,71.20,17.98,3.05,16.90,1.61,0.78,45.64,2M,—
+PNR,Pentair plc,piotroski,True,7,9,77.8,71.20,17.98,3.05,16.90,1.61,0.78,45.64,2M,—
+ORI,OLD REPUBLIC INTERNATIONAL CORP,piotroski,True,7,9,77.8,39.49,10.62,1.68,15.82,—,4.05,44.38,1M,—
+TOST,"Toast, Inc.",piotroski,True,7,9,77.8,35.17,62.80,10.05,16.10,2.75,0.48,6.64,7M,—
+SCSC,"ScanSource, Inc.",graham,True,8,9,88.9,43.57,11.97,1.04,8.66,1.76,1.12,58.64,"396,582",—
+SCSC,"ScanSource, Inc.",piotroski,True,7,9,77.8,43.57,11.97,1.04,8.66,1.76,1.12,58.64,"396,582",—
+SCSC,"ScanSource, Inc.",lynch,True,3,4,75.0,43.57,11.97,1.04,8.66,1.76,1.12,58.64,"396,582",—
+OSW,OneSpaWorld Holdings Limited,piotroski,True,7,9,77.8,32.84,47.59,6.27,13.20,1.91,0.30,9.01,"734,082",—
+WCC,"WESCO International, Inc.",lynch,True,3,4,75.0,323,24.76,3.18,12.72,2.20,2.28,173,"599,947",—
+BKU,"BankUnited, Inc.",piotroski,True,8,9,88.9,40.20,11.39,0.98,8.79,—,10.47,57.13,"546,622",—
+FMNB,FARMERS NATIONAL BANC CORP /OH/,piotroski,True,8,9,88.9,14.21,9.80,1.10,11.24,—,9.80,20.52,"350,995",—
+ESE,ESCO TECHNOLOGIES INC,piotroski,True,7,9,77.8,221,39.02,3.43,8.78,1.39,0.44,90.77,"386,958",—
+ESE,ESCO TECHNOLOGIES INC,lynch,True,3,4,75.0,221,39.02,3.43,8.78,1.39,0.44,90.77,"386,958",—
+DLB,"DOLBY LABORATORIES, INC.",piotroski,True,8,9,88.9,55.28,20.47,2.03,9.90,3.18,0.21,40.68,"928,857",—
+R,RYDER SYSTEM INC,piotroski,True,9,9,100.0,302,25.26,4.13,16.35,0.89,4.37,140,"277,079",—
+IDT,IDT Corporation,piotroski,True,7,9,77.8,73.53,21.25,4.88,22.96,1.86,0.94,34.26,"261,961",—
+ALLY,Ally Financial Inc.,piotroski,True,7,9,77.8,36.87,15.56,0.74,5.50,—,11.65,51.38,4M,—
+DSP,Viant Technology Inc.,piotroski,True,7,9,77.8,11.55,32.08,9.42,10.17,2.40,2.26,3.15,"220,942",—
+SHAK,SHAKE SHACK INC.,piotroski,True,8,9,88.9,74.34,68.20,5.92,8.70,1.76,2.56,17.55,1M,—
+JJSF,J&J SNACK FOODS CORP.,piotroski,True,7,9,77.8,93.23,24.66,1.94,7.84,2.29,—,64.01,"158,408",—
+KOP,KOPPERS HOLDINGS INC.,piotroski,True,8,9,88.9,31.79,11.60,1.13,9.76,2.94,2.29,41.64,"165,652",—
 ADT,ADT Inc.,piotroski,True,8,9,88.9,9.93,—,—,15.77,0.93,3.19,—,17M,—
-TPC,Tutor Perini Corporation,piotroski,True,7,9,77.8,98.22,65.05,4.31,6.60,1.27,3.20,27.84,"359,404",—
-GOOGN,Alphabet Inc.,piotroski,False,6,9,66.7,41.90,3.88,1.23,31.83,2.01,0.43,90.88,"615,543",—
-GOOGN,Alphabet Inc.,netnet,False,2,4,50.0,41.90,3.88,1.23,31.83,2.01,0.43,90.88,"615,543",—
-GOOGN,Alphabet Inc.,custom,False,0,0,0.0,41.90,3.88,1.23,31.83,2.01,0.43,90.88,"615,543",—
-BBW,BUILD-A-BEAR WORKSHOP INC,graham,False,5,9,55.6,19.13,4.79,1.61,33.67,1.55,—,32.62,2M,—
-BBW,BUILD-A-BEAR WORKSHOP INC,piotroski,False,5,9,55.6,19.13,4.79,1.61,33.67,1.55,—,32.62,2M,—
-BBW,BUILD-A-BEAR WORKSHOP INC,buffett,False,3,6,50.0,19.13,4.79,1.61,33.67,1.55,—,32.62,2M,—
-BBW,BUILD-A-BEAR WORKSHOP INC,lynch,False,1,4,25.0,19.13,4.79,1.61,33.67,1.55,—,32.62,2M,—
-BBW,BUILD-A-BEAR WORKSHOP INC,netnet,False,1,4,25.0,19.13,4.79,1.61,33.67,1.55,—,32.62,2M,—
-BBW,BUILD-A-BEAR WORKSHOP INC,custom,False,0,0,0.0,19.13,4.79,1.61,33.67,1.55,—,32.62,2M,—
-YELP,YELP INC.,graham,False,7,9,77.8,19.34,8.63,1.77,20.48,2.99,0.35,23.46,"687,125",—
-YELP,YELP INC.,buffett,False,3,6,50.0,19.34,8.63,1.77,20.48,2.99,0.35,23.46,"687,125",—
-YELP,YELP INC.,lynch,False,2,4,50.0,19.34,8.63,1.77,20.48,2.99,0.35,23.46,"687,125",—
-YELP,YELP INC.,netnet,False,2,4,50.0,19.34,8.63,1.77,20.48,2.99,0.35,23.46,"687,125",—
+SHC,SOTERA HEALTH COMPANY,piotroski,True,7,9,77.8,16.69,61.81,7.89,12.86,2.46,4.38,3.59,2M,—
+PTON,"Peloton Interactive, Inc.",piotroski,True,8,9,88.9,5.93,42.36,—,-45.24,2.84,-15.72,—,9M,—
+GXO,"GXO Logistics, Inc.",piotroski,True,7,9,77.8,59.70,213,2.33,1.07,0.85,—,12.71,1M,—
+MNRO,"MONRO, INC.",piotroski,True,7,9,77.8,7.13,238,0.36,0.37,0.46,1.65,3.65,2M,—
+HLNE,HAMILTON LANE INC,greenblatt,False,2,3,66.7,87.52,—,—,27.23,—,0.92,—,"352,398",—
+HLNE,HAMILTON LANE INC,piotroski,False,5,9,55.6,87.52,—,—,27.23,—,0.92,—,"352,398",—
+HLNE,HAMILTON LANE INC,lynch,False,2,4,50.0,87.52,—,—,27.23,—,0.92,—,"352,398",—
+HLNE,HAMILTON LANE INC,graham,False,4,9,44.4,87.52,—,—,27.23,—,0.92,—,"352,398",—
+HLNE,HAMILTON LANE INC,netnet,False,1,4,25.0,87.52,—,—,27.23,—,0.92,—,"352,398",—
+HLNE,HAMILTON LANE INC,custom,False,0,0,0.0,87.52,—,—,27.23,—,0.92,—,"352,398",—
+SPIR,"SPIRE GLOBAL, INC.",piotroski,False,5,9,55.6,7.98,5.36,2.26,45.43,1.30,0.87,10.89,"882,474",—
+SPIR,"SPIRE GLOBAL, INC.",graham,False,4,9,44.4,7.98,5.36,2.26,45.43,1.30,0.87,10.89,"882,474",—
+SPIR,"SPIRE GLOBAL, INC.",buffett,False,2,6,33.3,7.98,5.36,2.26,45.43,1.30,0.87,10.89,"882,474",—
+SPIR,"SPIRE GLOBAL, INC.",lynch,False,1,4,25.0,7.98,5.36,2.26,45.43,1.30,0.87,10.89,"882,474",—
+SPIR,"SPIRE GLOBAL, INC.",netnet,False,1,4,25.0,7.98,5.36,2.26,45.43,1.30,0.87,10.89,"882,474",—
+SPIR,"SPIRE GLOBAL, INC.",custom,False,0,0,0.0,7.98,5.36,2.26,45.43,1.30,0.87,10.89,"882,474",—
+UCFIW,CN Healthy Food Tech Group Corp.,graham,False,5,9,55.6,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
+UCFIW,CN Healthy Food Tech Group Corp.,piotroski,False,4,9,44.4,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—

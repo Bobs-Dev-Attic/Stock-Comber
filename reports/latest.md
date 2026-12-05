@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-05 04:08 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-05 12:57 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **37** strategy matches passed.
+Screened **75** companies · **36** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| GOOGN | Alphabet Inc. | graham | ✅ | 100% | 41.90 | 3.88 | 1.23 | 31.83 | 2.01 | 0.43 | 615,543 | — |
-| GOOGN | Alphabet Inc. | buffett | ✅ | 100% | 41.90 | 3.88 | 1.23 | 31.83 | 2.01 | 0.43 | 615,543 | — |
-| GOOGN | Alphabet Inc. | greenblatt | ✅ | 100% | 41.90 | 3.88 | 1.23 | 31.83 | 2.01 | 0.43 | 615,543 | — |
-| GOOGN | Alphabet Inc. | lynch | ✅ | 100% | 41.90 | 3.88 | 1.23 | 31.83 | 2.01 | 0.43 | 615,543 | — |
+| HLNE | HAMILTON LANE INC | buffett | ✅ | 83% | 87.52 | — | — | 27.23 | — | 0.92 | 352,398 | — |
+| SPIR | SPIRE GLOBAL, INC. | greenblatt | ✅ | 100% | 7.98 | 5.36 | 2.26 | 45.43 | 1.30 | 0.87 | 882,474 | — |
+| UCFIW | CN Healthy Food Tech Group C | greenblatt | ✅ | 100% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | netnet | ✅ | 100% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
 | BBW | BUILD-A-BEAR WORKSHOP INC | greenblatt | ✅ | 100% | 19.13 | 4.79 | 1.61 | 33.67 | 1.55 | — | 2M | — |
-| YELP | YELP INC. | greenblatt | ✅ | 100% | 19.34 | 8.63 | 1.77 | 20.48 | 2.99 | 0.35 | 687,125 | — |
-| YELP | YELP INC. | piotroski | ✅ | 89% | 19.34 | 8.63 | 1.77 | 20.48 | 2.99 | 0.35 | 687,125 | — |
-| WHD | Cactus, Inc. | lynch | ✅ | 75% | 62.85 | — | — | 13.54 | 5.81 | 0.36 | 367,649 | — |
-| BKE | BUCKLE, INC | greenblatt | ✅ | 100% | 40.84 | 9.86 | 4.88 | 49.39 | 1.89 | 1.33 | 525,735 | — |
-| BKE | BUCKLE, INC | buffett | ✅ | 83% | 40.84 | 9.86 | 4.88 | 49.39 | 1.89 | 1.33 | 525,735 | — |
-| AIT | APPLIED INDUSTRIAL TECHNOLOG | piotroski | ✅ | 78% | 302 | 27.62 | 6.15 | 22.27 | 2.58 | 0.62 | 210,621 | — |
-| AIT | APPLIED INDUSTRIAL TECHNOLOG | lynch | ✅ | 75% | 302 | 27.62 | 6.15 | 22.27 | 2.58 | 0.62 | 210,621 | — |
-| CSTM | Constellium SE | piotroski | ✅ | 100% | 20.90 | 10.89 | 3.12 | 28.68 | 1.29 | 4.60 | 1M | — |
-| ALLE | Allegion plc | buffett | ✅ | 83% | 192 | 25.86 | 8.06 | 31.14 | 1.84 | 1.53 | 1M | — |
-| KALU | KAISER ALUMINUM CORPORATION | piotroski | ✅ | 78% | 103 | 15.28 | 2.08 | 13.62 | 2.95 | 2.10 | 196,646 | — |
-| KALU | KAISER ALUMINUM CORPORATION | lynch | ✅ | 75% | 103 | 15.28 | 2.08 | 13.62 | 2.95 | 2.10 | 196,646 | — |
-| DRVN | Driven Brands Holdings Inc. | piotroski | ✅ | 78% | 11.01 | 12.95 | 2.35 | 18.27 | 0.75 | 4.42 | 943,387 | — |
-| WAFD | WAFD, INC. | piotroski | ✅ | 78% | 25.46 | 7.93 | 0.64 | 8.53 | — | 8.08 | 910,658 | — |
-| ACMR | ACM Research, Inc. | lynch | ✅ | 100% | 41.62 | 30.38 | 1.91 | 6.42 | 3.27 | 0.64 | 1M | — |
-| SCSC | ScanSource, Inc. | graham | ✅ | 89% | 43.57 | 11.97 | 1.04 | 8.66 | 1.76 | 1.12 | 396,584 | — |
-| SCSC | ScanSource, Inc. | piotroski | ✅ | 78% | 43.57 | 11.97 | 1.04 | 8.66 | 1.76 | 1.12 | 396,584 | — |
-| SCSC | ScanSource, Inc. | lynch | ✅ | 75% | 43.57 | 11.97 | 1.04 | 8.66 | 1.76 | 1.12 | 396,584 | — |
-| INVH | Invitation Homes Inc. | piotroski | ✅ | 78% | 27.75 | 28.91 | 1.79 | 6.17 | — | 0.96 | 5M | — |
-| JLL | Jones Lang LaSalle Incorpora | piotroski | ✅ | 100% | 368 | 22.42 | 2.37 | 10.56 | 1.11 | 1.36 | 418,244 | — |
-| DRS | Leonardo DRS, Inc. | piotroski | ✅ | 89% | 35.46 | 34.43 | 3.49 | 10.18 | 1.89 | — | 761,539 | — |
-| FIGS | FIGS, Inc. | piotroski | ✅ | 89% | 22.25 | 117 | 9.13 | 7.83 | 4.94 | 0.33 | 2M | — |
-| IRT | INDEPENDENCE REALTY TRUST, I | piotroski | ✅ | 78% | 15.11 | 62.96 | 1.03 | 1.63 | — | 0.70 | 3M | — |
-| IRT | INDEPENDENCE REALTY TRUST, I | lynch | ✅ | 75% | 15.11 | 62.96 | 1.03 | 1.63 | — | 0.70 | 3M | — |
-| VCEL | VERICEL CORPORATION | piotroski | ✅ | 100% | 63.04 | 197 | 9.27 | 4.66 | 5.03 | 0.38 | 511,509 | — |
-| VCEL | VERICEL CORPORATION | lynch | ✅ | 75% | 63.04 | 197 | 9.27 | 4.66 | 5.03 | 0.38 | 511,509 | — |
-| NPKI | NPK International Inc. | piotroski | ✅ | 78% | 8.92 | 19.82 | 2.18 | 11.09 | 1.43 | 0.26 | 780,591 | — |
-| RGEN | REPLIGEN CORP | netnet | ✅ | 100% | 173 | 201 | 0.00 | 2.32 | 8.37 | 0.40 | 443,013 | — |
-| GSHD | GOOSEHEAD INSURANCE, INC. | lynch | ✅ | 75% | 45.05 | 43.32 | — | -29.14 | 1.60 | -6.05 | 299,636 | — |
-| AMCX | AMC Global Media Inc. | piotroski | ✅ | 78% | 9.50 | 5.72 | 0.55 | 9.11 | 1.67 | 2.98 | 401,223 | — |
-| FUL | FULLER H B CO | piotroski | ✅ | 78% | 50.21 | 18.26 | 1.39 | 7.59 | 1.70 | 1.59 | 358,885 | — |
+| VITL | Vital Farms, Inc. | graham | ✅ | 100% | 9.04 | 6.28 | 1.18 | 18.87 | 2.16 | 0.48 | 1M | — |
+| VITL | Vital Farms, Inc. | lynch | ✅ | 100% | 9.04 | 6.28 | 1.18 | 18.87 | 2.16 | 0.48 | 1M | — |
+| FSLR | First Solar, Inc. | lynch | ✅ | 100% | 150 | 10.53 | 1.69 | 16.02 | 2.67 | 0.40 | 2M | — |
+| FSLR | First Solar, Inc. | piotroski | ✅ | 89% | 150 | 10.53 | 1.69 | 16.02 | 2.67 | 0.40 | 2M | — |
+| SKYW | SKYWEST INC | piotroski | ✅ | 89% | 80.14 | 7.74 | 1.21 | 15.60 | 0.65 | — | 319,851 | — |
+| PNR | Pentair plc | buffett | ✅ | 83% | 71.20 | 17.98 | 3.05 | 16.90 | 1.61 | 0.78 | 2M | — |
+| PNR | Pentair plc | piotroski | ✅ | 78% | 71.20 | 17.98 | 3.05 | 16.90 | 1.61 | 0.78 | 2M | — |
+| ORI | OLD REPUBLIC INTERNATIONAL C | piotroski | ✅ | 78% | 39.49 | 10.62 | 1.68 | 15.82 | — | 4.05 | 1M | — |
+| TOST | Toast, Inc. | piotroski | ✅ | 78% | 35.17 | 62.80 | 10.05 | 16.10 | 2.75 | 0.48 | 7M | — |
+| SCSC | ScanSource, Inc. | graham | ✅ | 89% | 43.57 | 11.97 | 1.04 | 8.66 | 1.76 | 1.12 | 396,582 | — |
+| SCSC | ScanSource, Inc. | piotroski | ✅ | 78% | 43.57 | 11.97 | 1.04 | 8.66 | 1.76 | 1.12 | 396,582 | — |
+| SCSC | ScanSource, Inc. | lynch | ✅ | 75% | 43.57 | 11.97 | 1.04 | 8.66 | 1.76 | 1.12 | 396,582 | — |
+| OSW | OneSpaWorld Holdings Limited | piotroski | ✅ | 78% | 32.84 | 47.59 | 6.27 | 13.20 | 1.91 | 0.30 | 734,082 | — |
+| WCC | WESCO International, Inc. | lynch | ✅ | 75% | 323 | 24.76 | 3.18 | 12.72 | 2.20 | 2.28 | 599,947 | — |
+| BKU | BankUnited, Inc. | piotroski | ✅ | 89% | 40.20 | 11.39 | 0.98 | 8.79 | — | 10.47 | 546,622 | — |
+| FMNB | FARMERS NATIONAL BANC CORP / | piotroski | ✅ | 89% | 14.21 | 9.80 | 1.10 | 11.24 | — | 9.80 | 350,995 | — |
+| ESE | ESCO TECHNOLOGIES INC | piotroski | ✅ | 78% | 221 | 39.02 | 3.43 | 8.78 | 1.39 | 0.44 | 386,958 | — |
+| ESE | ESCO TECHNOLOGIES INC | lynch | ✅ | 75% | 221 | 39.02 | 3.43 | 8.78 | 1.39 | 0.44 | 386,958 | — |
+| DLB | DOLBY LABORATORIES, INC. | piotroski | ✅ | 89% | 55.28 | 20.47 | 2.03 | 9.90 | 3.18 | 0.21 | 928,857 | — |
+| R | RYDER SYSTEM INC | piotroski | ✅ | 100% | 302 | 25.26 | 4.13 | 16.35 | 0.89 | 4.37 | 277,079 | — |
+| IDT | IDT Corporation | piotroski | ✅ | 78% | 73.53 | 21.25 | 4.88 | 22.96 | 1.86 | 0.94 | 261,961 | — |
+| ALLY | Ally Financial Inc. | piotroski | ✅ | 78% | 36.87 | 15.56 | 0.74 | 5.50 | — | 11.65 | 4M | — |
+| DSP | Viant Technology Inc. | piotroski | ✅ | 78% | 11.55 | 32.08 | 9.42 | 10.17 | 2.40 | 2.26 | 220,942 | — |
+| SHAK | SHAKE SHACK INC. | piotroski | ✅ | 89% | 74.34 | 68.20 | 5.92 | 8.70 | 1.76 | 2.56 | 1M | — |
+| JJSF | J&J SNACK FOODS CORP. | piotroski | ✅ | 78% | 93.23 | 24.66 | 1.94 | 7.84 | 2.29 | — | 158,408 | — |
+| KOP | KOPPERS HOLDINGS INC. | piotroski | ✅ | 89% | 31.79 | 11.60 | 1.13 | 9.76 | 2.94 | 2.29 | 165,652 | — |
 | ADT | ADT Inc. | piotroski | ✅ | 89% | 9.93 | — | — | 15.77 | 0.93 | 3.19 | 17M | — |
-| TPC | Tutor Perini Corporation | piotroski | ✅ | 78% | 98.22 | 65.05 | 4.31 | 6.60 | 1.27 | 3.20 | 359,404 | — |
-| GOOGN | Alphabet Inc. | piotroski | ▫️ | 67% | 41.90 | 3.88 | 1.23 | 31.83 | 2.01 | 0.43 | 615,543 | — |
-| GOOGN | Alphabet Inc. | netnet | ▫️ | 50% | 41.90 | 3.88 | 1.23 | 31.83 | 2.01 | 0.43 | 615,543 | — |
-| GOOGN | Alphabet Inc. | custom | ▫️ | 0% | 41.90 | 3.88 | 1.23 | 31.83 | 2.01 | 0.43 | 615,543 | — |
-| BBW | BUILD-A-BEAR WORKSHOP INC | graham | ▫️ | 56% | 19.13 | 4.79 | 1.61 | 33.67 | 1.55 | — | 2M | — |
-| BBW | BUILD-A-BEAR WORKSHOP INC | piotroski | ▫️ | 56% | 19.13 | 4.79 | 1.61 | 33.67 | 1.55 | — | 2M | — |
-| BBW | BUILD-A-BEAR WORKSHOP INC | buffett | ▫️ | 50% | 19.13 | 4.79 | 1.61 | 33.67 | 1.55 | — | 2M | — |
-| BBW | BUILD-A-BEAR WORKSHOP INC | lynch | ▫️ | 25% | 19.13 | 4.79 | 1.61 | 33.67 | 1.55 | — | 2M | — |
-| BBW | BUILD-A-BEAR WORKSHOP INC | netnet | ▫️ | 25% | 19.13 | 4.79 | 1.61 | 33.67 | 1.55 | — | 2M | — |
-| BBW | BUILD-A-BEAR WORKSHOP INC | custom | ▫️ | 0% | 19.13 | 4.79 | 1.61 | 33.67 | 1.55 | — | 2M | — |
-| YELP | YELP INC. | graham | ▫️ | 78% | 19.34 | 8.63 | 1.77 | 20.48 | 2.99 | 0.35 | 687,125 | — |
-| YELP | YELP INC. | buffett | ▫️ | 50% | 19.34 | 8.63 | 1.77 | 20.48 | 2.99 | 0.35 | 687,125 | — |
-| YELP | YELP INC. | lynch | ▫️ | 50% | 19.34 | 8.63 | 1.77 | 20.48 | 2.99 | 0.35 | 687,125 | — |
-| YELP | YELP INC. | netnet | ▫️ | 50% | 19.34 | 8.63 | 1.77 | 20.48 | 2.99 | 0.35 | 687,125 | — |
+| SHC | SOTERA HEALTH COMPANY | piotroski | ✅ | 78% | 16.69 | 61.81 | 7.89 | 12.86 | 2.46 | 4.38 | 2M | — |
+| PTON | Peloton Interactive, Inc. | piotroski | ✅ | 89% | 5.93 | 42.36 | — | -45.24 | 2.84 | -15.72 | 9M | — |
+| GXO | GXO Logistics, Inc. | piotroski | ✅ | 78% | 59.70 | 213 | 2.33 | 1.07 | 0.85 | — | 1M | — |
+| MNRO | MONRO, INC. | piotroski | ✅ | 78% | 7.13 | 238 | 0.36 | 0.37 | 0.46 | 1.65 | 2M | — |
+| HLNE | HAMILTON LANE INC | greenblatt | ▫️ | 67% | 87.52 | — | — | 27.23 | — | 0.92 | 352,398 | — |
+| HLNE | HAMILTON LANE INC | piotroski | ▫️ | 56% | 87.52 | — | — | 27.23 | — | 0.92 | 352,398 | — |
+| HLNE | HAMILTON LANE INC | lynch | ▫️ | 50% | 87.52 | — | — | 27.23 | — | 0.92 | 352,398 | — |
+| HLNE | HAMILTON LANE INC | graham | ▫️ | 44% | 87.52 | — | — | 27.23 | — | 0.92 | 352,398 | — |
+| HLNE | HAMILTON LANE INC | netnet | ▫️ | 25% | 87.52 | — | — | 27.23 | — | 0.92 | 352,398 | — |
+| HLNE | HAMILTON LANE INC | custom | ▫️ | 0% | 87.52 | — | — | 27.23 | — | 0.92 | 352,398 | — |
+| SPIR | SPIRE GLOBAL, INC. | piotroski | ▫️ | 56% | 7.98 | 5.36 | 2.26 | 45.43 | 1.30 | 0.87 | 882,474 | — |
+| SPIR | SPIRE GLOBAL, INC. | graham | ▫️ | 44% | 7.98 | 5.36 | 2.26 | 45.43 | 1.30 | 0.87 | 882,474 | — |
+| SPIR | SPIRE GLOBAL, INC. | buffett | ▫️ | 33% | 7.98 | 5.36 | 2.26 | 45.43 | 1.30 | 0.87 | 882,474 | — |
+| SPIR | SPIRE GLOBAL, INC. | lynch | ▫️ | 25% | 7.98 | 5.36 | 2.26 | 45.43 | 1.30 | 0.87 | 882,474 | — |
+| SPIR | SPIRE GLOBAL, INC. | netnet | ▫️ | 25% | 7.98 | 5.36 | 2.26 | 45.43 | 1.30 | 0.87 | 882,474 | — |
+| SPIR | SPIRE GLOBAL, INC. | custom | ▫️ | 0% | 7.98 | 5.36 | 2.26 | 45.43 | 1.30 | 0.87 | 882,474 | — |
+| UCFIW | CN Healthy Food Tech Group C | graham | ▫️ | 56% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | piotroski | ▫️ | 44% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
