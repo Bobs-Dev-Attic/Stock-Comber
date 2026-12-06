@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-VIXY,PROSHARES TRUST II,greenblatt,True,3,3,100.0,19.60,1.42,0.42,29.91,—,0.06,120,4M,—
-YELP,YELP INC.,greenblatt,True,3,3,100.0,19.34,8.63,1.77,20.48,2.99,0.35,23.46,"704,917",—
-YELP,YELP INC.,piotroski,True,8,9,88.9,19.34,8.63,1.77,20.48,2.99,0.35,23.46,"704,917",—
-ERIE,ERIE INDEMNITY COMPANY,buffett,True,6,6,100.0,278,—,—,24.50,1.27,0.47,—,"103,272",—
-TREE,"LendingTree, Inc.",greenblatt,True,3,3,100.0,38.39,3.56,1.88,52.76,1.67,1.98,70.33,"212,868",—
-AREC,AMERICAN RESOURCES CORPORATION,greenblatt,True,3,3,100.0,1.70,2.70,1.57,58.44,2.19,0.80,3.92,3M,—
-MHO,"M/I HOMES, INC.",lynch,True,3,4,75.0,131,8.86,1.13,12.73,—,0.51,196,"416,154",—
-HBANP,Huntington Bancshares Incorporated,lynch,True,3,4,75.0,15.28,10.99,0.94,9.08,—,8.25,22.49,"107,706",—
-PRDO,PERDOCEO EDUCATION CORP,piotroski,True,8,9,88.9,27.97,11.56,1.90,16.45,5.06,—,28.29,"361,450",—
-GPK,Graphic Packaging Holding Co,lynch,True,3,4,75.0,11.31,7.64,1.02,13.31,1.30,—,19.25,9M,—
-CSTM,Constellium SE,piotroski,True,9,9,100.0,20.90,10.89,3.12,28.68,1.29,4.60,17.02,1M,—
-PAYC,"Paycom Software, Inc.",buffett,True,5,6,83.3,257,31.76,8.32,26.19,1.09,3.39,74.90,"745,653",—
-SREA,SEMPRA,lynch,True,3,4,75.0,18.20,6.62,0.38,5.81,1.59,—,54.68,"92,775",—
-JOE,The St. Joe Company,piotroski,True,8,9,88.9,65.51,32.92,4.95,15.09,—,0.97,24.33,"147,921",—
-KALU,KAISER ALUMINUM CORPORATION,piotroski,True,7,9,77.8,103,15.28,2.08,13.62,2.95,2.10,87.01,"196,639",—
-KALU,KAISER ALUMINUM CORPORATION,lynch,True,3,4,75.0,103,15.28,2.08,13.62,2.95,2.10,87.01,"196,639",—
-HRB,H&R BLOCK INC,greenblatt,True,3,3,100.0,49.08,8.67,53.83,624,1.13,26.72,10.78,3M,—
-HRB,H&R BLOCK INC,piotroski,True,8,9,88.9,49.08,8.67,53.83,624,1.13,26.72,10.78,3M,—
-DCI,"DONALDSON COMPANY, INC.",buffett,True,5,6,83.3,89.37,23.21,5.97,25.72,2.08,1.26,36.01,"643,776",—
-CPT,CAMDEN PROPERTY TRUST,piotroski,True,7,9,77.8,99.46,28.10,2.47,8.81,—,1.06,56.61,1M,—
+MLI,"MUELLER INDUSTRIES, INC",buffett,True,6,6,100.0,53.22,7.76,1.85,23.84,5.92,0.15,66.66,1M,—
+MLI,"MUELLER INDUSTRIES, INC",greenblatt,True,3,3,100.0,53.22,7.76,1.85,23.84,5.92,0.15,66.66,1M,—
+MLI,"MUELLER INDUSTRIES, INC",lynch,True,4,4,100.0,53.22,7.76,1.85,23.84,5.92,0.15,66.66,1M,—
+MLI,"MUELLER INDUSTRIES, INC",graham,True,8,9,88.9,53.22,7.76,1.85,23.84,5.92,0.15,66.66,1M,—
+MLI,"MUELLER INDUSTRIES, INC",piotroski,True,7,9,77.8,53.22,7.76,1.85,23.84,5.92,0.15,66.66,1M,—
+EVER,"EverQuote, Inc.",greenblatt,True,3,3,100.0,28.81,10.95,4.57,41.72,2.94,0.37,19.32,"690,813",—
+WHD,"Cactus, Inc.",lynch,True,3,4,75.0,62.85,—,—,13.54,5.81,0.36,—,"367,649",—
+REX,REX AMERICAN RESOURCES CORPORATION,lynch,True,3,4,75.0,34.38,13.75,1.87,15.57,5.94,—,32.16,"216,067",—
+XPEL,"XPEL, INC.",buffett,True,6,6,100.0,39.39,21.29,3.89,18.28,3.25,0.35,20.53,"203,544",—
+XPEL,"XPEL, INC.",lynch,True,4,4,100.0,39.39,21.29,3.89,18.28,3.25,0.35,20.53,"203,544",—
+SKYW,SKYWEST INC,piotroski,True,8,9,88.9,80.14,7.74,1.21,15.60,0.65,—,124,"319,851",—
+MWA,"MUELLER WATER PRODUCTS, INC.",lynch,True,4,4,100.0,23.88,16.94,3.26,19.26,4.45,0.76,15.24,"910,815",—
+MWA,"MUELLER WATER PRODUCTS, INC.",piotroski,True,8,9,88.9,23.88,16.94,3.26,19.26,4.45,0.76,15.24,"910,815",—
+HL,HECLA MINING CO/DE/,piotroski,True,8,9,88.9,13.00,26.53,3.29,12.41,2.72,0.37,6.60,56M,—
+KFY,KORN FERRY,piotroski,True,9,9,100.0,72.85,13.96,1.94,14.06,1.94,1.06,66.42,"451,788",—
+KFY,KORN FERRY,lynch,True,3,4,75.0,72.85,13.96,1.94,14.06,1.94,1.06,66.42,"451,788",—
+IBP,"Installed Building Products, Inc.",piotroski,True,8,9,88.9,242,24.89,9.30,37.39,3.03,1.91,75.33,"369,331",—
+LMB,"LIMBACH HOLDINGS, INC.",piotroski,True,7,9,77.8,57.78,17.89,3.57,19.97,1.44,0.95,34.31,"75,870",—
+LMB,"LIMBACH HOLDINGS, INC.",lynch,True,3,4,75.0,57.78,17.89,3.57,19.97,1.44,0.95,34.31,"75,870",—
+ALLE,Allegion plc,buffett,True,5,6,83.3,192,25.86,8.06,31.14,1.84,1.53,63.22,"948,791",—
+AYI,ACUITY INC,piotroski,True,8,9,88.9,331,19.40,3.47,17.86,1.69,0.64,191,"273,010",—
+AIR,AAR CORP,piotroski,True,7,9,77.8,112,23.08,2.53,11.02,2.84,—,69.66,"165,996",—
+AIR,AAR CORP,lynch,True,3,4,75.0,112,23.08,2.53,11.02,2.84,—,69.66,"165,996",—
+OPRX,OptimizeRx Corp,piotroski,True,8,9,88.9,7.16,26.52,1.06,4.00,3.04,0.38,6.40,"168,893",—
+CW,CURTISS-WRIGHT CORPORATION,piotroski,True,8,9,88.9,471,36.63,7.00,19.11,1.44,1.06,140,"311,274",—
 BKU,"BankUnited, Inc.",piotroski,True,8,9,88.9,40.20,11.39,0.98,8.79,—,10.47,57.13,"546,623",—
-SPOK,"SPOK HOLDINGS, INC.",piotroski,True,7,9,77.8,10.40,13.87,1.50,10.85,1.18,0.41,10.83,"105,860",—
-AVPT,"AvePoint, Inc.",piotroski,True,7,9,77.8,18.73,125,8.97,7.27,2.28,0.65,2.65,2M,—
-ZWS,ZURN ELKAY WATER SOLUTIONS CORPORATION,piotroski,True,9,9,100.0,46.96,40.83,5.02,12.35,3.13,0.67,15.56,"661,917",—
-SONO,"SONOS, INC.",piotroski,True,7,9,77.8,18.49,25.33,5.83,23.12,1.50,1.42,7.21,2M,—
-SITE,"SiteOne Landscape Supply, Inc.",piotroski,True,8,9,88.9,121,35.79,3.28,9.15,2.47,0.93,52.83,"744,137",—
-MOS,MOSAIC CO,piotroski,True,8,9,88.9,21.41,12.59,0.56,4.47,1.32,—,38.07,5M,—
-TECH,BIO-TECHNE Corp,piotroski,True,8,9,88.9,72.99,62.92,5.44,8.63,4.55,—,18.72,0.00,—
-PBI,PITNEY BOWES INC,piotroski,True,7,9,77.8,15.05,17.92,—,-18.03,0.71,-4.95,—,2M,—
-THO,"THOR Industries, Inc.",piotroski,True,7,9,77.8,74.34,21.99,0.92,4.17,1.77,—,78.52,"893,002",—
-PTON,"Peloton Interactive, Inc.",piotroski,True,8,9,88.9,5.93,42.36,—,-45.24,2.84,-15.72,—,9M,—
-SWK,"STANLEY BLACK & DECKER, INC.",piotroski,True,8,9,88.9,110,41.35,1.84,4.44,1.14,—,59.62,1M,—
-MNRO,"MONRO, INC.",piotroski,True,7,9,77.8,7.13,238,0.36,0.37,0.46,1.65,3.65,2M,—
-VIXY,PROSHARES TRUST II,lynch,False,2,4,50.0,19.60,1.42,0.42,29.91,—,0.06,120,4M,—
-VIXY,PROSHARES TRUST II,graham,False,4,9,44.4,19.60,1.42,0.42,29.91,—,0.06,120,4M,—
-VIXY,PROSHARES TRUST II,buffett,False,2,6,33.3,19.60,1.42,0.42,29.91,—,0.06,120,4M,—
-VIXY,PROSHARES TRUST II,piotroski,False,3,9,33.3,19.60,1.42,0.42,29.91,—,0.06,120,4M,—
-VIXY,PROSHARES TRUST II,netnet,False,1,4,25.0,19.60,1.42,0.42,29.91,—,0.06,120,4M,—
-VIXY,PROSHARES TRUST II,custom,False,0,0,0.0,19.60,1.42,0.42,29.91,—,0.06,120,4M,—
-YELP,YELP INC.,graham,False,7,9,77.8,19.34,8.63,1.77,20.48,2.99,0.35,23.46,"704,917",—
-YELP,YELP INC.,buffett,False,3,6,50.0,19.34,8.63,1.77,20.48,2.99,0.35,23.46,"704,917",—
-YELP,YELP INC.,lynch,False,2,4,50.0,19.34,8.63,1.77,20.48,2.99,0.35,23.46,"704,917",—
-YELP,YELP INC.,netnet,False,2,4,50.0,19.34,8.63,1.77,20.48,2.99,0.35,23.46,"704,917",—
-YELP,YELP INC.,custom,False,0,0,0.0,19.34,8.63,1.77,20.48,2.99,0.35,23.46,"704,917",—
-ERIE,ERIE INDEMNITY COMPANY,greenblatt,False,2,3,66.7,278,—,—,24.50,1.27,0.47,—,"103,272",—
-ERIE,ERIE INDEMNITY COMPANY,graham,False,5,9,55.6,278,—,—,24.50,1.27,0.47,—,"103,272",—
-ERIE,ERIE INDEMNITY COMPANY,lynch,False,2,4,50.0,278,—,—,24.50,1.27,0.47,—,"103,272",—
-ERIE,ERIE INDEMNITY COMPANY,piotroski,False,4,9,44.4,278,—,—,24.50,1.27,0.47,—,"103,272",—
-ERIE,ERIE INDEMNITY COMPANY,netnet,False,1,4,25.0,278,—,—,24.50,1.27,0.47,—,"103,272",—
-ERIE,ERIE INDEMNITY COMPANY,custom,False,0,0,0.0,278,—,—,24.50,1.27,0.47,—,"103,272",—
+DPZ,"Domino’s Pizza, Inc.",piotroski,True,8,9,88.9,358,20.36,—,-15.42,1.65,-1.44,—,"404,212",—
+IEX,IDEX CORP,piotroski,True,7,9,77.8,237,36.90,4.42,12.00,2.86,0.72,87.83,"568,552",—
+AMCR,Amcor plc,piotroski,True,8,9,88.9,45.38,19.07,1.79,9.38,1.25,2.15,36.90,3M,—
+MLKN,"MillerKnoll, Inc.",piotroski,True,9,9,100.0,19.14,14.50,0.99,6.82,1.58,1.93,23.98,"488,618",—
+RRX,REGAL REXNORD CORP,piotroski,True,7,9,77.8,165,39.18,1.60,4.08,2.15,—,98.55,"905,496",—
+AEIS,"ADVANCED ENERGY INDUSTRIES, INC.",piotroski,True,7,9,77.8,222,57.72,6.28,10.89,1.59,0.86,55.23,"381,985",—
+TDAY,"USA TODAY CO., INC.",piotroski,True,7,9,77.8,6.47,647,6.09,1.13,0.75,10.85,0.49,2M,—
+MLI,"MUELLER INDUSTRIES, INC",netnet,False,2,4,50.0,53.22,7.76,1.85,23.84,5.92,0.15,66.66,1M,—
+MLI,"MUELLER INDUSTRIES, INC",custom,False,0,0,0.0,53.22,7.76,1.85,23.84,5.92,0.15,66.66,1M,—
+EVER,"EverQuote, Inc.",piotroski,False,6,9,66.7,28.81,10.95,4.57,41.72,2.94,0.37,19.32,"690,813",—
+EVER,"EverQuote, Inc.",buffett,False,3,6,50.0,28.81,10.95,4.57,41.72,2.94,0.37,19.32,"690,813",—
+EVER,"EverQuote, Inc.",lynch,False,2,4,50.0,28.81,10.95,4.57,41.72,2.94,0.37,19.32,"690,813",—
+EVER,"EverQuote, Inc.",netnet,False,2,4,50.0,28.81,10.95,4.57,41.72,2.94,0.37,19.32,"690,813",—
+EVER,"EverQuote, Inc.",graham,False,4,9,44.4,28.81,10.95,4.57,41.72,2.94,0.37,19.32,"690,813",—
+EVER,"EverQuote, Inc.",custom,False,0,0,0.0,28.81,10.95,4.57,41.72,2.94,0.37,19.32,"690,813",—
+WHD,"Cactus, Inc.",graham,False,6,9,66.7,62.85,—,—,13.54,5.81,0.36,—,"367,649",—
+WHD,"Cactus, Inc.",piotroski,False,5,9,55.6,62.85,—,—,13.54,5.81,0.36,—,"367,649",—
+WHD,"Cactus, Inc.",buffett,False,3,6,50.0,62.85,—,—,13.54,5.81,0.36,—,"367,649",—
+WHD,"Cactus, Inc.",greenblatt,False,1,3,33.3,62.85,—,—,13.54,5.81,0.36,—,"367,649",—
+WHD,"Cactus, Inc.",netnet,False,1,4,25.0,62.85,—,—,13.54,5.81,0.36,—,"367,649",—
+WHD,"Cactus, Inc.",custom,False,0,0,0.0,62.85,—,—,13.54,5.81,0.36,—,"367,649",—
+MGY,Magnolia Oil & Gas Corp,piotroski,False,6,9,66.7,22.94,13.09,2.13,16.27,1.54,—,20.61,3M,—
+MGY,Magnolia Oil & Gas Corp,buffett,False,3,6,50.0,22.94,13.09,2.13,16.27,1.54,—,20.61,3M,—
+MGY,Magnolia Oil & Gas Corp,graham,False,4,9,44.4,22.94,13.09,2.13,16.27,1.54,—,20.61,3M,—
