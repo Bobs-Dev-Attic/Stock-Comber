@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-06 18:27 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-07 00:26 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **33** strategy matches passed.
+Screened **75** companies · **36** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| MLI | MUELLER INDUSTRIES, INC | buffett | ✅ | 100% | 53.22 | 7.76 | 1.85 | 23.84 | 5.92 | 0.15 | 1M | — |
-| MLI | MUELLER INDUSTRIES, INC | greenblatt | ✅ | 100% | 53.22 | 7.76 | 1.85 | 23.84 | 5.92 | 0.15 | 1M | — |
-| MLI | MUELLER INDUSTRIES, INC | lynch | ✅ | 100% | 53.22 | 7.76 | 1.85 | 23.84 | 5.92 | 0.15 | 1M | — |
-| MLI | MUELLER INDUSTRIES, INC | graham | ✅ | 89% | 53.22 | 7.76 | 1.85 | 23.84 | 5.92 | 0.15 | 1M | — |
-| MLI | MUELLER INDUSTRIES, INC | piotroski | ✅ | 78% | 53.22 | 7.76 | 1.85 | 23.84 | 5.92 | 0.15 | 1M | — |
-| EVER | EverQuote, Inc. | greenblatt | ✅ | 100% | 28.81 | 10.95 | 4.57 | 41.72 | 2.94 | 0.37 | 690,813 | — |
-| WHD | Cactus, Inc. | lynch | ✅ | 75% | 62.85 | — | — | 13.54 | 5.81 | 0.36 | 367,649 | — |
-| REX | REX AMERICAN RESOURCES CORPO | lynch | ✅ | 75% | 34.38 | 13.75 | 1.87 | 15.57 | 5.94 | — | 216,067 | — |
-| XPEL | XPEL, INC. | buffett | ✅ | 100% | 39.39 | 21.29 | 3.89 | 18.28 | 3.25 | 0.35 | 203,544 | — |
-| XPEL | XPEL, INC. | lynch | ✅ | 100% | 39.39 | 21.29 | 3.89 | 18.28 | 3.25 | 0.35 | 203,544 | — |
-| SKYW | SKYWEST INC | piotroski | ✅ | 89% | 80.14 | 7.74 | 1.21 | 15.60 | 0.65 | — | 319,851 | — |
-| MWA | MUELLER WATER PRODUCTS, INC. | lynch | ✅ | 100% | 23.88 | 16.94 | 3.26 | 19.26 | 4.45 | 0.76 | 910,815 | — |
-| MWA | MUELLER WATER PRODUCTS, INC. | piotroski | ✅ | 89% | 23.88 | 16.94 | 3.26 | 19.26 | 4.45 | 0.76 | 910,815 | — |
-| HL | HECLA MINING CO/DE/ | piotroski | ✅ | 89% | 13.00 | 26.53 | 3.29 | 12.41 | 2.72 | 0.37 | 56M | — |
+| PIPR | PIPER SANDLER COMPANIES | greenblatt | ✅ | 100% | 61.92 | 3.91 | 0.80 | 20.52 | — | 0.74 | 344,240 | — |
+| PIPR | PIPER SANDLER COMPANIES | lynch | ✅ | 100% | 61.92 | 3.91 | 0.80 | 20.52 | — | 0.74 | 344,240 | — |
+| PIPR | PIPER SANDLER COMPANIES | piotroski | ✅ | 89% | 61.92 | 3.91 | 0.80 | 20.52 | — | 0.74 | 344,240 | — |
+| BBW | BUILD-A-BEAR WORKSHOP INC | greenblatt | ✅ | 100% | 19.13 | 4.79 | 1.61 | 33.67 | 1.55 | — | 2M | — |
+| YELP | YELP INC. | greenblatt | ✅ | 100% | 19.34 | 8.63 | 1.77 | 20.48 | 2.99 | 0.35 | 704,917 | — |
+| YELP | YELP INC. | piotroski | ✅ | 89% | 19.34 | 8.63 | 1.77 | 20.48 | 2.99 | 0.35 | 704,917 | — |
+| OTTR | OTTER TAIL CORPORATION | lynch | ✅ | 75% | 77.61 | 11.85 | 1.76 | 14.82 | 2.28 | — | 242,178 | — |
+| PFS | PROVIDENT FINANCIAL SERVICES | piotroski | ✅ | 78% | 20.80 | 9.33 | 0.96 | 10.28 | — | 7.82 | 989,789 | — |
+| PFS | PROVIDENT FINANCIAL SERVICES | lynch | ✅ | 75% | 20.80 | 9.33 | 0.96 | 10.28 | — | 7.82 | 989,789 | — |
+| BKE | BUCKLE, INC | greenblatt | ✅ | 100% | 40.84 | 9.86 | 4.88 | 49.39 | 1.89 | 1.33 | 501,919 | — |
+| BKE | BUCKLE, INC | buffett | ✅ | 83% | 40.84 | 9.86 | 4.88 | 49.39 | 1.89 | 1.33 | 501,919 | — |
+| GLRE | GREENLIGHT CAPITAL RE, LTD. | piotroski | ✅ | 78% | 16.01 | 7.38 | 0.78 | 10.57 | — | 2.06 | 105,738 | — |
+| IPAR | INTERPARFUMS, INC. | buffett | ✅ | 83% | 141 | 26.93 | 5.15 | 19.12 | 2.99 | — | 228,415 | — |
+| IPAR | INTERPARFUMS, INC. | lynch | ✅ | 75% | 141 | 26.93 | 5.15 | 19.12 | 2.99 | — | 228,415 | — |
+| BELFB | BEL FUSE INC /NJ | piotroski | ✅ | 89% | 221 | — | — | 14.46 | 3.02 | 0.98 | 109,157 | — |
 | KFY | KORN FERRY | piotroski | ✅ | 100% | 72.85 | 13.96 | 1.94 | 14.06 | 1.94 | 1.06 | 451,788 | — |
 | KFY | KORN FERRY | lynch | ✅ | 75% | 72.85 | 13.96 | 1.94 | 14.06 | 1.94 | 1.06 | 451,788 | — |
-| IBP | Installed Building Products, | piotroski | ✅ | 89% | 242 | 24.89 | 9.30 | 37.39 | 3.03 | 1.91 | 369,331 | — |
-| LMB | LIMBACH HOLDINGS, INC. | piotroski | ✅ | 78% | 57.78 | 17.89 | 3.57 | 19.97 | 1.44 | 0.95 | 75,870 | — |
-| LMB | LIMBACH HOLDINGS, INC. | lynch | ✅ | 75% | 57.78 | 17.89 | 3.57 | 19.97 | 1.44 | 0.95 | 75,870 | — |
-| ALLE | Allegion plc | buffett | ✅ | 83% | 192 | 25.86 | 8.06 | 31.14 | 1.84 | 1.53 | 948,791 | — |
-| AYI | ACUITY INC | piotroski | ✅ | 89% | 331 | 19.40 | 3.47 | 17.86 | 1.69 | 0.64 | 273,010 | — |
-| AIR | AAR CORP | piotroski | ✅ | 78% | 112 | 23.08 | 2.53 | 11.02 | 2.84 | — | 165,996 | — |
-| AIR | AAR CORP | lynch | ✅ | 75% | 112 | 23.08 | 2.53 | 11.02 | 2.84 | — | 165,996 | — |
-| OPRX | OptimizeRx Corp | piotroski | ✅ | 89% | 7.16 | 26.52 | 1.06 | 4.00 | 3.04 | 0.38 | 168,893 | — |
-| CW | CURTISS-WRIGHT CORPORATION | piotroski | ✅ | 89% | 471 | 36.63 | 7.00 | 19.11 | 1.44 | 1.06 | 311,274 | — |
-| BKU | BankUnited, Inc. | piotroski | ✅ | 89% | 40.20 | 11.39 | 0.98 | 8.79 | — | 10.47 | 546,623 | — |
-| DPZ | Domino’s Pizza, Inc. | piotroski | ✅ | 89% | 358 | 20.36 | — | -15.42 | 1.65 | -1.44 | 404,212 | — |
-| IEX | IDEX CORP | piotroski | ✅ | 78% | 237 | 36.90 | 4.42 | 12.00 | 2.86 | 0.72 | 568,552 | — |
-| AMCR | Amcor plc | piotroski | ✅ | 89% | 45.38 | 19.07 | 1.79 | 9.38 | 1.25 | 2.15 | 3M | — |
-| MLKN | MillerKnoll, Inc. | piotroski | ✅ | 100% | 19.14 | 14.50 | 0.99 | 6.82 | 1.58 | 1.93 | 488,618 | — |
-| RRX | REGAL REXNORD CORP | piotroski | ✅ | 78% | 165 | 39.18 | 1.60 | 4.08 | 2.15 | — | 905,496 | — |
-| AEIS | ADVANCED ENERGY INDUSTRIES,  | piotroski | ✅ | 78% | 222 | 57.72 | 6.28 | 10.89 | 1.59 | 0.86 | 381,985 | — |
-| TDAY | USA TODAY CO., INC. | piotroski | ✅ | 78% | 6.47 | 647 | 6.09 | 1.13 | 0.75 | 10.85 | 2M | — |
-| MLI | MUELLER INDUSTRIES, INC | netnet | ▫️ | 50% | 53.22 | 7.76 | 1.85 | 23.84 | 5.92 | 0.15 | 1M | — |
-| MLI | MUELLER INDUSTRIES, INC | custom | ▫️ | 0% | 53.22 | 7.76 | 1.85 | 23.84 | 5.92 | 0.15 | 1M | — |
-| EVER | EverQuote, Inc. | piotroski | ▫️ | 67% | 28.81 | 10.95 | 4.57 | 41.72 | 2.94 | 0.37 | 690,813 | — |
-| EVER | EverQuote, Inc. | buffett | ▫️ | 50% | 28.81 | 10.95 | 4.57 | 41.72 | 2.94 | 0.37 | 690,813 | — |
-| EVER | EverQuote, Inc. | lynch | ▫️ | 50% | 28.81 | 10.95 | 4.57 | 41.72 | 2.94 | 0.37 | 690,813 | — |
-| EVER | EverQuote, Inc. | netnet | ▫️ | 50% | 28.81 | 10.95 | 4.57 | 41.72 | 2.94 | 0.37 | 690,813 | — |
-| EVER | EverQuote, Inc. | graham | ▫️ | 44% | 28.81 | 10.95 | 4.57 | 41.72 | 2.94 | 0.37 | 690,813 | — |
-| EVER | EverQuote, Inc. | custom | ▫️ | 0% | 28.81 | 10.95 | 4.57 | 41.72 | 2.94 | 0.37 | 690,813 | — |
-| WHD | Cactus, Inc. | graham | ▫️ | 67% | 62.85 | — | — | 13.54 | 5.81 | 0.36 | 367,649 | — |
-| WHD | Cactus, Inc. | piotroski | ▫️ | 56% | 62.85 | — | — | 13.54 | 5.81 | 0.36 | 367,649 | — |
-| WHD | Cactus, Inc. | buffett | ▫️ | 50% | 62.85 | — | — | 13.54 | 5.81 | 0.36 | 367,649 | — |
-| WHD | Cactus, Inc. | greenblatt | ▫️ | 33% | 62.85 | — | — | 13.54 | 5.81 | 0.36 | 367,649 | — |
-| WHD | Cactus, Inc. | netnet | ▫️ | 25% | 62.85 | — | — | 13.54 | 5.81 | 0.36 | 367,649 | — |
-| WHD | Cactus, Inc. | custom | ▫️ | 0% | 62.85 | — | — | 13.54 | 5.81 | 0.36 | 367,649 | — |
-| MGY | Magnolia Oil & Gas Corp | piotroski | ▫️ | 67% | 22.94 | 13.09 | 2.13 | 16.27 | 1.54 | — | 3M | — |
-| MGY | Magnolia Oil & Gas Corp | buffett | ▫️ | 50% | 22.94 | 13.09 | 2.13 | 16.27 | 1.54 | — | 3M | — |
-| MGY | Magnolia Oil & Gas Corp | graham | ▫️ | 44% | 22.94 | 13.09 | 2.13 | 16.27 | 1.54 | — | 3M | — |
+| KRYS | Krystal Biotech, Inc. | piotroski | ✅ | 89% | 362 | 52.95 | 8.89 | 16.80 | 9.95 | 0.09 | 202,102 | — |
+| SFD | SMITHFIELD FOODS, INC. | graham | ✅ | 100% | 19.30 | 7.69 | 1.11 | 14.51 | 2.97 | — | 2M | — |
+| GPK | Graphic Packaging Holding Co | lynch | ✅ | 75% | 11.31 | 7.64 | 1.02 | 13.31 | 1.30 | — | 9M | — |
+| GL | GLOBE LIFE INC. | piotroski | ✅ | 78% | 154 | 10.97 | 2.13 | 19.44 | — | 4.16 | 601,582 | — |
+| AYI | ACUITY INC | piotroski | ✅ | 89% | 331 | 19.40 | 3.47 | 17.86 | 1.69 | 0.64 | 269,791 | — |
+| OPLN | OPENLANE, Inc. | piotroski | ✅ | 89% | 34.51 | — | 2.97 | 14.32 | 1.16 | — | 825,967 | — |
+| NDSN | NORDSON CORPORATION | buffett | ✅ | 83% | 336 | 39.51 | 6.29 | 15.92 | 1.64 | — | 315,305 | — |
+| NDSN | NORDSON CORPORATION | piotroski | ✅ | 78% | 336 | 39.51 | 6.29 | 15.92 | 1.64 | — | 315,305 | — |
+| GDRX | GoodRx Holdings, Inc. | piotroski | ✅ | 78% | 2.18 | 24.22 | 1.26 | 4.94 | 2.61 | 1.28 | 4M | — |
+| SARO | StandardAero, Inc. | piotroski | ✅ | 89% | 29.55 | 35.60 | 3.70 | 10.40 | 2.20 | 1.46 | 6M | — |
+| KOP | KOPPERS HOLDINGS INC. | piotroski | ✅ | 89% | 31.79 | 11.60 | 1.13 | 9.76 | 2.94 | 2.29 | 165,652 | — |
+| SPH | SUBURBAN PROPANE PARTNERS LP | piotroski | ✅ | 78% | 17.15 | 10.59 | — | — | 0.64 | — | 194,722 | — |
+| LFST | LifeStance Health Group, Inc | piotroski | ✅ | 89% | 14.43 | 584 | 3.71 | 0.64 | 1.65 | 0.45 | 9M | — |
+| SENS | Senseonics Holdings, Inc. | piotroski | ✅ | 78% | 8.85 | — | 6.05 | -113 | 4.83 | 1.07 | 531,176 | — |
+| ENR | ENERGIZER HOLDINGS, INC. | piotroski | ✅ | 78% | 27.40 | 16.41 | 7.10 | 43.30 | 2.24 | 15.52 | 959,729 | — |
+| PBI | PITNEY BOWES INC | piotroski | ✅ | 78% | 15.05 | 17.92 | — | -18.03 | 0.71 | -4.95 | 2M | — |
+| SHC | SOTERA HEALTH COMPANY | piotroski | ✅ | 78% | 16.69 | 61.81 | 7.89 | 12.86 | 2.46 | 4.38 | 2M | — |
+| CTRI | Centuri Holdings, Inc. | piotroski | ✅ | 78% | 21.84 | 87.36 | 2.26 | 2.57 | 1.78 | 1.75 | 4M | — |
+| LILA | Liberty Latin America Ltd. | piotroski | ✅ | 78% | 9.80 | — | 3.52 | -110 | 1.14 | 20.09 | 371,010 | — |
+| PIPR | PIPER SANDLER COMPANIES | graham | ▫️ | 78% | 61.92 | 3.91 | 0.80 | 20.52 | — | 0.74 | 344,240 | — |
+| PIPR | PIPER SANDLER COMPANIES | buffett | ▫️ | 50% | 61.92 | 3.91 | 0.80 | 20.52 | — | 0.74 | 344,240 | — |
+| PIPR | PIPER SANDLER COMPANIES | netnet | ▫️ | 25% | 61.92 | 3.91 | 0.80 | 20.52 | — | 0.74 | 344,240 | — |
+| PIPR | PIPER SANDLER COMPANIES | custom | ▫️ | 0% | 61.92 | 3.91 | 0.80 | 20.52 | — | 0.74 | 344,240 | — |
+| BBW | BUILD-A-BEAR WORKSHOP INC | graham | ▫️ | 56% | 19.13 | 4.79 | 1.61 | 33.67 | 1.55 | — | 2M | — |
+| BBW | BUILD-A-BEAR WORKSHOP INC | piotroski | ▫️ | 56% | 19.13 | 4.79 | 1.61 | 33.67 | 1.55 | — | 2M | — |
+| BBW | BUILD-A-BEAR WORKSHOP INC | buffett | ▫️ | 50% | 19.13 | 4.79 | 1.61 | 33.67 | 1.55 | — | 2M | — |
+| BBW | BUILD-A-BEAR WORKSHOP INC | lynch | ▫️ | 25% | 19.13 | 4.79 | 1.61 | 33.67 | 1.55 | — | 2M | — |
+| BBW | BUILD-A-BEAR WORKSHOP INC | netnet | ▫️ | 25% | 19.13 | 4.79 | 1.61 | 33.67 | 1.55 | — | 2M | — |
+| BBW | BUILD-A-BEAR WORKSHOP INC | custom | ▫️ | 0% | 19.13 | 4.79 | 1.61 | 33.67 | 1.55 | — | 2M | — |
+| YELP | YELP INC. | graham | ▫️ | 78% | 19.34 | 8.63 | 1.77 | 20.48 | 2.99 | 0.35 | 704,917 | — |
+| YELP | YELP INC. | buffett | ▫️ | 50% | 19.34 | 8.63 | 1.77 | 20.48 | 2.99 | 0.35 | 704,917 | — |
+| YELP | YELP INC. | lynch | ▫️ | 50% | 19.34 | 8.63 | 1.77 | 20.48 | 2.99 | 0.35 | 704,917 | — |
+| YELP | YELP INC. | netnet | ▫️ | 50% | 19.34 | 8.63 | 1.77 | 20.48 | 2.99 | 0.35 | 704,917 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
