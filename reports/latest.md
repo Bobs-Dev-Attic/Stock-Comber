@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-07 08:11 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-07 21:14 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **38** strategy matches passed.
+Screened **75** companies · **33** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| ACAD | ACADIA PHARMACEUTICALS INC. | greenblatt | ✅ | 100% | 17.87 | 7.77 | 2.47 | 31.86 | 3.83 | 0.27 | 1M | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | greenblatt | ✅ | 100% | 25.26 | 8.28 | 2.00 | 24.09 | 2.39 | 0.33 | 781,306 | — |
-| CF | CF INDUSTRIES HOLDINGS, INC. | greenblatt | ✅ | 100% | 120 | 13.41 | 4.03 | 37.16 | 3.37 | — | 2M | — |
-| CF | CF INDUSTRIES HOLDINGS, INC. | piotroski | ✅ | 89% | 120 | 13.41 | 4.03 | 37.16 | 3.37 | — | 2M | — |
-| CF | CF INDUSTRIES HOLDINGS, INC. | buffett | ✅ | 83% | 120 | 13.41 | 4.03 | 37.16 | 3.37 | — | 2M | — |
-| CF | CF INDUSTRIES HOLDINGS, INC. | lynch | ✅ | 75% | 120 | 13.41 | 4.03 | 37.16 | 3.37 | — | 2M | — |
-| SLDE | Slide Insurance Holdings, In | greenblatt | ✅ | 100% | 24.52 | 7.30 | 2.91 | 39.88 | — | 1.62 | 703,297 | — |
+| SVXY | PROSHARES TRUST II | greenblatt | ✅ | 100% | 52.77 | 3.82 | 1.14 | 29.91 | — | 0.06 | 736,299 | — |
+| DECK | DECKERS OUTDOOR CORP | greenblatt | ✅ | 100% | 80.31 | 11.44 | 4.68 | 40.97 | 3.54 | — | 3M | — |
+| DECK | DECKERS OUTDOOR CORP | buffett | ✅ | 83% | 80.31 | 11.44 | 4.68 | 40.97 | 3.54 | — | 3M | — |
+| DECK | DECKERS OUTDOOR CORP | piotroski | ✅ | 78% | 80.31 | 11.44 | 4.68 | 40.97 | 3.54 | — | 3M | — |
+| DECK | DECKERS OUTDOOR CORP | lynch | ✅ | 75% | 80.31 | 11.44 | 4.68 | 40.97 | 3.54 | — | 3M | — |
+| USLM | UNITED STATES LIME & MINERAL | lynch | ✅ | 100% | 113 | 24.25 | 5.16 | 21.29 | 19.27 | 0.08 | 175,738 | — |
+| USLM | UNITED STATES LIME & MINERAL | buffett | ✅ | 83% | 113 | 24.25 | 5.16 | 21.29 | 19.27 | 0.08 | 175,738 | — |
+| ERIE | ERIE INDEMNITY COMPANY | buffett | ✅ | 100% | 278 | — | — | 24.50 | 1.27 | 0.47 | 103,272 | — |
+| OTTR | OTTER TAIL CORPORATION | lynch | ✅ | 75% | 77.61 | 11.85 | 1.76 | 14.82 | 2.28 | — | 242,178 | — |
+| VTOL | Bristow Group Inc. | piotroski | ✅ | 78% | 40.74 | 9.43 | 1.15 | 12.18 | 1.90 | 1.18 | 182,640 | — |
 | AREC | AMERICAN RESOURCES CORPORATI | greenblatt | ✅ | 100% | 1.70 | 2.70 | 1.57 | 58.44 | 2.19 | 0.80 | 3M | — |
-| FCFS | FIRSTCASH HOLDINGS, INC. | piotroski | ✅ | 78% | 180 | 24.26 | 3.52 | 14.51 | 4.55 | 1.33 | 303,269 | — |
-| FCFS | FIRSTCASH HOLDINGS, INC. | lynch | ✅ | 75% | 180 | 24.26 | 3.52 | 14.51 | 4.55 | 1.33 | 303,269 | — |
-| ALLE | Allegion plc | buffett | ✅ | 83% | 192 | 25.86 | 8.06 | 31.14 | 1.84 | 1.53 | 1M | — |
-| KALU | KAISER ALUMINUM CORPORATION | piotroski | ✅ | 78% | 103 | 15.28 | 2.08 | 13.62 | 2.95 | 2.10 | 196,646 | — |
-| KALU | KAISER ALUMINUM CORPORATION | lynch | ✅ | 75% | 103 | 15.28 | 2.08 | 13.62 | 2.95 | 2.10 | 196,646 | — |
-| CRVL | CORVEL CORPORATION | buffett | ✅ | 83% | 92.70 | 43.32 | 12.14 | 27.99 | 2.03 | 0.63 | 122,717 | — |
-| CRVL | CORVEL CORPORATION | piotroski | ✅ | 78% | 92.70 | 43.32 | 12.14 | 27.99 | 2.03 | 0.63 | 122,717 | — |
-| CRVL | CORVEL CORPORATION | lynch | ✅ | 75% | 92.70 | 43.32 | 12.14 | 27.99 | 2.03 | 0.63 | 122,717 | — |
-| KTB | KONTOOR BRANDS, INC. | lynch | ✅ | 75% | 82.04 | 20.26 | 8.15 | 40.27 | 1.82 | 3.57 | 538,293 | — |
-| DRVN | Driven Brands Holdings Inc. | piotroski | ✅ | 78% | 11.01 | 12.95 | 2.35 | 18.27 | 0.75 | 4.42 | 943,389 | — |
-| KRT | Karat Packaging Inc. | piotroski | ✅ | 78% | 36.65 | 23.49 | 4.95 | 21.07 | 2.30 | 0.88 | 252,309 | — |
-| TRN | TRINITY INDUSTRIES INC | greenblatt | ✅ | 100% | 30.83 | 10.11 | 2.37 | 23.50 | — | 6.76 | 494,911 | — |
-| TRN | TRINITY INDUSTRIES INC | piotroski | ✅ | 78% | 30.83 | 10.11 | 2.37 | 23.50 | — | 6.76 | 494,911 | — |
-| GEO | The GEO Group, Inc. | piotroski | ✅ | 78% | 34.25 | 18.82 | 3.18 | 16.89 | 2.01 | — | 2M | — |
-| UDR | UDR, Inc. | piotroski | ✅ | 78% | 37.37 | 33.07 | 3.76 | 11.49 | — | 1.96 | 5M | — |
-| UDR | UDR, Inc. | lynch | ✅ | 75% | 37.37 | 33.07 | 3.76 | 11.49 | — | 1.96 | 5M | — |
-| M | Macy's, Inc. | piotroski | ✅ | 89% | 20.38 | 8.78 | 1.16 | 13.21 | 1.49 | — | 9M | — |
-| EHC | Encompass Health Corporation | piotroski | ✅ | 100% | 137 | 24.78 | 5.75 | 23.22 | 1.08 | 1.56 | 521,734 | — |
-| TBB | AT&T INC. | piotroski | ✅ | 78% | 17.86 | 5.88 | 1.01 | 17.36 | 0.91 | — | 271,180 | — |
-| APOG | APOGEE ENTERPRISES, INC. | piotroski | ✅ | 78% | 47.97 | 19.03 | 2.02 | 10.58 | 1.65 | — | 79,648 | — |
-| APOG | APOGEE ENTERPRISES, INC. | lynch | ✅ | 75% | 47.97 | 19.03 | 2.02 | 10.58 | 1.65 | — | 79,648 | — |
-| NBIX | NEUROCRINE BIOSCIENCES, INC. | piotroski | ✅ | 78% | 175 | 37.40 | 5.50 | 14.71 | 3.39 | 0.42 | 922,680 | — |
-| DLB | DOLBY LABORATORIES, INC. | piotroski | ✅ | 89% | 55.28 | 20.47 | 2.03 | 9.90 | 3.18 | 0.21 | 928,870 | — |
-| ALLY | Ally Financial Inc. | piotroski | ✅ | 78% | 36.87 | 15.56 | 0.74 | 5.50 | — | 11.65 | 4M | — |
-| DRS | Leonardo DRS, Inc. | piotroski | ✅ | 89% | 35.46 | 34.43 | 3.49 | 10.18 | 1.89 | — | 761,654 | — |
-| NPKI | NPK International Inc. | piotroski | ✅ | 78% | 8.92 | 19.82 | 2.18 | 11.09 | 1.43 | 0.26 | 780,591 | — |
-| SONO | SONOS, INC. | piotroski | ✅ | 78% | 18.49 | 25.33 | 5.83 | 23.12 | 1.50 | 1.42 | 2M | — |
-| HGV | Hilton Grand Vacations Inc. | piotroski | ✅ | 89% | 43.75 | 49.16 | 3.11 | 6.28 | — | 7.83 | 1M | — |
-| ZUMZ | ZUMIEZ INC | piotroski | ✅ | 89% | 12.88 | 16.51 | 0.69 | 4.13 | 2.01 | 0.99 | 865,931 | — |
+| PRDO | PERDOCEO EDUCATION CORP | piotroski | ✅ | 89% | 27.91 | 11.53 | 1.90 | 16.45 | 5.06 | — | 459,863 | — |
+| ACLS | AXCELIS TECHNOLOGIES INC | lynch | ✅ | 75% | 106 | 27.79 | 3.23 | 11.62 | 4.77 | 0.32 | 321,755 | — |
+| WMS | ADVANCED DRAINAGE SYSTEMS, I | buffett | ✅ | 83% | 120 | 22.08 | 5.07 | 22.94 | 2.42 | 1.37 | 563,892 | — |
+| BFAM | BRIGHT HORIZONS FAMILY SOLUT | piotroski | ✅ | 89% | 49.08 | 14.61 | 2.10 | 14.42 | 0.52 | 1.90 | 1M | — |
+| BFAM | BRIGHT HORIZONS FAMILY SOLUT | lynch | ✅ | 75% | 49.08 | 14.61 | 2.10 | 14.42 | 0.52 | 1.90 | 1M | — |
+| PCTY | PAYLOCITY HOLDING CORPORATIO | piotroski | ✅ | 89% | 187 | 37.93 | 8.37 | 22.08 | 1.09 | 3.00 | 479,151 | — |
+| SCSC | ScanSource, Inc. | graham | ✅ | 89% | 43.57 | 11.97 | 1.04 | 8.66 | 1.76 | 1.12 | 396,584 | — |
+| SCSC | ScanSource, Inc. | piotroski | ✅ | 78% | 43.57 | 11.97 | 1.04 | 8.66 | 1.76 | 1.12 | 396,584 | — |
+| SCSC | ScanSource, Inc. | lynch | ✅ | 75% | 43.57 | 11.97 | 1.04 | 8.66 | 1.76 | 1.12 | 396,584 | — |
+| DLX | DELUXE CORPORATION | piotroski | ✅ | 78% | 21.30 | 11.83 | 1.42 | 12.06 | 1.04 | — | 338,929 | — |
+| TBB | AT&T INC. | piotroski | ✅ | 78% | 17.81 | 5.86 | 1.01 | 17.36 | 0.91 | — | 244,889 | — |
+| NBIX | NEUROCRINE BIOSCIENCES, INC. | piotroski | ✅ | 78% | 165 | 35.42 | 5.21 | 14.71 | 3.39 | 0.42 | 1M | — |
+| NDSN | NORDSON CORPORATION | buffett | ✅ | 83% | 328 | 38.54 | 6.13 | 15.92 | 1.64 | — | 263,861 | — |
+| NDSN | NORDSON CORPORATION | piotroski | ✅ | 78% | 328 | 38.54 | 6.13 | 15.92 | 1.64 | — | 263,861 | — |
+| BJ | BJ’S WHOLESALE CLUB HOLDINGS | piotroski | ✅ | 89% | 103 | 23.49 | 6.18 | 26.32 | 0.75 | 2.42 | 1M | — |
+| VMD | Viemed Healthcare, Inc. | piotroski | ✅ | 78% | 9.31 | 25.16 | 2.69 | 10.55 | 1.18 | 0.39 | 123,214 | — |
+| ARLO | ARLO TECHNOLOGIES, INC. | piotroski | ✅ | 78% | 13.82 | 98.71 | 11.91 | 11.68 | 1.51 | 1.43 | 1M | — |
+| TBCH | TURTLE BEACH CORPORATION | piotroski | ✅ | 78% | 15.45 | 20.06 | 2.46 | 12.24 | 1.98 | 1.09 | 263,350 | — |
+| ENR | ENERGIZER HOLDINGS, INC. | piotroski | ✅ | 78% | 27.02 | 16.18 | 7.00 | 43.30 | 2.24 | 15.52 | 562,651 | — |
 | THO | THOR Industries, Inc. | piotroski | ✅ | 78% | 74.34 | 21.99 | 0.92 | 4.17 | 1.77 | — | 893,002 | — |
-| ACAD | ACADIA PHARMACEUTICALS INC. | graham | ▫️ | 67% | 17.87 | 7.77 | 2.47 | 31.86 | 3.83 | 0.27 | 1M | — |
-| ACAD | ACADIA PHARMACEUTICALS INC. | buffett | ▫️ | 67% | 17.87 | 7.77 | 2.47 | 31.86 | 3.83 | 0.27 | 1M | — |
-| ACAD | ACADIA PHARMACEUTICALS INC. | piotroski | ▫️ | 67% | 17.87 | 7.77 | 2.47 | 31.86 | 3.83 | 0.27 | 1M | — |
-| ACAD | ACADIA PHARMACEUTICALS INC. | lynch | ▫️ | 50% | 17.87 | 7.77 | 2.47 | 31.86 | 3.83 | 0.27 | 1M | — |
-| ACAD | ACADIA PHARMACEUTICALS INC. | netnet | ▫️ | 50% | 17.87 | 7.77 | 2.47 | 31.86 | 3.83 | 0.27 | 1M | — |
-| ACAD | ACADIA PHARMACEUTICALS INC. | custom | ▫️ | 0% | 17.87 | 7.77 | 2.47 | 31.86 | 3.83 | 0.27 | 1M | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | buffett | ▫️ | 67% | 25.26 | 8.28 | 2.00 | 24.09 | 2.39 | 0.33 | 781,306 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | piotroski | ▫️ | 67% | 25.26 | 8.28 | 2.00 | 24.09 | 2.39 | 0.33 | 781,306 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | graham | ▫️ | 56% | 25.26 | 8.28 | 2.00 | 24.09 | 2.39 | 0.33 | 781,306 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | lynch | ▫️ | 50% | 25.26 | 8.28 | 2.00 | 24.09 | 2.39 | 0.33 | 781,306 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | netnet | ▫️ | 50% | 25.26 | 8.28 | 2.00 | 24.09 | 2.39 | 0.33 | 781,306 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | custom | ▫️ | 0% | 25.26 | 8.28 | 2.00 | 24.09 | 2.39 | 0.33 | 781,306 | — |
+| SNDR | Schneider National, Inc. | piotroski | ✅ | 78% | 29.21 | 49.51 | 1.70 | 3.43 | 2.13 | 0.60 | 446,907 | — |
+| ADNT | Adient plc | piotroski | ✅ | 78% | 14.99 | — | 0.71 | -1.04 | 1.09 | — | 780,825 | — |
+| SVXY | PROSHARES TRUST II | lynch | ▫️ | 50% | 52.77 | 3.82 | 1.14 | 29.91 | — | 0.06 | 736,299 | — |
+| SVXY | PROSHARES TRUST II | graham | ▫️ | 44% | 52.77 | 3.82 | 1.14 | 29.91 | — | 0.06 | 736,299 | — |
+| SVXY | PROSHARES TRUST II | buffett | ▫️ | 33% | 52.77 | 3.82 | 1.14 | 29.91 | — | 0.06 | 736,299 | — |
+| SVXY | PROSHARES TRUST II | piotroski | ▫️ | 33% | 52.77 | 3.82 | 1.14 | 29.91 | — | 0.06 | 736,299 | — |
+| SVXY | PROSHARES TRUST II | netnet | ▫️ | 25% | 52.77 | 3.82 | 1.14 | 29.91 | — | 0.06 | 736,299 | — |
+| SVXY | PROSHARES TRUST II | custom | ▫️ | 0% | 52.77 | 3.82 | 1.14 | 29.91 | — | 0.06 | 736,299 | — |
+| DECK | DECKERS OUTDOOR CORP | graham | ▫️ | 78% | 80.31 | 11.44 | 4.68 | 40.97 | 3.54 | — | 3M | — |
+| DECK | DECKERS OUTDOOR CORP | netnet | ▫️ | 25% | 80.31 | 11.44 | 4.68 | 40.97 | 3.54 | — | 3M | — |
+| DECK | DECKERS OUTDOOR CORP | custom | ▫️ | 0% | 80.31 | 11.44 | 4.68 | 40.97 | 3.54 | — | 3M | — |
+| USLM | UNITED STATES LIME & MINERAL | piotroski | ▫️ | 67% | 113 | 24.25 | 5.16 | 21.29 | 19.27 | 0.08 | 175,738 | — |
+| USLM | UNITED STATES LIME & MINERAL | greenblatt | ▫️ | 67% | 113 | 24.25 | 5.16 | 21.29 | 19.27 | 0.08 | 175,738 | — |
+| USLM | UNITED STATES LIME & MINERAL | graham | ▫️ | 56% | 113 | 24.25 | 5.16 | 21.29 | 19.27 | 0.08 | 175,738 | — |
+| USLM | UNITED STATES LIME & MINERAL | netnet | ▫️ | 50% | 113 | 24.25 | 5.16 | 21.29 | 19.27 | 0.08 | 175,738 | — |
+| USLM | UNITED STATES LIME & MINERAL | custom | ▫️ | 0% | 113 | 24.25 | 5.16 | 21.29 | 19.27 | 0.08 | 175,738 | — |
+| ERIE | ERIE INDEMNITY COMPANY | greenblatt | ▫️ | 67% | 278 | — | — | 24.50 | 1.27 | 0.47 | 103,272 | — |
+| ERIE | ERIE INDEMNITY COMPANY | graham | ▫️ | 56% | 278 | — | — | 24.50 | 1.27 | 0.47 | 103,272 | — |
+| ERIE | ERIE INDEMNITY COMPANY | lynch | ▫️ | 50% | 278 | — | — | 24.50 | 1.27 | 0.47 | 103,272 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
