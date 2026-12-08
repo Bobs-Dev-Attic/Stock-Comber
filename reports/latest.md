@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-08 07:14 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-08 19:43 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
 Screened **75** companies · **28** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| HBANP | Huntington Bancshares Incorp | lynch | ✅ | 75% | 15.32 | 11.02 | 0.95 | 9.08 | — | 8.25 | 135,624 | — |
-| WLDN | WILLDAN GROUP, INC. | piotroski | ✅ | 78% | 72.35 | 20.73 | 3.58 | 17.24 | 1.56 | 0.79 | 160,603 | — |
-| DORM | Dorman Products, Inc. | piotroski | ✅ | 89% | 136 | 20.53 | 2.84 | 13.82 | 3.09 | — | 111,623 | — |
-| TTEK | TETRA TECH, INC. | piotroski | ✅ | 78% | 38.00 | 22.49 | 5.25 | 23.40 | 1.26 | — | 2M | — |
-| WLY | JOHN WILEY & SONS, INC. | piotroski | ✅ | 100% | 47.05 | 11.31 | 2.95 | 26.13 | 0.54 | 2.06 | 515,365 | — |
-| PKE | PARK AEROSPACE CORP. | piotroski | ✅ | 100% | 23.88 | 42.64 | 3.70 | 8.67 | 18.24 | 0.09 | 122,673 | — |
-| PKE | PARK AEROSPACE CORP. | lynch | ✅ | 75% | 23.88 | 42.64 | 3.70 | 8.67 | 18.24 | 0.09 | 122,673 | — |
-| VIRT | Virtu Financial, Inc. | piotroski | ✅ | 78% | 59.31 | 11.56 | 3.20 | 29.60 | — | 11.49 | 2M | — |
-| BKU | BankUnited, Inc. | piotroski | ✅ | 89% | 39.74 | 11.26 | 0.97 | 8.79 | — | 10.47 | 854,440 | — |
-| OGE | OGE ENERGY CORP. | piotroski | ✅ | 78% | 52.04 | 22.43 | 2.12 | 9.46 | 0.78 | 1.89 | 2M | — |
-| OPLN | OPENLANE, Inc. | piotroski | ✅ | 89% | 34.85 | — | 3.00 | 14.32 | 1.16 | — | 873,225 | — |
-| SBH | SALLY BEAUTY HOLDINGS, INC. | piotroski | ✅ | 89% | 17.77 | 8.80 | 1.98 | 22.51 | 2.37 | 2.27 | 1M | — |
-| ABM | ABM INDUSTRIES INCORPORATED | piotroski | ✅ | 89% | 54.96 | 21.22 | 1.93 | 9.09 | 1.48 | 1.95 | 327,378 | — |
-| NDSN | NORDSON CORPORATION | buffett | ✅ | 83% | 328 | 38.54 | 6.13 | 15.92 | 1.64 | — | 435,316 | — |
-| NDSN | NORDSON CORPORATION | piotroski | ✅ | 78% | 328 | 38.54 | 6.13 | 15.92 | 1.64 | — | 435,316 | — |
-| CFFN | Capitol Federal Financial, I | piotroski | ✅ | 78% | 7.57 | 10.97 | 0.94 | 8.59 | — | 8.62 | 960,723 | — |
-| IDT | IDT Corporation | piotroski | ✅ | 78% | 80.13 | 23.16 | 5.31 | 22.96 | 1.86 | 0.94 | 343,833 | — |
-| SPOK | SPOK HOLDINGS, INC. | piotroski | ✅ | 78% | 10.29 | 13.72 | 1.48 | 10.85 | 1.18 | 0.41 | 181,487 | — |
-| TDOC | TELADOC HEALTH, INC. | piotroski | ✅ | 78% | 8.02 | — | 1.02 | -14.46 | 2.77 | 1.06 | 4M | — |
-| CHEF | CHEFS’ WAREHOUSE, INC. | piotroski | ✅ | 100% | 107 | 63.49 | 8.12 | 11.97 | 2.05 | 2.36 | 226,243 | — |
-| KOP | KOPPERS HOLDINGS INC. | piotroski | ✅ | 89% | 32.13 | 11.73 | 1.14 | 9.76 | 2.94 | 2.29 | 579,345 | — |
-| SENS | Senseonics Holdings, Inc. | piotroski | ✅ | 78% | 9.50 | — | 6.49 | -113 | 4.83 | 1.07 | 622,217 | — |
-| RRX | REGAL REXNORD CORP | piotroski | ✅ | 78% | 161 | 38.31 | 1.57 | 4.08 | 2.15 | — | 927,817 | — |
-| HCSG | HEALTHCARE SERVICES GROUP, I | piotroski | ✅ | 100% | 25.65 | 31.67 | 3.67 | 11.58 | 3.38 | — | 425,672 | — |
-| SYM | SYMBOTIC INC. | piotroski | ✅ | 78% | 36.95 | 176 | 6.64 | 3.76 | 1.30 | 3.63 | 2M | — |
-| PBI | PITNEY BOWES INC | piotroski | ✅ | 78% | 15.11 | 17.99 | — | -18.03 | 0.71 | -4.95 | 1M | — |
-| CALX | Calix, Inc | piotroski | ✅ | 78% | 33.78 | 130 | 2.72 | 2.08 | 4.24 | 0.23 | 552,840 | — |
-| DAR | DARLING INGREDIENTS INC. | piotroski | ✅ | 78% | 49.39 | 127 | 1.67 | 1.33 | 1.50 | 1.16 | 1M | — |
-| UROY | URANIUM ROYALTY CORP. | graham | ▫️ | 67% | 2.53 | 8.72 | 1.13 | 12.87 | 5.94 | 0.19 | 4M | — |
-| UROY | URANIUM ROYALTY CORP. | greenblatt | ▫️ | 67% | 2.53 | 8.72 | 1.13 | 12.87 | 5.94 | 0.19 | 4M | — |
-| UROY | URANIUM ROYALTY CORP. | lynch | ▫️ | 50% | 2.53 | 8.72 | 1.13 | 12.87 | 5.94 | 0.19 | 4M | — |
-| UROY | URANIUM ROYALTY CORP. | netnet | ▫️ | 50% | 2.53 | 8.72 | 1.13 | 12.87 | 5.94 | 0.19 | 4M | — |
-| UROY | URANIUM ROYALTY CORP. | buffett | ▫️ | 33% | 2.53 | 8.72 | 1.13 | 12.87 | 5.94 | 0.19 | 4M | — |
-| UROY | URANIUM ROYALTY CORP. | piotroski | ▫️ | 33% | 2.53 | 8.72 | 1.13 | 12.87 | 5.94 | 0.19 | 4M | — |
-| UROY | URANIUM ROYALTY CORP. | custom | ▫️ | 0% | 2.53 | 8.72 | 1.13 | 12.87 | 5.94 | 0.19 | 4M | — |
-| UNIT | Uniti Group Inc. | greenblatt | ▫️ | 67% | 3.92 | 0.80 | 2.75 | 343 | 0.74 | 30.65 | 5M | — |
-| UNIT | Uniti Group Inc. | graham | ▫️ | 44% | 3.92 | 0.80 | 2.75 | 343 | 0.74 | 30.65 | 5M | — |
-| UNIT | Uniti Group Inc. | buffett | ▫️ | 33% | 3.92 | 0.80 | 2.75 | 343 | 0.74 | 30.65 | 5M | — |
-| UNIT | Uniti Group Inc. | lynch | ▫️ | 25% | 3.92 | 0.80 | 2.75 | 343 | 0.74 | 30.65 | 5M | — |
-| UNIT | Uniti Group Inc. | netnet | ▫️ | 25% | 3.92 | 0.80 | 2.75 | 343 | 0.74 | 30.65 | 5M | — |
-| UNIT | Uniti Group Inc. | piotroski | ▫️ | 22% | 3.92 | 0.80 | 2.75 | 343 | 0.74 | 30.65 | 5M | — |
-| UNIT | Uniti Group Inc. | custom | ▫️ | 0% | 3.92 | 0.80 | 2.75 | 343 | 0.74 | 30.65 | 5M | — |
-| MTDR | Matador Resources Company | graham | ▫️ | 67% | 48.62 | 7.98 | 1.07 | 13.42 | 0.79 | — | 2M | — |
-| MTDR | Matador Resources Company | greenblatt | ▫️ | 67% | 48.62 | 7.98 | 1.07 | 13.42 | 0.79 | — | 2M | — |
-| MTDR | Matador Resources Company | piotroski | ▫️ | 56% | 48.62 | 7.98 | 1.07 | 13.42 | 0.79 | — | 2M | — |
-| MTDR | Matador Resources Company | lynch | ▫️ | 25% | 48.62 | 7.98 | 1.07 | 13.42 | 0.79 | — | 2M | — |
-| MTDR | Matador Resources Company | netnet | ▫️ | 25% | 48.62 | 7.98 | 1.07 | 13.42 | 0.79 | — | 2M | — |
-| MTDR | Matador Resources Company | buffett | ▫️ | 17% | 48.62 | 7.98 | 1.07 | 13.42 | 0.79 | — | 2M | — |
-| MTDR | Matador Resources Company | custom | ▫️ | 0% | 48.62 | 7.98 | 1.07 | 13.42 | 0.79 | — | 2M | — |
-| RUN | Sunrun Inc. | greenblatt | ▫️ | 67% | 7.07 | 4.13 | 0.60 | 14.36 | 1.66 | 5.63 | 8M | — |
+| GOOGN | Alphabet Inc. | graham | ✅ | 100% | 42.13 | 3.90 | 1.24 | 31.83 | 2.01 | 0.43 | 519,886 | — |
+| GOOGN | Alphabet Inc. | buffett | ✅ | 100% | 42.13 | 3.90 | 1.24 | 31.83 | 2.01 | 0.43 | 519,886 | — |
+| GOOGN | Alphabet Inc. | greenblatt | ✅ | 100% | 42.13 | 3.90 | 1.24 | 31.83 | 2.01 | 0.43 | 519,886 | — |
+| GOOGN | Alphabet Inc. | lynch | ✅ | 100% | 42.13 | 3.90 | 1.24 | 31.83 | 2.01 | 0.43 | 519,886 | — |
+| BKE | BUCKLE, INC | greenblatt | ✅ | 100% | 39.72 | 9.59 | 4.74 | 49.39 | 1.89 | 1.33 | 587,929 | — |
+| BKE | BUCKLE, INC | buffett | ✅ | 83% | 39.72 | 9.59 | 4.74 | 49.39 | 1.89 | 1.33 | 587,929 | — |
+| LDOS | Leidos Holdings, Inc. | piotroski | ✅ | 89% | 142 | 12.77 | 3.76 | 29.45 | 1.70 | 1.74 | 618,043 | — |
+| LDOS | Leidos Holdings, Inc. | lynch | ✅ | 75% | 142 | 12.77 | 3.76 | 29.45 | 1.70 | 1.74 | 618,043 | — |
+| GFF | GRIFFON CORP | lynch | ✅ | 75% | 104 | 14.64 | 15.32 | 105 | 2.66 | 4.60 | 246,019 | — |
+| SSD | Simpson Manufacturing Co., I | buffett | ✅ | 83% | 195 | 23.71 | 4.03 | 17.00 | 3.54 | 0.51 | 165,790 | — |
+| SSD | Simpson Manufacturing Co., I | piotroski | ✅ | 78% | 195 | 23.71 | 4.03 | 17.00 | 3.54 | 0.51 | 165,790 | — |
+| EG | EVEREST GROUP, LTD. | piotroski | ✅ | 78% | 415 | 10.98 | 1.12 | 10.29 | — | 3.04 | 152,573 | — |
+| EG | EVEREST GROUP, LTD. | lynch | ✅ | 75% | 415 | 10.98 | 1.12 | 10.29 | — | 3.04 | 152,573 | — |
+| WMS | ADVANCED DRAINAGE SYSTEMS, I | buffett | ✅ | 83% | 118 | 21.73 | 4.98 | 22.94 | 2.42 | 1.37 | 329,400 | — |
+| BURL | BURLINGTON STORES, INC. | piotroski | ✅ | 78% | 219 | 23.04 | 7.77 | 33.76 | 1.23 | — | 1M | — |
+| UMBF | UMB FINANCIAL CORP | lynch | ✅ | 75% | 123 | 13.26 | 1.18 | 9.13 | — | 8.50 | 552,024 | — |
+| TRN | TRINITY INDUSTRIES INC | greenblatt | ✅ | 100% | 29.97 | 9.83 | 2.31 | 23.50 | — | 6.76 | 163,259 | — |
+| TRN | TRINITY INDUSTRIES INC | piotroski | ✅ | 78% | 29.97 | 9.83 | 2.31 | 23.50 | — | 6.76 | 163,259 | — |
+| CYH | COMMUNITY HEALTH SYSTEMS, IN | piotroski | ✅ | 89% | 1.21 | 0.32 | — | -36.51 | 1.46 | -10.07 | 1M | — |
+| VMD | Viemed Healthcare, Inc. | piotroski | ✅ | 78% | 9.34 | 25.24 | 2.69 | 10.55 | 1.18 | 0.39 | 79,344 | — |
+| CHRW | C.H. Robinson Worldwide, Inc | piotroski | ✅ | 78% | 145 | 30.00 | 9.54 | 31.81 | 1.53 | 1.74 | 901,595 | — |
+| CRI | CARTER’S, INC. | graham | ✅ | 89% | 32.34 | 12.78 | 1.24 | 9.92 | 2.51 | 1.77 | 644,018 | — |
+| HAYW | Hayward Holdings, Inc. | piotroski | ✅ | 100% | 16.52 | 24.29 | 2.30 | 9.51 | 2.94 | 0.98 | 2M | — |
+| WRBY | Warby Parker Inc. | piotroski | ✅ | 78% | 23.65 | 2,365 | 8.05 | 0.45 | 2.35 | 0.96 | 976,429 | — |
+| AEIS | ADVANCED ENERGY INDUSTRIES,  | piotroski | ✅ | 78% | 211 | 55.00 | 5.98 | 10.89 | 1.59 | 0.86 | 354,681 | — |
+| DBD | Diebold Nixdorf, Incorporate | piotroski | ✅ | 78% | 51.81 | 20.40 | 1.75 | 8.60 | 1.30 | 2.50 | 46,201 | — |
+| CTRI | Centuri Holdings, Inc. | piotroski | ✅ | 78% | 19.71 | 78.84 | 2.04 | 2.57 | 1.78 | 1.75 | 3M | — |
+| TLYS | TILLY’S, INC. | piotroski | ✅ | 78% | 2.61 | — | 0.92 | -20.50 | 1.25 | 2.65 | 554,509 | — |
+| GOOGN | Alphabet Inc. | piotroski | ▫️ | 67% | 42.13 | 3.90 | 1.24 | 31.83 | 2.01 | 0.43 | 519,886 | — |
+| GOOGN | Alphabet Inc. | netnet | ▫️ | 50% | 42.13 | 3.90 | 1.24 | 31.83 | 2.01 | 0.43 | 519,886 | — |
+| GOOGN | Alphabet Inc. | custom | ▫️ | 0% | 42.13 | 3.90 | 1.24 | 31.83 | 2.01 | 0.43 | 519,886 | — |
+| ADMA | ADMA BIOLOGICS, INC. | buffett | ▫️ | 67% | 13.12 | 21.87 | 6.73 | 30.78 | 6.71 | 0.31 | 750,543 | — |
+| ADMA | ADMA BIOLOGICS, INC. | greenblatt | ▫️ | 67% | 13.12 | 21.87 | 6.73 | 30.78 | 6.71 | 0.31 | 750,543 | — |
+| ADMA | ADMA BIOLOGICS, INC. | lynch | ▫️ | 50% | 13.12 | 21.87 | 6.73 | 30.78 | 6.71 | 0.31 | 750,543 | — |
+| ADMA | ADMA BIOLOGICS, INC. | netnet | ▫️ | 50% | 13.12 | 21.87 | 6.73 | 30.78 | 6.71 | 0.31 | 750,543 | — |
+| ADMA | ADMA BIOLOGICS, INC. | piotroski | ▫️ | 44% | 13.12 | 21.87 | 6.73 | 30.78 | 6.71 | 0.31 | 750,543 | — |
+| ADMA | ADMA BIOLOGICS, INC. | graham | ▫️ | 33% | 13.12 | 21.87 | 6.73 | 30.78 | 6.71 | 0.31 | 750,543 | — |
+| ADMA | ADMA BIOLOGICS, INC. | custom | ▫️ | 0% | 13.12 | 21.87 | 6.73 | 30.78 | 6.71 | 0.31 | 750,543 | — |
+| BKE | BUCKLE, INC | graham | ▫️ | 67% | 39.72 | 9.59 | 4.74 | 49.39 | 1.89 | 1.33 | 587,929 | — |
+| BKE | BUCKLE, INC | piotroski | ▫️ | 67% | 39.72 | 9.59 | 4.74 | 49.39 | 1.89 | 1.33 | 587,929 | — |
+| BKE | BUCKLE, INC | lynch | ▫️ | 50% | 39.72 | 9.59 | 4.74 | 49.39 | 1.89 | 1.33 | 587,929 | — |
+| BKE | BUCKLE, INC | netnet | ▫️ | 25% | 39.72 | 9.59 | 4.74 | 49.39 | 1.89 | 1.33 | 587,929 | — |
+| BKE | BUCKLE, INC | custom | ▫️ | 0% | 39.72 | 9.59 | 4.74 | 49.39 | 1.89 | 1.33 | 587,929 | — |
+| LDOS | Leidos Holdings, Inc. | graham | ▫️ | 56% | 142 | 12.77 | 3.76 | 29.45 | 1.70 | 1.74 | 618,043 | — |
+| LDOS | Leidos Holdings, Inc. | buffett | ▫️ | 50% | 142 | 12.77 | 3.76 | 29.45 | 1.70 | 1.74 | 618,043 | — |
+| LDOS | Leidos Holdings, Inc. | greenblatt | ▫️ | 33% | 142 | 12.77 | 3.76 | 29.45 | 1.70 | 1.74 | 618,043 | — |
+| LDOS | Leidos Holdings, Inc. | netnet | ▫️ | 25% | 142 | 12.77 | 3.76 | 29.45 | 1.70 | 1.74 | 618,043 | — |
+| LDOS | Leidos Holdings, Inc. | custom | ▫️ | 0% | 142 | 12.77 | 3.76 | 29.45 | 1.70 | 1.74 | 618,043 | — |
+| GFF | GRIFFON CORP | buffett | ▫️ | 67% | 104 | 14.64 | 15.32 | 105 | 2.66 | 4.60 | 246,019 | — |
+| GFF | GRIFFON CORP | piotroski | ▫️ | 67% | 104 | 14.64 | 15.32 | 105 | 2.66 | 4.60 | 246,019 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
