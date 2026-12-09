@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-08 19:43 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-09 04:28 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
 Screened **75** companies · **28** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| GOOGN | Alphabet Inc. | graham | ✅ | 100% | 42.13 | 3.90 | 1.24 | 31.83 | 2.01 | 0.43 | 519,886 | — |
-| GOOGN | Alphabet Inc. | buffett | ✅ | 100% | 42.13 | 3.90 | 1.24 | 31.83 | 2.01 | 0.43 | 519,886 | — |
-| GOOGN | Alphabet Inc. | greenblatt | ✅ | 100% | 42.13 | 3.90 | 1.24 | 31.83 | 2.01 | 0.43 | 519,886 | — |
-| GOOGN | Alphabet Inc. | lynch | ✅ | 100% | 42.13 | 3.90 | 1.24 | 31.83 | 2.01 | 0.43 | 519,886 | — |
-| BKE | BUCKLE, INC | greenblatt | ✅ | 100% | 39.72 | 9.59 | 4.74 | 49.39 | 1.89 | 1.33 | 587,929 | — |
-| BKE | BUCKLE, INC | buffett | ✅ | 83% | 39.72 | 9.59 | 4.74 | 49.39 | 1.89 | 1.33 | 587,929 | — |
-| LDOS | Leidos Holdings, Inc. | piotroski | ✅ | 89% | 142 | 12.77 | 3.76 | 29.45 | 1.70 | 1.74 | 618,043 | — |
-| LDOS | Leidos Holdings, Inc. | lynch | ✅ | 75% | 142 | 12.77 | 3.76 | 29.45 | 1.70 | 1.74 | 618,043 | — |
-| GFF | GRIFFON CORP | lynch | ✅ | 75% | 104 | 14.64 | 15.32 | 105 | 2.66 | 4.60 | 246,019 | — |
-| SSD | Simpson Manufacturing Co., I | buffett | ✅ | 83% | 195 | 23.71 | 4.03 | 17.00 | 3.54 | 0.51 | 165,790 | — |
-| SSD | Simpson Manufacturing Co., I | piotroski | ✅ | 78% | 195 | 23.71 | 4.03 | 17.00 | 3.54 | 0.51 | 165,790 | — |
-| EG | EVEREST GROUP, LTD. | piotroski | ✅ | 78% | 415 | 10.98 | 1.12 | 10.29 | — | 3.04 | 152,573 | — |
-| EG | EVEREST GROUP, LTD. | lynch | ✅ | 75% | 415 | 10.98 | 1.12 | 10.29 | — | 3.04 | 152,573 | — |
-| WMS | ADVANCED DRAINAGE SYSTEMS, I | buffett | ✅ | 83% | 118 | 21.73 | 4.98 | 22.94 | 2.42 | 1.37 | 329,400 | — |
-| BURL | BURLINGTON STORES, INC. | piotroski | ✅ | 78% | 219 | 23.04 | 7.77 | 33.76 | 1.23 | — | 1M | — |
-| UMBF | UMB FINANCIAL CORP | lynch | ✅ | 75% | 123 | 13.26 | 1.18 | 9.13 | — | 8.50 | 552,024 | — |
-| TRN | TRINITY INDUSTRIES INC | greenblatt | ✅ | 100% | 29.97 | 9.83 | 2.31 | 23.50 | — | 6.76 | 163,259 | — |
-| TRN | TRINITY INDUSTRIES INC | piotroski | ✅ | 78% | 29.97 | 9.83 | 2.31 | 23.50 | — | 6.76 | 163,259 | — |
-| CYH | COMMUNITY HEALTH SYSTEMS, IN | piotroski | ✅ | 89% | 1.21 | 0.32 | — | -36.51 | 1.46 | -10.07 | 1M | — |
-| VMD | Viemed Healthcare, Inc. | piotroski | ✅ | 78% | 9.34 | 25.24 | 2.69 | 10.55 | 1.18 | 0.39 | 79,344 | — |
-| CHRW | C.H. Robinson Worldwide, Inc | piotroski | ✅ | 78% | 145 | 30.00 | 9.54 | 31.81 | 1.53 | 1.74 | 901,595 | — |
-| CRI | CARTER’S, INC. | graham | ✅ | 89% | 32.34 | 12.78 | 1.24 | 9.92 | 2.51 | 1.77 | 644,018 | — |
-| HAYW | Hayward Holdings, Inc. | piotroski | ✅ | 100% | 16.52 | 24.29 | 2.30 | 9.51 | 2.94 | 0.98 | 2M | — |
-| WRBY | Warby Parker Inc. | piotroski | ✅ | 78% | 23.65 | 2,365 | 8.05 | 0.45 | 2.35 | 0.96 | 976,429 | — |
-| AEIS | ADVANCED ENERGY INDUSTRIES,  | piotroski | ✅ | 78% | 211 | 55.00 | 5.98 | 10.89 | 1.59 | 0.86 | 354,681 | — |
-| DBD | Diebold Nixdorf, Incorporate | piotroski | ✅ | 78% | 51.81 | 20.40 | 1.75 | 8.60 | 1.30 | 2.50 | 46,201 | — |
-| CTRI | Centuri Holdings, Inc. | piotroski | ✅ | 78% | 19.71 | 78.84 | 2.04 | 2.57 | 1.78 | 1.75 | 3M | — |
-| TLYS | TILLY’S, INC. | piotroski | ✅ | 78% | 2.61 | — | 0.92 | -20.50 | 1.25 | 2.65 | 554,509 | — |
-| GOOGN | Alphabet Inc. | piotroski | ▫️ | 67% | 42.13 | 3.90 | 1.24 | 31.83 | 2.01 | 0.43 | 519,886 | — |
-| GOOGN | Alphabet Inc. | netnet | ▫️ | 50% | 42.13 | 3.90 | 1.24 | 31.83 | 2.01 | 0.43 | 519,886 | — |
-| GOOGN | Alphabet Inc. | custom | ▫️ | 0% | 42.13 | 3.90 | 1.24 | 31.83 | 2.01 | 0.43 | 519,886 | — |
-| ADMA | ADMA BIOLOGICS, INC. | buffett | ▫️ | 67% | 13.12 | 21.87 | 6.73 | 30.78 | 6.71 | 0.31 | 750,543 | — |
-| ADMA | ADMA BIOLOGICS, INC. | greenblatt | ▫️ | 67% | 13.12 | 21.87 | 6.73 | 30.78 | 6.71 | 0.31 | 750,543 | — |
-| ADMA | ADMA BIOLOGICS, INC. | lynch | ▫️ | 50% | 13.12 | 21.87 | 6.73 | 30.78 | 6.71 | 0.31 | 750,543 | — |
-| ADMA | ADMA BIOLOGICS, INC. | netnet | ▫️ | 50% | 13.12 | 21.87 | 6.73 | 30.78 | 6.71 | 0.31 | 750,543 | — |
-| ADMA | ADMA BIOLOGICS, INC. | piotroski | ▫️ | 44% | 13.12 | 21.87 | 6.73 | 30.78 | 6.71 | 0.31 | 750,543 | — |
-| ADMA | ADMA BIOLOGICS, INC. | graham | ▫️ | 33% | 13.12 | 21.87 | 6.73 | 30.78 | 6.71 | 0.31 | 750,543 | — |
-| ADMA | ADMA BIOLOGICS, INC. | custom | ▫️ | 0% | 13.12 | 21.87 | 6.73 | 30.78 | 6.71 | 0.31 | 750,543 | — |
-| BKE | BUCKLE, INC | graham | ▫️ | 67% | 39.72 | 9.59 | 4.74 | 49.39 | 1.89 | 1.33 | 587,929 | — |
-| BKE | BUCKLE, INC | piotroski | ▫️ | 67% | 39.72 | 9.59 | 4.74 | 49.39 | 1.89 | 1.33 | 587,929 | — |
-| BKE | BUCKLE, INC | lynch | ▫️ | 50% | 39.72 | 9.59 | 4.74 | 49.39 | 1.89 | 1.33 | 587,929 | — |
-| BKE | BUCKLE, INC | netnet | ▫️ | 25% | 39.72 | 9.59 | 4.74 | 49.39 | 1.89 | 1.33 | 587,929 | — |
-| BKE | BUCKLE, INC | custom | ▫️ | 0% | 39.72 | 9.59 | 4.74 | 49.39 | 1.89 | 1.33 | 587,929 | — |
-| LDOS | Leidos Holdings, Inc. | graham | ▫️ | 56% | 142 | 12.77 | 3.76 | 29.45 | 1.70 | 1.74 | 618,043 | — |
-| LDOS | Leidos Holdings, Inc. | buffett | ▫️ | 50% | 142 | 12.77 | 3.76 | 29.45 | 1.70 | 1.74 | 618,043 | — |
-| LDOS | Leidos Holdings, Inc. | greenblatt | ▫️ | 33% | 142 | 12.77 | 3.76 | 29.45 | 1.70 | 1.74 | 618,043 | — |
-| LDOS | Leidos Holdings, Inc. | netnet | ▫️ | 25% | 142 | 12.77 | 3.76 | 29.45 | 1.70 | 1.74 | 618,043 | — |
-| LDOS | Leidos Holdings, Inc. | custom | ▫️ | 0% | 142 | 12.77 | 3.76 | 29.45 | 1.70 | 1.74 | 618,043 | — |
-| GFF | GRIFFON CORP | buffett | ▫️ | 67% | 104 | 14.64 | 15.32 | 105 | 2.66 | 4.60 | 246,019 | — |
-| GFF | GRIFFON CORP | piotroski | ▫️ | 67% | 104 | 14.64 | 15.32 | 105 | 2.66 | 4.60 | 246,019 | — |
+| GLL | PROSHARES TRUST II | greenblatt | ✅ | 100% | 29.92 | 2.16 | 0.65 | 29.91 | — | 0.06 | 1M | — |
+| SON | Sonoco Products Company | piotroski | ✅ | 89% | 47.83 | 4.75 | 1.32 | 27.75 | 1.05 | 2.08 | 952,535 | — |
+| SON | Sonoco Products Company | lynch | ✅ | 75% | 47.83 | 4.75 | 1.32 | 27.75 | 1.05 | 2.08 | 952,535 | — |
+| BOOT | Boot Barn Holdings, Inc. | piotroski | ✅ | 89% | 129 | 17.60 | 3.02 | 17.13 | 2.65 | 0.86 | 562,772 | — |
+| BOOT | Boot Barn Holdings, Inc. | lynch | ✅ | 75% | 129 | 17.60 | 3.02 | 17.13 | 2.65 | 0.86 | 562,772 | — |
+| CRS | CARPENTER TECHNOLOGY CORPORA | piotroski | ✅ | 89% | 293 | 27.83 | 6.62 | 23.78 | 3.81 | 0.72 | 883,379 | — |
+| UHS | UNIVERSAL HEALTH SERVICES, I | piotroski | ✅ | 89% | 175 | 7.57 | 1.55 | 20.46 | 1.05 | — | 560,160 | — |
+| KRYS | Krystal Biotech, Inc. | piotroski | ✅ | 89% | 356 | 52.02 | 8.74 | 16.80 | 9.95 | 0.09 | 236,801 | — |
+| IBP | Installed Building Products, | piotroski | ✅ | 89% | 240 | 24.74 | 9.25 | 37.39 | 3.03 | 1.91 | 514,128 | — |
+| FTDR | Frontdoor, Inc. | piotroski | ✅ | 89% | 94.15 | 27.53 | 28.98 | 105 | 1.55 | — | 360,863 | — |
+| FTDR | Frontdoor, Inc. | buffett | ✅ | 83% | 94.15 | 27.53 | 28.98 | 105 | 1.55 | — | 360,863 | — |
+| AGCO | AGCO CORP /DE | piotroski | ✅ | 89% | 97.66 | 10.02 | 1.70 | 17.00 | 1.39 | 1.72 | 954,279 | — |
+| FIZZ | National Beverage Corp. | buffett | ✅ | 83% | 39.52 | 20.16 | 5.82 | 28.89 | 4.39 | 0.34 | 315,284 | — |
+| CDRE | CADRE HOLDINGS, INC. | lynch | ✅ | 75% | 31.94 | 31.31 | 4.37 | 13.89 | 3.50 | 1.42 | 265,580 | — |
+| AIZ | Assurant, Inc. | piotroski | ✅ | 89% | 314 | 18.57 | 2.74 | 14.86 | — | 5.18 | 270,377 | — |
+| SSRM | SSR MINING INC. | piotroski | ✅ | 78% | 25.16 | 13.60 | 1.56 | 11.28 | 2.08 | 0.51 | 1M | — |
+| ROAD | CONSTRUCTION PARTNERS, INC. | piotroski | ✅ | 78% | 74.63 | 29.50 | 3.73 | 12.62 | 1.60 | 2.48 | 655,096 | — |
+| ROAD | CONSTRUCTION PARTNERS, INC. | lynch | ✅ | 75% | 74.63 | 29.50 | 3.73 | 12.62 | 1.60 | 2.48 | 655,096 | — |
+| RGEN | REPLIGEN CORP | netnet | ✅ | 100% | 183 | 212 | 0.00 | 2.32 | 8.37 | 0.40 | 1M | — |
+| FLS | FLOWSERVE CORP | piotroski | ✅ | 78% | 84.54 | 32.02 | 5.05 | 15.80 | 2.03 | — | 804,009 | — |
+| FUL | FULLER H B CO | piotroski | ✅ | 78% | 47.70 | 17.35 | 1.32 | 7.59 | 1.70 | 1.59 | 401,263 | — |
+| TECH | BIO-TECHNE Corp | piotroski | ✅ | 89% | 72.99 | 62.92 | 5.44 | 8.63 | 4.55 | — | 0.00 | — |
+| SENS | Senseonics Holdings, Inc. | piotroski | ✅ | 78% | 12.08 | — | 8.26 | -113 | 4.83 | 1.07 | 2M | — |
+| BNED | BARNES & NOBLE EDUCATION, IN | piotroski | ✅ | 89% | 13.53 | 27.61 | 1.59 | 5.73 | 1.71 | 1.51 | 319,101 | — |
+| MTRX | MATRIX SERVICE CO | piotroski | ✅ | 78% | 7.59 | — | 1.51 | -1.82 | 0.98 | 3.25 | 500,544 | — |
+| CTRI | Centuri Holdings, Inc. | piotroski | ✅ | 78% | 19.62 | 78.48 | 2.03 | 2.57 | 1.78 | 1.75 | 4M | — |
+| VREX | VAREX IMAGING CORPORATION | piotroski | ✅ | 78% | 18.38 | 204 | 1.55 | 0.73 | 3.37 | 1.15 | 1M | — |
+| LILA | Liberty Latin America Ltd. | piotroski | ✅ | 78% | 10.23 | — | 3.67 | -110 | 1.14 | 20.09 | 265,893 | — |
+| GLL | PROSHARES TRUST II | lynch | ▫️ | 50% | 29.92 | 2.16 | 0.65 | 29.91 | — | 0.06 | 1M | — |
+| GLL | PROSHARES TRUST II | graham | ▫️ | 44% | 29.92 | 2.16 | 0.65 | 29.91 | — | 0.06 | 1M | — |
+| GLL | PROSHARES TRUST II | buffett | ▫️ | 33% | 29.92 | 2.16 | 0.65 | 29.91 | — | 0.06 | 1M | — |
+| GLL | PROSHARES TRUST II | piotroski | ▫️ | 33% | 29.92 | 2.16 | 0.65 | 29.91 | — | 0.06 | 1M | — |
+| GLL | PROSHARES TRUST II | netnet | ▫️ | 25% | 29.92 | 2.16 | 0.65 | 29.91 | — | 0.06 | 1M | — |
+| GLL | PROSHARES TRUST II | custom | ▫️ | 0% | 29.92 | 2.16 | 0.65 | 29.91 | — | 0.06 | 1M | — |
+| SON | Sonoco Products Company | graham | ▫️ | 67% | 47.83 | 4.75 | 1.32 | 27.75 | 1.05 | 2.08 | 952,535 | — |
+| SON | Sonoco Products Company | buffett | ▫️ | 67% | 47.83 | 4.75 | 1.32 | 27.75 | 1.05 | 2.08 | 952,535 | — |
+| SON | Sonoco Products Company | greenblatt | ▫️ | 67% | 47.83 | 4.75 | 1.32 | 27.75 | 1.05 | 2.08 | 952,535 | — |
+| SON | Sonoco Products Company | netnet | ▫️ | 25% | 47.83 | 4.75 | 1.32 | 27.75 | 1.05 | 2.08 | 952,535 | — |
+| SON | Sonoco Products Company | custom | ▫️ | 0% | 47.83 | 4.75 | 1.32 | 27.75 | 1.05 | 2.08 | 952,535 | — |
+| BOOT | Boot Barn Holdings, Inc. | graham | ▫️ | 67% | 129 | 17.60 | 3.02 | 17.13 | 2.65 | 0.86 | 562,772 | — |
+| BOOT | Boot Barn Holdings, Inc. | buffett | ▫️ | 67% | 129 | 17.60 | 3.02 | 17.13 | 2.65 | 0.86 | 562,772 | — |
+| BOOT | Boot Barn Holdings, Inc. | greenblatt | ▫️ | 33% | 129 | 17.60 | 3.02 | 17.13 | 2.65 | 0.86 | 562,772 | — |
+| BOOT | Boot Barn Holdings, Inc. | netnet | ▫️ | 25% | 129 | 17.60 | 3.02 | 17.13 | 2.65 | 0.86 | 562,772 | — |
+| BOOT | Boot Barn Holdings, Inc. | custom | ▫️ | 0% | 129 | 17.60 | 3.02 | 17.13 | 2.65 | 0.86 | 562,772 | — |
+| CRS | CARPENTER TECHNOLOGY CORPORA | buffett | ▫️ | 50% | 293 | 27.83 | 6.62 | 23.78 | 3.81 | 0.72 | 883,379 | — |
+| CRS | CARPENTER TECHNOLOGY CORPORA | lynch | ▫️ | 50% | 293 | 27.83 | 6.62 | 23.78 | 3.81 | 0.72 | 883,379 | — |
+| CRS | CARPENTER TECHNOLOGY CORPORA | netnet | ▫️ | 50% | 293 | 27.83 | 6.62 | 23.78 | 3.81 | 0.72 | 883,379 | — |
+| CRS | CARPENTER TECHNOLOGY CORPORA | graham | ▫️ | 44% | 293 | 27.83 | 6.62 | 23.78 | 3.81 | 0.72 | 883,379 | — |
+| CRS | CARPENTER TECHNOLOGY CORPORA | greenblatt | ▫️ | 33% | 293 | 27.83 | 6.62 | 23.78 | 3.81 | 0.72 | 883,379 | — |
+| CRS | CARPENTER TECHNOLOGY CORPORA | custom | ▫️ | 0% | 293 | 27.83 | 6.62 | 23.78 | 3.81 | 0.72 | 883,379 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
