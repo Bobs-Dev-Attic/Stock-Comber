@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-12 07:04 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-12 23:02 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
 Screened **75** companies · **38** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| GOOGN | Alphabet Inc. | graham | ✅ | 100% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
-| GOOGN | Alphabet Inc. | buffett | ✅ | 100% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
-| GOOGN | Alphabet Inc. | greenblatt | ✅ | 100% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
-| GOOGN | Alphabet Inc. | lynch | ✅ | 100% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
+| GOOGM | Alphabet Inc. | graham | ✅ | 100% | 40.38 | 3.74 | 1.19 | 31.83 | 2.01 | 0.43 | 1M | — |
+| GOOGM | Alphabet Inc. | buffett | ✅ | 100% | 40.38 | 3.74 | 1.19 | 31.83 | 2.01 | 0.43 | 1M | — |
+| GOOGM | Alphabet Inc. | greenblatt | ✅ | 100% | 40.38 | 3.74 | 1.19 | 31.83 | 2.01 | 0.43 | 1M | — |
+| GOOGM | Alphabet Inc. | lynch | ✅ | 100% | 40.38 | 3.74 | 1.19 | 31.83 | 2.01 | 0.43 | 1M | — |
+| HG | Hamilton Insurance Group, Lt | greenblatt | ✅ | 100% | 35.28 | 6.36 | 1.30 | 29.77 | — | 2.39 | 782,379 | — |
+| HG | Hamilton Insurance Group, Lt | piotroski | ✅ | 89% | 35.28 | 6.36 | 1.30 | 29.77 | — | 2.39 | 782,379 | — |
+| WHD | Cactus, Inc. | lynch | ✅ | 75% | 56.83 | — | — | 13.54 | 5.81 | 0.36 | 624,696 | — |
+| CRK | COMSTOCK RESOURCES, INC. | piotroski | ✅ | 89% | 10.50 | 7.34 | 1.17 | 14.95 | 0.49 | 1.53 | 4M | — |
 | NBR | NABORS INDUSTRIES LTD | piotroski | ✅ | 78% | 70.47 | 4.05 | 1.72 | 48.52 | 1.56 | 5.67 | 379,057 | — |
-| LII | LENNOX INTERNATIONAL INC | lynch | ✅ | 75% | 359 | 15.73 | 10.91 | 69.28 | 1.60 | 2.51 | 997,678 | — |
-| GGG | GRACO INC. | piotroski | ✅ | 89% | 70.21 | 22.80 | 4.48 | 19.66 | 3.15 | — | 2M | — |
-| GGG | GRACO INC. | buffett | ✅ | 83% | 70.21 | 22.80 | 4.48 | 19.66 | 3.15 | — | 2M | — |
-| KRYS | Krystal Biotech, Inc. | piotroski | ✅ | 89% | 353 | 51.61 | 8.67 | 16.80 | 9.95 | 0.09 | 381,349 | — |
-| WLDN | WILLDAN GROUP, INC. | piotroski | ✅ | 78% | 73.95 | 21.19 | 3.66 | 17.24 | 1.56 | 0.79 | 127,454 | — |
-| HOG | HARLEY-DAVIDSON, INC. | graham | ✅ | 100% | 29.75 | 10.70 | 1.15 | 10.79 | 2.10 | — | 4M | — |
-| HOG | HARLEY-DAVIDSON, INC. | piotroski | ✅ | 89% | 29.75 | 10.70 | 1.15 | 10.79 | 2.10 | — | 4M | — |
-| WWD | WOODWARD, INC. | piotroski | ✅ | 78% | 367 | 38.66 | 9.19 | 23.77 | 2.04 | 1.19 | 738,086 | — |
-| PLUS | ePlus inc. | piotroski | ✅ | 78% | 96.97 | 19.28 | 2.39 | 12.41 | 2.24 | 0.68 | 214,611 | — |
-| WLY | JOHN WILEY & SONS, INC. | piotroski | ✅ | 100% | 46.43 | 11.16 | 2.91 | 26.13 | 0.54 | 2.06 | 563,182 | — |
-| SSRM | SSR MINING INC. | piotroski | ✅ | 78% | 25.46 | 13.76 | 1.58 | 11.28 | 2.08 | 0.51 | 3M | — |
-| GTES | Gates Industrial Corporation | piotroski | ✅ | 89% | 23.05 | 24.01 | 1.80 | 7.54 | 3.37 | 1.04 | 2M | — |
-| GTES | Gates Industrial Corporation | lynch | ✅ | 75% | 23.05 | 24.01 | 1.80 | 7.54 | 3.37 | 1.04 | 2M | — |
-| DGII | DIGI INTERNATIONAL INC. | piotroski | ✅ | 78% | 57.89 | 41.95 | 3.19 | 7.61 | 1.09 | 0.36 | 350,267 | — |
-| DGII | DIGI INTERNATIONAL INC. | lynch | ✅ | 75% | 57.89 | 41.95 | 3.19 | 7.61 | 1.09 | 0.36 | 350,267 | — |
-| CNMD | CONMED CORPORATION | lynch | ✅ | 75% | 43.77 | 28.99 | 1.32 | 4.55 | 2.14 | 1.25 | 887,648 | — |
-| ROAD | CONSTRUCTION PARTNERS, INC. | piotroski | ✅ | 78% | 76.14 | 30.09 | 3.80 | 12.62 | 1.60 | 2.48 | 638,115 | — |
-| ROAD | CONSTRUCTION PARTNERS, INC. | lynch | ✅ | 75% | 76.14 | 30.09 | 3.80 | 12.62 | 1.60 | 2.48 | 638,115 | — |
-| IRDM | Iridium Communications Inc. | piotroski | ✅ | 78% | 45.68 | 43.09 | 10.65 | 24.72 | 2.48 | 4.47 | 644,360 | — |
-| DPZ | Domino’s Pizza, Inc. | piotroski | ✅ | 89% | 369 | 20.98 | — | -15.42 | 1.65 | -1.44 | 508,867 | — |
-| TRIP | TRIPADVISOR, INC. | piotroski | ✅ | 89% | 7.94 | 25.61 | 1.61 | 6.20 | 1.29 | 3.07 | 5M | — |
-| ZWS | ZURN ELKAY WATER SOLUTIONS C | piotroski | ✅ | 100% | 46.04 | 40.03 | 4.92 | 12.35 | 3.13 | 0.67 | 1M | — |
-| FIGS | FIGS, Inc. | piotroski | ✅ | 89% | 22.00 | 116 | 9.03 | 7.83 | 4.94 | 0.33 | 4M | — |
-| PGC | PEAPACK-GLADSTONE FINANCIAL  | piotroski | ✅ | 78% | 38.82 | 18.49 | 1.05 | 5.67 | — | 10.43 | 250,248 | — |
-| SCI | SERVICE CORPORATION INTERNAT | piotroski | ✅ | 78% | 72.76 | 19.15 | 6.34 | 33.12 | 0.55 | — | 1M | — |
-| KOP | KOPPERS HOLDINGS INC. | piotroski | ✅ | 89% | 30.13 | 11.00 | 1.07 | 9.76 | 2.94 | 2.29 | 291,997 | — |
-| ARLO | ARLO TECHNOLOGIES, INC. | piotroski | ✅ | 78% | 13.98 | 99.86 | 12.05 | 11.68 | 1.51 | 1.43 | 2M | — |
+| MCHB | MECHANICS BANCORP | lynch | ✅ | 75% | 12.98 | 10.22 | 0.95 | 9.28 | — | 6.81 | 984,944 | — |
+| CSL | CARLISLE COMPANIES INCORPORA | buffett | ✅ | 83% | 415 | 24.22 | 9.98 | 41.26 | 3.09 | — | 540,769 | — |
+| FSS | FEDERAL SIGNAL CORPORATION | lynch | ✅ | 75% | 119 | 29.64 | 5.29 | 17.84 | 3.02 | 0.73 | 739,042 | — |
+| BFAM | BRIGHT HORIZONS FAMILY SOLUT | piotroski | ✅ | 89% | 46.23 | 13.76 | 1.98 | 14.42 | 0.52 | 1.90 | 2M | — |
+| BFAM | BRIGHT HORIZONS FAMILY SOLUT | lynch | ✅ | 75% | 46.23 | 13.76 | 1.98 | 14.42 | 0.52 | 1.90 | 2M | — |
+| AYI | ACUITY INC. | piotroski | ✅ | 89% | 315 | 18.50 | 3.30 | 17.86 | 1.69 | 0.64 | 279,374 | — |
+| TILE | INTERFACE INC | piotroski | ✅ | 89% | 29.82 | 15.21 | 2.75 | 18.12 | 2.34 | 0.88 | 912,511 | — |
+| PEN | Penumbra, Inc | piotroski | ✅ | 89% | 323 | 71.54 | 8.90 | 12.45 | 6.64 | 0.28 | 385,636 | — |
+| OSW | OneSpaWorld Holdings Limited | piotroski | ✅ | 78% | 31.52 | 45.68 | 6.02 | 13.20 | 1.91 | 0.30 | 996,205 | — |
+| AIZ | Assurant, Inc. | piotroski | ✅ | 89% | 300 | 17.73 | 2.61 | 14.86 | — | 5.18 | 376,384 | — |
+| EHC | Encompass Health Corporation | piotroski | ✅ | 100% | 132 | 23.83 | 5.53 | 23.22 | 1.08 | 1.56 | 833,042 | — |
+| SBH | SALLY BEAUTY HOLDINGS, INC. | piotroski | ✅ | 89% | 17.57 | 8.70 | 1.95 | 22.51 | 2.37 | 2.27 | 1M | — |
+| FMNB | FARMERS NATIONAL BANC CORP / | piotroski | ✅ | 89% | 13.29 | 9.17 | 1.03 | 11.24 | — | 9.80 | 671,300 | — |
+| NDSN | NORDSON CORPORATION | buffett | ✅ | 83% | 326 | 38.31 | 6.10 | 15.92 | 1.64 | — | 423,951 | — |
+| NDSN | NORDSON CORPORATION | piotroski | ✅ | 78% | 326 | 38.31 | 6.10 | 15.92 | 1.64 | — | 423,951 | — |
+| CENTA | CENTRAL GARDEN & PET CO | graham | ✅ | 89% | 31.44 | 10.38 | 1.10 | 10.64 | 4.18 | — | 1M | — |
+| CENTA | CENTRAL GARDEN & PET CO | piotroski | ✅ | 89% | 31.44 | 10.38 | 1.10 | 10.64 | 4.18 | — | 1M | — |
+| SARO | StandardAero, Inc. | piotroski | ✅ | 89% | 29.08 | 35.04 | 3.64 | 10.40 | 2.20 | 1.46 | 11M | — |
+| GSHD | GOOSEHEAD INSURANCE, INC. | lynch | ✅ | 75% | 42.92 | 41.27 | — | -29.14 | 1.60 | -6.05 | 254,973 | — |
+| TRU | TransUnion | piotroski | ✅ | 100% | 73.92 | 31.86 | 3.27 | 10.26 | 1.75 | 1.48 | 3M | — |
+| SPH | SUBURBAN PROPANE PARTNERS LP | piotroski | ✅ | 78% | 16.83 | 10.39 | — | — | 0.64 | — | 246,879 | — |
+| CRI | CARTER’S, INC. | graham | ✅ | 89% | 32.56 | 12.87 | 1.25 | 9.92 | 2.51 | 1.77 | 865,888 | — |
+| ATRC | AtriCure, Inc. | piotroski | ✅ | 78% | 59.17 | — | 5.74 | -2.33 | 3.96 | 0.33 | 717,876 | — |
 | MOS | MOSAIC CO | piotroski | ✅ | 89% | 20.67 | 12.16 | 0.55 | 4.47 | 1.32 | — | 8M | — |
-| MPAA | Motorcar Parts of America, I | piotroski | ✅ | 78% | 7.62 | 12.29 | 0.57 | 4.66 | 1.46 | 2.83 | 344,500 | — |
-| CGNX | COGNEX CORP | piotroski | ✅ | 89% | 46.76 | 68.76 | 5.31 | 7.67 | 3.80 | 0.35 | 2M | — |
-| VSAT | VIASAT, INC. | piotroski | ✅ | 78% | 64.28 | — | 1.86 | -0.73 | 2.41 | 2.25 | 18M | — |
-| MBLY | Mobileye Global Inc. | piotroski | ✅ | 78% | 4.61 | — | 0.32 | -3.30 | 6.10 | 0.05 | 10M | — |
-| VREX | VAREX IMAGING CORPORATION | piotroski | ✅ | 78% | 18.18 | 202 | 1.54 | 0.73 | 3.37 | 1.15 | 1M | — |
-| GOOGN | Alphabet Inc. | piotroski | ▫️ | 67% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
-| GOOGN | Alphabet Inc. | netnet | ▫️ | 50% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
-| GOOGN | Alphabet Inc. | custom | ▫️ | 0% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
-| NKLR | TERRA INNOVATUM GLOBAL N.V. | greenblatt | ▫️ | 67% | 1.20 | 0.12 | — | -576 | 33.57 | -2.13 | 666,976 | — |
-| NKLR | TERRA INNOVATUM GLOBAL N.V. | lynch | ▫️ | 50% | 1.20 | 0.12 | — | -576 | 33.57 | -2.13 | 666,976 | — |
-| NKLR | TERRA INNOVATUM GLOBAL N.V. | graham | ▫️ | 33% | 1.20 | 0.12 | — | -576 | 33.57 | -2.13 | 666,976 | — |
-| NKLR | TERRA INNOVATUM GLOBAL N.V. | netnet | ▫️ | 25% | 1.20 | 0.12 | — | -576 | 33.57 | -2.13 | 666,976 | — |
-| NKLR | TERRA INNOVATUM GLOBAL N.V. | buffett | ▫️ | 17% | 1.20 | 0.12 | — | -576 | 33.57 | -2.13 | 666,976 | — |
-| NKLR | TERRA INNOVATUM GLOBAL N.V. | piotroski | ▫️ | 11% | 1.20 | 0.12 | — | -576 | 33.57 | -2.13 | 666,976 | — |
-| NKLR | TERRA INNOVATUM GLOBAL N.V. | custom | ▫️ | 0% | 1.20 | 0.12 | — | -576 | 33.57 | -2.13 | 666,976 | — |
-| NBR | NABORS INDUSTRIES LTD | greenblatt | ▫️ | 67% | 70.47 | 4.05 | 1.72 | 48.52 | 1.56 | 5.67 | 379,057 | — |
-| NBR | NABORS INDUSTRIES LTD | graham | ▫️ | 44% | 70.47 | 4.05 | 1.72 | 48.52 | 1.56 | 5.67 | 379,057 | — |
+| SGRY | Surgery Partners, Inc. | piotroski | ✅ | 78% | 25.76 | — | 1.91 | -4.55 | 1.87 | — | 750,915 | — |
+| TECH | BIO-TECHNE Corp | piotroski | ✅ | 89% | 72.99 | 62.92 | 5.44 | 8.63 | 4.55 | — | 0.00 | — |
+| CTRI | Centuri Holdings, Inc. | piotroski | ✅ | 78% | 20.95 | 83.80 | 2.17 | 2.57 | 1.78 | 1.75 | 2M | — |
+| TLYS | TILLY’S, INC. | piotroski | ✅ | 78% | 2.69 | — | 0.95 | -20.50 | 1.25 | 2.65 | 254,836 | — |
+| TPC | Tutor Perini Corporation | piotroski | ✅ | 78% | 97.59 | 64.63 | 4.28 | 6.60 | 1.27 | 3.20 | 1M | — |
+| GOOGM | Alphabet Inc. | piotroski | ▫️ | 67% | 40.38 | 3.74 | 1.19 | 31.83 | 2.01 | 0.43 | 1M | — |
+| GOOGM | Alphabet Inc. | netnet | ▫️ | 50% | 40.38 | 3.74 | 1.19 | 31.83 | 2.01 | 0.43 | 1M | — |
+| GOOGM | Alphabet Inc. | custom | ▫️ | 0% | 40.38 | 3.74 | 1.19 | 31.83 | 2.01 | 0.43 | 1M | — |
+| HG | Hamilton Insurance Group, Lt | graham | ▫️ | 67% | 35.28 | 6.36 | 1.30 | 29.77 | — | 2.39 | 782,379 | — |
+| HG | Hamilton Insurance Group, Lt | buffett | ▫️ | 50% | 35.28 | 6.36 | 1.30 | 29.77 | — | 2.39 | 782,379 | — |
+| HG | Hamilton Insurance Group, Lt | lynch | ▫️ | 50% | 35.28 | 6.36 | 1.30 | 29.77 | — | 2.39 | 782,379 | — |
+| HG | Hamilton Insurance Group, Lt | netnet | ▫️ | 25% | 35.28 | 6.36 | 1.30 | 29.77 | — | 2.39 | 782,379 | — |
+| HG | Hamilton Insurance Group, Lt | custom | ▫️ | 0% | 35.28 | 6.36 | 1.30 | 29.77 | — | 2.39 | 782,379 | — |
+| INSW | International Seaways, Inc. | buffett | ▫️ | 67% | 96.60 | 15.51 | 2.37 | 15.31 | 3.71 | 0.32 | 1M | — |
+| INSW | International Seaways, Inc. | piotroski | ▫️ | 67% | 96.60 | 15.51 | 2.37 | 15.31 | 3.71 | 0.32 | 1M | — |
+| INSW | International Seaways, Inc. | lynch | ▫️ | 50% | 96.60 | 15.51 | 2.37 | 15.31 | 3.71 | 0.32 | 1M | — |
+| INSW | International Seaways, Inc. | graham | ▫️ | 33% | 96.60 | 15.51 | 2.37 | 15.31 | 3.71 | 0.32 | 1M | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
