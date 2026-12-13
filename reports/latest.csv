@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-GOOGM,Alphabet Inc.,graham,True,9,9,100.0,40.38,3.74,1.19,31.83,2.01,0.43,90.88,1M,—
-GOOGM,Alphabet Inc.,buffett,True,6,6,100.0,40.38,3.74,1.19,31.83,2.01,0.43,90.88,1M,—
-GOOGM,Alphabet Inc.,greenblatt,True,3,3,100.0,40.38,3.74,1.19,31.83,2.01,0.43,90.88,1M,—
-GOOGM,Alphabet Inc.,lynch,True,4,4,100.0,40.38,3.74,1.19,31.83,2.01,0.43,90.88,1M,—
-HG,"Hamilton Insurance Group, Ltd.",greenblatt,True,3,3,100.0,35.28,6.36,1.30,29.77,—,2.39,58.25,"782,379",—
-HG,"Hamilton Insurance Group, Ltd.",piotroski,True,8,9,88.9,35.28,6.36,1.30,29.77,—,2.39,58.25,"782,379",—
-WHD,"Cactus, Inc.",lynch,True,3,4,75.0,56.83,—,—,13.54,5.81,0.36,—,"624,696",—
-CRK,"COMSTOCK RESOURCES, INC.",piotroski,True,8,9,88.9,10.50,7.34,1.17,14.95,0.49,1.53,17.02,4M,—
-NBR,NABORS INDUSTRIES LTD,piotroski,True,7,9,77.8,70.47,4.05,1.72,48.52,1.56,5.67,127,"379,057",—
-MCHB,MECHANICS BANCORP,lynch,True,3,4,75.0,12.98,10.22,0.95,9.28,—,6.81,19.80,"984,944",—
-CSL,CARLISLE COMPANIES INCORPORATED,buffett,True,5,6,83.3,415,24.22,9.98,41.26,3.09,—,127,"540,769",—
-FSS,FEDERAL SIGNAL CORPORATION,lynch,True,3,4,75.0,119,29.64,5.29,17.84,3.02,0.73,45.03,"739,042",—
+MLI,"MUELLER INDUSTRIES, INC",buffett,True,6,6,100.0,51.06,7.44,1.77,23.84,5.92,0.15,66.66,3M,—
+MLI,"MUELLER INDUSTRIES, INC",greenblatt,True,3,3,100.0,51.06,7.44,1.77,23.84,5.92,0.15,66.66,3M,—
+MLI,"MUELLER INDUSTRIES, INC",lynch,True,4,4,100.0,51.06,7.44,1.77,23.84,5.92,0.15,66.66,3M,—
+MLI,"MUELLER INDUSTRIES, INC",graham,True,8,9,88.9,51.06,7.44,1.77,23.84,5.92,0.15,66.66,3M,—
+MLI,"MUELLER INDUSTRIES, INC",piotroski,True,7,9,77.8,51.06,7.44,1.77,23.84,5.92,0.15,66.66,3M,—
+PSIX,"POWER SOLUTIONS INTERNATIONAL, INC.",greenblatt,True,3,3,100.0,32.49,6.58,4.20,63.82,3.15,1.38,29.34,"456,274",—
+PSIX,"POWER SOLUTIONS INTERNATIONAL, INC.",piotroski,True,8,9,88.9,32.49,6.58,4.20,63.82,3.15,1.38,29.34,"456,274",—
+RLI,RLI Corp,buffett,True,5,6,83.3,62.61,14.33,3.25,22.68,—,2.47,43.50,"616,164",—
+RLI,RLI Corp,piotroski,True,7,9,77.8,62.61,14.33,3.25,22.68,—,2.47,43.50,"616,164",—
+RLI,RLI Corp,lynch,True,3,4,75.0,62.61,14.33,3.25,22.68,—,2.47,43.50,"616,164",—
+URBN,"Urban Outfitters, Inc.",piotroski,True,9,9,100.0,70.91,14.01,2.31,16.51,1.51,0.78,59.09,1M,—
+URBN,"Urban Outfitters, Inc.",lynch,True,3,4,75.0,70.91,14.01,2.31,16.51,1.51,0.78,59.09,1M,—
+PLMR,"Palomar Holdings, Inc.",piotroski,True,7,9,77.8,163,22.76,4.76,20.91,—,2.24,74.38,"376,824",—
+AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",piotroski,True,7,9,77.8,288,26.33,5.86,22.27,2.58,0.62,110,"325,385",—
+AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",lynch,True,3,4,75.0,288,26.33,5.86,22.27,2.58,0.62,110,"325,385",—
+FTDR,"Frontdoor, Inc.",piotroski,True,8,9,88.9,92.66,27.09,28.53,105,1.55,—,15.81,"780,705",—
+FTDR,"Frontdoor, Inc.",buffett,True,5,6,83.3,92.66,27.09,28.53,105,1.55,—,15.81,"780,705",—
+ALLE,Allegion plc,buffett,True,5,6,83.3,186,25.02,7.80,31.14,1.84,1.53,63.22,"965,191",—
+KALU,KAISER ALUMINUM CORPORATION,piotroski,True,7,9,77.8,98.78,14.59,1.99,13.62,2.95,2.10,87.01,"170,120",—
+KALU,KAISER ALUMINUM CORPORATION,lynch,True,3,4,75.0,98.78,14.59,1.99,13.62,2.95,2.10,87.01,"170,120",—
 BFAM,BRIGHT HORIZONS FAMILY SOLUTIONS INC.,piotroski,True,8,9,88.9,46.23,13.76,1.98,14.42,0.52,1.90,41.99,2M,—
 BFAM,BRIGHT HORIZONS FAMILY SOLUTIONS INC.,lynch,True,3,4,75.0,46.23,13.76,1.98,14.42,0.52,1.90,41.99,2M,—
-AYI,ACUITY INC.,piotroski,True,8,9,88.9,315,18.50,3.30,17.86,1.69,0.64,191,"279,374",—
-TILE,INTERFACE INC,piotroski,True,8,9,88.9,29.82,15.21,2.75,18.12,2.34,0.88,21.85,"912,511",—
+HRB,H&R BLOCK INC,greenblatt,True,3,3,100.0,48.62,8.59,53.33,624,1.13,26.72,10.78,2M,—
+HRB,H&R BLOCK INC,piotroski,True,8,9,88.9,48.62,8.59,53.33,624,1.13,26.72,10.78,2M,—
+CMC,COMMERCIAL METALS COMPANY,graham,True,8,9,88.9,55.46,9.46,1.32,13.96,2.34,1.18,74.40,"872,992",—
+ORI,OLD REPUBLIC INTERNATIONAL CORP,piotroski,True,7,9,77.8,37.86,10.18,1.61,15.82,—,4.05,44.38,2M,—
+KRT,Karat Packaging Inc.,piotroski,True,7,9,77.8,37.42,23.99,5.05,21.07,2.30,0.88,16.12,"213,364",—
 PEN,"Penumbra, Inc",piotroski,True,8,9,88.9,323,71.54,8.90,12.45,6.64,0.28,60.79,"385,636",—
-OSW,OneSpaWorld Holdings Limited,piotroski,True,7,9,77.8,31.52,45.68,6.02,13.20,1.91,0.30,9.01,"996,205",—
-AIZ,"Assurant, Inc.",piotroski,True,8,9,88.9,300,17.73,2.61,14.86,—,5.18,209,"376,384",—
-EHC,Encompass Health Corporation,piotroski,True,9,9,100.0,132,23.83,5.53,23.22,1.08,1.56,54.53,"833,042",—
-SBH,"SALLY BEAUTY HOLDINGS, INC.",piotroski,True,8,9,88.9,17.57,8.70,1.95,22.51,2.37,2.27,20.22,1M,—
-FMNB,FARMERS NATIONAL BANC CORP /OH/,piotroski,True,8,9,88.9,13.29,9.17,1.03,11.24,—,9.80,20.52,"671,300",—
-NDSN,NORDSON CORPORATION,buffett,True,5,6,83.3,326,38.31,6.10,15.92,1.64,—,101,"423,951",—
-NDSN,NORDSON CORPORATION,piotroski,True,7,9,77.8,326,38.31,6.10,15.92,1.64,—,101,"423,951",—
-CENTA,CENTRAL GARDEN & PET CO,graham,True,8,9,88.9,31.44,10.38,1.10,10.64,4.18,—,44.05,1M,—
-CENTA,CENTRAL GARDEN & PET CO,piotroski,True,8,9,88.9,31.44,10.38,1.10,10.64,4.18,—,44.05,1M,—
-SARO,"StandardAero, Inc.",piotroski,True,8,9,88.9,29.08,35.04,3.64,10.40,2.20,1.46,12.21,11M,—
-GSHD,"GOOSEHEAD INSURANCE, INC.",lynch,True,3,4,75.0,42.92,41.27,—,-29.14,1.60,-6.05,—,"254,973",—
-TRU,TransUnion,piotroski,True,9,9,100.0,73.92,31.86,3.27,10.26,1.75,1.48,34.33,3M,—
-SPH,SUBURBAN PROPANE PARTNERS LP,piotroski,True,7,9,77.8,16.83,10.39,—,—,0.64,—,—,"246,879",—
-CRI,"CARTER’S, INC.",graham,True,8,9,88.9,32.56,12.87,1.25,9.92,2.51,1.77,38.57,"865,888",—
-ATRC,"AtriCure, Inc.",piotroski,True,7,9,77.8,59.17,—,5.74,-2.33,3.96,0.33,—,"717,876",—
-MOS,MOSAIC CO,piotroski,True,8,9,88.9,20.67,12.16,0.55,4.47,1.32,—,38.07,8M,—
-SGRY,"Surgery Partners, Inc.",piotroski,True,7,9,77.8,25.76,—,1.91,-4.55,1.87,—,—,"750,915",—
-TECH,BIO-TECHNE Corp,piotroski,True,8,9,88.9,72.99,62.92,5.44,8.63,4.55,—,18.72,0.00,—
-CTRI,"Centuri Holdings, Inc.",piotroski,True,7,9,77.8,20.95,83.80,2.17,2.57,1.78,1.75,7.37,2M,—
-TLYS,"TILLY’S, INC.",piotroski,True,7,9,77.8,2.69,—,0.95,-20.50,1.25,2.65,—,"254,836",—
-TPC,Tutor Perini Corporation,piotroski,True,7,9,77.8,97.59,64.63,4.28,6.60,1.27,3.20,27.84,1M,—
-GOOGM,Alphabet Inc.,piotroski,False,6,9,66.7,40.38,3.74,1.19,31.83,2.01,0.43,90.88,1M,—
-GOOGM,Alphabet Inc.,netnet,False,2,4,50.0,40.38,3.74,1.19,31.83,2.01,0.43,90.88,1M,—
-GOOGM,Alphabet Inc.,custom,False,0,0,0.0,40.38,3.74,1.19,31.83,2.01,0.43,90.88,1M,—
-HG,"Hamilton Insurance Group, Ltd.",graham,False,6,9,66.7,35.28,6.36,1.30,29.77,—,2.39,58.25,"782,379",—
-HG,"Hamilton Insurance Group, Ltd.",buffett,False,3,6,50.0,35.28,6.36,1.30,29.77,—,2.39,58.25,"782,379",—
-HG,"Hamilton Insurance Group, Ltd.",lynch,False,2,4,50.0,35.28,6.36,1.30,29.77,—,2.39,58.25,"782,379",—
-HG,"Hamilton Insurance Group, Ltd.",netnet,False,1,4,25.0,35.28,6.36,1.30,29.77,—,2.39,58.25,"782,379",—
-HG,"Hamilton Insurance Group, Ltd.",custom,False,0,0,0.0,35.28,6.36,1.30,29.77,—,2.39,58.25,"782,379",—
-INSW,"International Seaways, Inc.",buffett,False,4,6,66.7,96.60,15.51,2.37,15.31,3.71,0.32,75.56,1M,—
-INSW,"International Seaways, Inc.",piotroski,False,6,9,66.7,96.60,15.51,2.37,15.31,3.71,0.32,75.56,1M,—
-INSW,"International Seaways, Inc.",lynch,False,2,4,50.0,96.60,15.51,2.37,15.31,3.71,0.32,75.56,1M,—
-INSW,"International Seaways, Inc.",graham,False,3,9,33.3,96.60,15.51,2.37,15.31,3.71,0.32,75.56,1M,—
+SSRM,SSR MINING INC.,piotroski,True,7,9,77.8,25.46,13.76,1.58,11.28,2.08,0.51,25.94,3M,—
+GBX,GREENBRIER COMPANIES INC,lynch,True,3,4,75.0,33.31,13.38,0.67,5.02,—,—,52.67,"541,212",—
+KNTK,KINETIK HOLDINGS INC.,lynch,True,3,4,75.0,56.61,21.52,—,-31.53,0.69,-7.37,—,2M,—
+CFFN,"Capitol Federal Financial, Inc.",piotroski,True,7,9,77.8,7.38,10.70,0.92,8.59,—,8.62,11.15,2M,—
+ALGN,"ALIGN TECHNOLOGY, INC.",piotroski,True,7,9,77.8,148,26.13,2.65,10.13,1.36,0.54,84.21,1M,—
+VVX,"V2X, Inc.",piotroski,True,9,9,100.0,80.77,32.97,2.37,7.18,1.22,2.02,43.35,"231,048",—
+AIOT,"POWERFLEET, INC.",piotroski,True,7,9,77.8,2.04,—,0.57,-4.32,1.13,1.00,—,5M,—
+FLYW,FLYWIRE CORPORATION,piotroski,True,8,9,88.9,22.65,206,3.46,1.62,1.50,0.50,4.02,2M,—
+PRLB,"Proto Labs, Inc.",piotroski,True,8,9,88.9,72.85,82.78,2.62,3.15,3.49,0.13,23.46,"275,728",—
+EGHT,"8x8, Inc.",piotroski,True,7,9,77.8,2.04,204,1.98,1.12,1.09,3.52,0.48,4M,—
+MLI,"MUELLER INDUSTRIES, INC",netnet,False,2,4,50.0,51.06,7.44,1.77,23.84,5.92,0.15,66.66,3M,—
+MLI,"MUELLER INDUSTRIES, INC",custom,False,0,0,0.0,51.06,7.44,1.77,23.84,5.92,0.15,66.66,3M,—
+PSIX,"POWER SOLUTIONS INTERNATIONAL, INC.",graham,False,5,9,55.6,32.49,6.58,4.20,63.82,3.15,1.38,29.34,"456,274",—
+PSIX,"POWER SOLUTIONS INTERNATIONAL, INC.",netnet,False,2,4,50.0,32.49,6.58,4.20,63.82,3.15,1.38,29.34,"456,274",—
+PSIX,"POWER SOLUTIONS INTERNATIONAL, INC.",buffett,False,2,6,33.3,32.49,6.58,4.20,63.82,3.15,1.38,29.34,"456,274",—
+PSIX,"POWER SOLUTIONS INTERNATIONAL, INC.",lynch,False,1,4,25.0,32.49,6.58,4.20,63.82,3.15,1.38,29.34,"456,274",—
+PSIX,"POWER SOLUTIONS INTERNATIONAL, INC.",custom,False,0,0,0.0,32.49,6.58,4.20,63.82,3.15,1.38,29.34,"456,274",—
+UROY,URANIUM ROYALTY CORP.,netnet,False,3,4,75.0,1.91,6.59,0.85,12.87,5.94,0.19,3.83,55M,—
+UROY,URANIUM ROYALTY CORP.,graham,False,6,9,66.7,1.91,6.59,0.85,12.87,5.94,0.19,3.83,55M,—
+UROY,URANIUM ROYALTY CORP.,greenblatt,False,2,3,66.7,1.91,6.59,0.85,12.87,5.94,0.19,3.83,55M,—
+UROY,URANIUM ROYALTY CORP.,lynch,False,2,4,50.0,1.91,6.59,0.85,12.87,5.94,0.19,3.83,55M,—
+UROY,URANIUM ROYALTY CORP.,buffett,False,2,6,33.3,1.91,6.59,0.85,12.87,5.94,0.19,3.83,55M,—
