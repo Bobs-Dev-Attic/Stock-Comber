@@ -1,8 +1,8 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-14 01:41 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-14 16:07 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **38** strategy matches passed.
+Screened **75** companies · **35** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
@@ -10,51 +10,51 @@ Screened **75** companies · **38** strategy matches passed.
 | GOOGN | Alphabet Inc. | buffett | ✅ | 100% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
 | GOOGN | Alphabet Inc. | greenblatt | ✅ | 100% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
 | GOOGN | Alphabet Inc. | lynch | ✅ | 100% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
-| NMIH | NMI Holdings, Inc. | lynch | ✅ | 100% | 36.70 | 7.46 | 1.12 | 15.00 | — | 0.48 | 1M | — |
-| NMIH | NMI Holdings, Inc. | buffett | ✅ | 83% | 36.70 | 7.46 | 1.12 | 15.00 | — | 0.48 | 1M | — |
-| OTTR | OTTER TAIL CORPORATION | lynch | ✅ | 75% | 72.82 | 11.12 | 1.65 | 14.82 | 2.28 | — | 294,093 | — |
-| BKE | BUCKLE, INC | greenblatt | ✅ | 100% | 39.78 | 9.61 | 4.75 | 49.39 | 1.89 | 1.33 | 487,379 | — |
-| BKE | BUCKLE, INC | buffett | ✅ | 83% | 39.78 | 9.61 | 4.75 | 49.39 | 1.89 | 1.33 | 487,379 | — |
-| BKV | BKV CORPORATION | piotroski | ✅ | 78% | 11.39 | 5.75 | 0.49 | 8.49 | 1.78 | 0.52 | 4M | — |
-| ANNAW | AleAnna, Inc. | piotroski | ✅ | 78% | 0.18 | 4.38 | 0.12 | 4.91 | 1.93 | 0.73 | 21.00 | — |
-| GFF | GRIFFON CORP | lynch | ✅ | 75% | 99.17 | 14.01 | 14.67 | 105 | 2.66 | 4.60 | 377,423 | — |
-| AES | THE AES CORPORATION | greenblatt | ✅ | 100% | 15.04 | 11.94 | 2.64 | 22.40 | 0.77 | — | 1.00 | — |
-| FICO | Fair Isaac Corp | piotroski | ✅ | 89% | 612 | 16.84 | — | -21.56 | 0.99 | -1.54 | 532,200 | — |
-| FICO | Fair Isaac Corp | lynch | ✅ | 75% | 612 | 16.84 | — | -21.56 | 0.99 | -1.54 | 532,200 | — |
-| EBF | ENNIS, INC. | piotroski | ✅ | 78% | 18.82 | 11.34 | 1.57 | 13.81 | 3.72 | 0.16 | 339,517 | — |
-| EBF | ENNIS, INC. | lynch | ✅ | 75% | 18.82 | 11.34 | 1.57 | 13.81 | 3.72 | 0.16 | 339,517 | — |
-| PAYC | Paycom Software, Inc. | buffett | ✅ | 83% | 244 | 30.22 | 7.91 | 26.19 | 1.09 | 3.39 | 798,793 | — |
-| SREA | SEMPRA | lynch | ✅ | 75% | 17.80 | 6.47 | 0.37 | 5.81 | 1.59 | — | 107,171 | — |
-| NHC | NATIONAL HEALTHCARE CORP | piotroski | ✅ | 100% | 185 | 24.08 | 2.70 | 11.23 | 1.82 | 0.42 | 97,148 | — |
-| NHC | NATIONAL HEALTHCARE CORP | lynch | ✅ | 75% | 185 | 24.08 | 2.70 | 11.23 | 1.82 | 0.42 | 97,148 | — |
-| SWX | Southwest Gas Holdings, Inc. | piotroski | ✅ | 78% | 83.03 | 13.66 | 1.52 | 11.10 | 1.28 | — | 795,122 | — |
-| WCC | WESCO International, Inc. | lynch | ✅ | 75% | 297 | 22.79 | 2.93 | 12.72 | 2.20 | 2.28 | 551,706 | — |
-| CDRE | CADRE HOLDINGS, INC. | lynch | ✅ | 75% | 32.97 | 32.32 | 4.51 | 13.89 | 3.50 | 1.42 | 612,346 | — |
-| SIRI | SIRIUS XM HOLDINGS INC. | lynch | ✅ | 75% | 31.86 | 14.29 | 0.98 | 6.96 | 0.30 | 1.36 | 4M | — |
-| NBIX | NEUROCRINE BIOSCIENCES, INC. | piotroski | ✅ | 78% | 167 | 35.68 | 5.25 | 14.71 | 3.39 | 0.42 | 1M | — |
-| ONTO | ONTO INNOVATION INC. | lynch | ✅ | 75% | 172 | 61.99 | 4.04 | 6.51 | 5.79 | 0.13 | 855,170 | — |
-| DRS | Leonardo DRS, Inc. | piotroski | ✅ | 89% | 36.74 | 35.67 | 3.62 | 10.18 | 1.89 | — | 2M | — |
-| RNG | RingCentral, Inc. | piotroski | ✅ | 89% | 67.86 | 141 | — | -7.38 | 0.63 | -3.18 | 1M | — |
-| AMCR | Amcor plc | piotroski | ✅ | 89% | 42.69 | 17.94 | 1.68 | 9.38 | 1.25 | 2.15 | 5M | — |
-| FLS | FLOWSERVE CORP | piotroski | ✅ | 78% | 81.11 | 30.72 | 4.85 | 15.80 | 2.03 | — | 2M | — |
-| TRU | TransUnion | piotroski | ✅ | 100% | 73.92 | 31.86 | 3.27 | 10.26 | 1.75 | 1.48 | 3M | — |
-| UE | URBAN EDGE PROPERTIES | piotroski | ✅ | 78% | 20.38 | 27.54 | 1.86 | 6.80 | — | 1.41 | 2M | — |
-| PBI | PITNEY BOWES INC | piotroski | ✅ | 78% | 14.58 | 17.36 | — | -18.03 | 0.71 | -4.95 | 1M | — |
-| ZUMZ | ZUMIEZ INC | piotroski | ✅ | 89% | 11.22 | 14.38 | 0.60 | 4.13 | 2.01 | 0.99 | 734,309 | — |
-| WGO | WINNEBAGO INDUSTRIES, INC. | piotroski | ✅ | 78% | 27.87 | 23.03 | 0.64 | 2.79 | 2.17 | 0.70 | 506,301 | — |
-| DAR | DARLING INGREDIENTS INC. | piotroski | ✅ | 78% | 47.06 | 121 | 1.59 | 1.33 | 1.50 | 1.16 | 2M | — |
-| MMI | MARCUS & MILLICHAP, INC. | piotroski | ✅ | 78% | 21.90 | — | 1.41 | -0.32 | 2.55 | 0.37 | 341,746 | — |
+| UCFIW | CN Healthy Food Tech Group C | greenblatt | ✅ | 100% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | netnet | ✅ | 100% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| PIPR | PIPER SANDLER COMPANIES | greenblatt | ✅ | 100% | 56.30 | 3.56 | 0.73 | 20.52 | — | 0.74 | 517,997 | — |
+| PIPR | PIPER SANDLER COMPANIES | lynch | ✅ | 100% | 56.30 | 3.56 | 0.73 | 20.52 | — | 0.74 | 517,997 | — |
+| PIPR | PIPER SANDLER COMPANIES | piotroski | ✅ | 89% | 56.30 | 3.56 | 0.73 | 20.52 | — | 0.74 | 517,997 | — |
+| AROC | Archrock, Inc. | piotroski | ✅ | 89% | 26.50 | 14.48 | 3.10 | 21.61 | 1.54 | 1.92 | 146,203 | — |
+| CRS | CARPENTER TECHNOLOGY CORPORA | piotroski | ✅ | 89% | 315 | 29.99 | 7.14 | 23.78 | 3.81 | 0.72 | 100,961 | — |
+| VTOL | Bristow Group Inc. | piotroski | ✅ | 78% | 39.29 | 9.09 | 1.11 | 12.18 | 1.90 | 1.18 | 124,881 | — |
+| AREC | AMERICAN RESOURCES CORPORATI | greenblatt | ✅ | 100% | 1.05 | 1.67 | 0.97 | 58.44 | 2.19 | 0.80 | 1M | — |
+| DAKT | Daktronics, Inc. | piotroski | ✅ | 89% | 14.63 | 15.90 | 2.40 | 15.09 | 2.31 | — | 245,246 | — |
+| DAKT | Daktronics, Inc. | lynch | ✅ | 75% | 14.63 | 15.90 | 2.40 | 15.09 | 2.31 | — | 245,246 | — |
+| AIT | APPLIED INDUSTRIAL TECHNOLOG | piotroski | ✅ | 78% | 288 | 26.34 | 5.87 | 22.27 | 2.58 | 0.62 | 21,510 | — |
+| AIT | APPLIED INDUSTRIAL TECHNOLOG | lynch | ✅ | 75% | 288 | 26.34 | 5.87 | 22.27 | 2.58 | 0.62 | 21,510 | — |
+| SSD | Simpson Manufacturing Co., I | buffett | ✅ | 83% | 189 | 22.96 | 3.90 | 17.00 | 3.54 | 0.51 | 29,910 | — |
+| SSD | Simpson Manufacturing Co., I | piotroski | ✅ | 78% | 189 | 22.96 | 3.90 | 17.00 | 3.54 | 0.51 | 29,910 | — |
+| PRIM | Primoris Services Corporatio | piotroski | ✅ | 89% | 63.59 | 12.67 | 2.07 | 16.35 | 1.26 | 1.62 | 76,306 | — |
+| PRIM | Primoris Services Corporatio | lynch | ✅ | 75% | 63.59 | 12.67 | 2.07 | 16.35 | 1.26 | 1.62 | 76,306 | — |
+| WMS | ADVANCED DRAINAGE SYSTEMS, I | buffett | ✅ | 83% | 119 | 21.86 | 5.01 | 22.94 | 2.42 | 1.37 | 778,686 | — |
+| BFAM | BRIGHT HORIZONS FAMILY SOLUT | piotroski | ✅ | 89% | 46.23 | 13.76 | 1.98 | 14.42 | 0.52 | 1.90 | 2M | — |
+| BFAM | BRIGHT HORIZONS FAMILY SOLUT | lynch | ✅ | 75% | 46.23 | 13.76 | 1.98 | 14.42 | 0.52 | 1.90 | 2M | — |
+| EFC | Ellington Financial Inc. | lynch | ✅ | 75% | 11.32 | 9.51 | 0.62 | 6.47 | — | 9.53 | 295,404 | — |
+| BDC | BELDEN INC. | piotroski | ✅ | 89% | 101 | 17.15 | 3.22 | 18.78 | 1.93 | — | 649,893 | — |
+| AXTA | AXALTA COATING SYSTEMS LTD. | lynch | ✅ | 75% | 38.06 | 21.87 | 3.52 | 16.11 | 2.06 | 2.22 | 286,301 | — |
+| SIG | SIGNET JEWELERS LIMITED | piotroski | ✅ | 89% | 102 | 14.44 | 2.16 | 14.97 | 1.60 | 2.03 | 523,203 | — |
+| ALLY | Ally Financial Inc. | piotroski | ✅ | 78% | 36.37 | 15.35 | 0.73 | 5.50 | — | 11.65 | 521,600 | — |
+| DRS | Leonardo DRS, Inc. | piotroski | ✅ | 89% | 36.53 | 35.47 | 3.60 | 10.18 | 1.89 | — | 184,068 | — |
+| SHAK | SHAKE SHACK INC. | piotroski | ✅ | 89% | 68.14 | 62.51 | 5.43 | 8.70 | 1.76 | 2.56 | 2M | — |
+| TECH | BIO-TECHNE Corp | piotroski | ✅ | 89% | 72.99 | 62.92 | 5.44 | 8.63 | 4.55 | — | 0.00 | — |
+| AEIS | ADVANCED ENERGY INDUSTRIES,  | piotroski | ✅ | 78% | 210 | 54.68 | 5.95 | 10.89 | 1.59 | 0.86 | 660,841 | — |
+| ARKO | ARKO Corp. | piotroski | ✅ | 78% | 3.33 | 22.23 | 1.43 | 8.51 | 1.66 | 11.85 | 93,344 | — |
+| LILA | Liberty Latin America Ltd. | piotroski | ✅ | 78% | 10.16 | — | 3.65 | -110 | 1.14 | 20.09 | 472,522 | — |
 | GOOGN | Alphabet Inc. | piotroski | ▫️ | 67% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
 | GOOGN | Alphabet Inc. | netnet | ▫️ | 50% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
 | GOOGN | Alphabet Inc. | custom | ▫️ | 0% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
-| NMIH | NMI Holdings, Inc. | graham | ▫️ | 78% | 36.70 | 7.46 | 1.12 | 15.00 | — | 0.48 | 1M | — |
-| NMIH | NMI Holdings, Inc. | greenblatt | ▫️ | 67% | 36.70 | 7.46 | 1.12 | 15.00 | — | 0.48 | 1M | — |
-| NMIH | NMI Holdings, Inc. | piotroski | ▫️ | 56% | 36.70 | 7.46 | 1.12 | 15.00 | — | 0.48 | 1M | — |
-| NMIH | NMI Holdings, Inc. | netnet | ▫️ | 25% | 36.70 | 7.46 | 1.12 | 15.00 | — | 0.48 | 1M | — |
-| NMIH | NMI Holdings, Inc. | custom | ▫️ | 0% | 36.70 | 7.46 | 1.12 | 15.00 | — | 0.48 | 1M | — |
-| OTTR | OTTER TAIL CORPORATION | graham | ▫️ | 78% | 72.82 | 11.12 | 1.65 | 14.82 | 2.28 | — | 294,093 | — |
-| OTTR | OTTER TAIL CORPORATION | piotroski | ▫️ | 67% | 72.82 | 11.12 | 1.65 | 14.82 | 2.28 | — | 294,093 | — |
-| OTTR | OTTER TAIL CORPORATION | greenblatt | ▫️ | 67% | 72.82 | 11.12 | 1.65 | 14.82 | 2.28 | — | 294,093 | — |
-| OTTR | OTTER TAIL CORPORATION | buffett | ▫️ | 50% | 72.82 | 11.12 | 1.65 | 14.82 | 2.28 | — | 294,093 | — |
+| UCFIW | CN Healthy Food Tech Group C | graham | ▫️ | 56% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | piotroski | ▫️ | 44% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | buffett | ▫️ | 33% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | lynch | ▫️ | 25% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | custom | ▫️ | 0% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| PIPR | PIPER SANDLER COMPANIES | graham | ▫️ | 78% | 56.30 | 3.56 | 0.73 | 20.52 | — | 0.74 | 517,997 | — |
+| PIPR | PIPER SANDLER COMPANIES | buffett | ▫️ | 50% | 56.30 | 3.56 | 0.73 | 20.52 | — | 0.74 | 517,997 | — |
+| PIPR | PIPER SANDLER COMPANIES | netnet | ▫️ | 25% | 56.30 | 3.56 | 0.73 | 20.52 | — | 0.74 | 517,997 | — |
+| PIPR | PIPER SANDLER COMPANIES | custom | ▫️ | 0% | 56.30 | 3.56 | 0.73 | 20.52 | — | 0.74 | 517,997 | — |
+| AROC | Archrock, Inc. | buffett | ▫️ | 50% | 26.50 | 14.48 | 3.10 | 21.61 | 1.54 | 1.92 | 146,203 | — |
+| CRS | CARPENTER TECHNOLOGY CORPORA | buffett | ▫️ | 50% | 315 | 29.99 | 7.14 | 23.78 | 3.81 | 0.72 | 100,961 | — |
+| CRS | CARPENTER TECHNOLOGY CORPORA | lynch | ▫️ | 50% | 315 | 29.99 | 7.14 | 23.78 | 3.81 | 0.72 | 100,961 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
