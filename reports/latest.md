@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-14 16:07 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-15 12:33 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **35** strategy matches passed.
+Screened **75** companies · **33** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| GOOGN | Alphabet Inc. | graham | ✅ | 100% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
-| GOOGN | Alphabet Inc. | buffett | ✅ | 100% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
-| GOOGN | Alphabet Inc. | greenblatt | ✅ | 100% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
-| GOOGN | Alphabet Inc. | lynch | ✅ | 100% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
-| UCFIW | CN Healthy Food Tech Group C | greenblatt | ✅ | 100% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
-| UCFIW | CN Healthy Food Tech Group C | netnet | ✅ | 100% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
-| PIPR | PIPER SANDLER COMPANIES | greenblatt | ✅ | 100% | 56.30 | 3.56 | 0.73 | 20.52 | — | 0.74 | 517,997 | — |
-| PIPR | PIPER SANDLER COMPANIES | lynch | ✅ | 100% | 56.30 | 3.56 | 0.73 | 20.52 | — | 0.74 | 517,997 | — |
-| PIPR | PIPER SANDLER COMPANIES | piotroski | ✅ | 89% | 56.30 | 3.56 | 0.73 | 20.52 | — | 0.74 | 517,997 | — |
-| AROC | Archrock, Inc. | piotroski | ✅ | 89% | 26.50 | 14.48 | 3.10 | 21.61 | 1.54 | 1.92 | 146,203 | — |
-| CRS | CARPENTER TECHNOLOGY CORPORA | piotroski | ✅ | 89% | 315 | 29.99 | 7.14 | 23.78 | 3.81 | 0.72 | 100,961 | — |
-| VTOL | Bristow Group Inc. | piotroski | ✅ | 78% | 39.29 | 9.09 | 1.11 | 12.18 | 1.90 | 1.18 | 124,881 | — |
-| AREC | AMERICAN RESOURCES CORPORATI | greenblatt | ✅ | 100% | 1.05 | 1.67 | 0.97 | 58.44 | 2.19 | 0.80 | 1M | — |
-| DAKT | Daktronics, Inc. | piotroski | ✅ | 89% | 14.63 | 15.90 | 2.40 | 15.09 | 2.31 | — | 245,246 | — |
-| DAKT | Daktronics, Inc. | lynch | ✅ | 75% | 14.63 | 15.90 | 2.40 | 15.09 | 2.31 | — | 245,246 | — |
-| AIT | APPLIED INDUSTRIAL TECHNOLOG | piotroski | ✅ | 78% | 288 | 26.34 | 5.87 | 22.27 | 2.58 | 0.62 | 21,510 | — |
-| AIT | APPLIED INDUSTRIAL TECHNOLOG | lynch | ✅ | 75% | 288 | 26.34 | 5.87 | 22.27 | 2.58 | 0.62 | 21,510 | — |
-| SSD | Simpson Manufacturing Co., I | buffett | ✅ | 83% | 189 | 22.96 | 3.90 | 17.00 | 3.54 | 0.51 | 29,910 | — |
-| SSD | Simpson Manufacturing Co., I | piotroski | ✅ | 78% | 189 | 22.96 | 3.90 | 17.00 | 3.54 | 0.51 | 29,910 | — |
-| PRIM | Primoris Services Corporatio | piotroski | ✅ | 89% | 63.59 | 12.67 | 2.07 | 16.35 | 1.26 | 1.62 | 76,306 | — |
-| PRIM | Primoris Services Corporatio | lynch | ✅ | 75% | 63.59 | 12.67 | 2.07 | 16.35 | 1.26 | 1.62 | 76,306 | — |
-| WMS | ADVANCED DRAINAGE SYSTEMS, I | buffett | ✅ | 83% | 119 | 21.86 | 5.01 | 22.94 | 2.42 | 1.37 | 778,686 | — |
-| BFAM | BRIGHT HORIZONS FAMILY SOLUT | piotroski | ✅ | 89% | 46.23 | 13.76 | 1.98 | 14.42 | 0.52 | 1.90 | 2M | — |
-| BFAM | BRIGHT HORIZONS FAMILY SOLUT | lynch | ✅ | 75% | 46.23 | 13.76 | 1.98 | 14.42 | 0.52 | 1.90 | 2M | — |
-| EFC | Ellington Financial Inc. | lynch | ✅ | 75% | 11.32 | 9.51 | 0.62 | 6.47 | — | 9.53 | 295,404 | — |
-| BDC | BELDEN INC. | piotroski | ✅ | 89% | 101 | 17.15 | 3.22 | 18.78 | 1.93 | — | 649,893 | — |
-| AXTA | AXALTA COATING SYSTEMS LTD. | lynch | ✅ | 75% | 38.06 | 21.87 | 3.52 | 16.11 | 2.06 | 2.22 | 286,301 | — |
-| SIG | SIGNET JEWELERS LIMITED | piotroski | ✅ | 89% | 102 | 14.44 | 2.16 | 14.97 | 1.60 | 2.03 | 523,203 | — |
-| ALLY | Ally Financial Inc. | piotroski | ✅ | 78% | 36.37 | 15.35 | 0.73 | 5.50 | — | 11.65 | 521,600 | — |
-| DRS | Leonardo DRS, Inc. | piotroski | ✅ | 89% | 36.53 | 35.47 | 3.60 | 10.18 | 1.89 | — | 184,068 | — |
-| SHAK | SHAKE SHACK INC. | piotroski | ✅ | 89% | 68.14 | 62.51 | 5.43 | 8.70 | 1.76 | 2.56 | 2M | — |
-| TECH | BIO-TECHNE Corp | piotroski | ✅ | 89% | 72.99 | 62.92 | 5.44 | 8.63 | 4.55 | — | 0.00 | — |
-| AEIS | ADVANCED ENERGY INDUSTRIES,  | piotroski | ✅ | 78% | 210 | 54.68 | 5.95 | 10.89 | 1.59 | 0.86 | 660,841 | — |
-| ARKO | ARKO Corp. | piotroski | ✅ | 78% | 3.33 | 22.23 | 1.43 | 8.51 | 1.66 | 11.85 | 93,344 | — |
-| LILA | Liberty Latin America Ltd. | piotroski | ✅ | 78% | 10.16 | — | 3.65 | -110 | 1.14 | 20.09 | 472,522 | — |
-| GOOGN | Alphabet Inc. | piotroski | ▫️ | 67% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
-| GOOGN | Alphabet Inc. | netnet | ▫️ | 50% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
-| GOOGN | Alphabet Inc. | custom | ▫️ | 0% | 39.97 | 3.70 | 1.18 | 31.83 | 2.01 | 0.43 | 5M | — |
-| UCFIW | CN Healthy Food Tech Group C | graham | ▫️ | 56% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
-| UCFIW | CN Healthy Food Tech Group C | piotroski | ▫️ | 44% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
-| UCFIW | CN Healthy Food Tech Group C | buffett | ▫️ | 33% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
-| UCFIW | CN Healthy Food Tech Group C | lynch | ▫️ | 25% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
-| UCFIW | CN Healthy Food Tech Group C | custom | ▫️ | 0% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
-| PIPR | PIPER SANDLER COMPANIES | graham | ▫️ | 78% | 56.30 | 3.56 | 0.73 | 20.52 | — | 0.74 | 517,997 | — |
-| PIPR | PIPER SANDLER COMPANIES | buffett | ▫️ | 50% | 56.30 | 3.56 | 0.73 | 20.52 | — | 0.74 | 517,997 | — |
-| PIPR | PIPER SANDLER COMPANIES | netnet | ▫️ | 25% | 56.30 | 3.56 | 0.73 | 20.52 | — | 0.74 | 517,997 | — |
-| PIPR | PIPER SANDLER COMPANIES | custom | ▫️ | 0% | 56.30 | 3.56 | 0.73 | 20.52 | — | 0.74 | 517,997 | — |
-| AROC | Archrock, Inc. | buffett | ▫️ | 50% | 26.50 | 14.48 | 3.10 | 21.61 | 1.54 | 1.92 | 146,203 | — |
-| CRS | CARPENTER TECHNOLOGY CORPORA | buffett | ▫️ | 50% | 315 | 29.99 | 7.14 | 23.78 | 3.81 | 0.72 | 100,961 | — |
-| CRS | CARPENTER TECHNOLOGY CORPORA | lynch | ▫️ | 50% | 315 | 29.99 | 7.14 | 23.78 | 3.81 | 0.72 | 100,961 | — |
+| VIXM | PROSHARES TRUST II | greenblatt | ✅ | 100% | 29.44 | 2.13 | 0.64 | 29.91 | — | 0.06 | 68,375 | — |
+| GOOGM | Alphabet Inc. | graham | ✅ | 100% | 40.17 | 3.72 | 1.18 | 31.83 | 2.01 | 0.43 | 1M | — |
+| GOOGM | Alphabet Inc. | buffett | ✅ | 100% | 40.17 | 3.72 | 1.18 | 31.83 | 2.01 | 0.43 | 1M | — |
+| GOOGM | Alphabet Inc. | greenblatt | ✅ | 100% | 40.17 | 3.72 | 1.18 | 31.83 | 2.01 | 0.43 | 1M | — |
+| GOOGM | Alphabet Inc. | lynch | ✅ | 100% | 40.17 | 3.72 | 1.18 | 31.83 | 2.01 | 0.43 | 1M | — |
+| BSM | Black Stone Minerals, L.P. | piotroski | ✅ | 78% | 13.00 | — | — | — | 3.88 | — | 431,289 | — |
+| SON | Sonoco Products Company | piotroski | ✅ | 89% | 46.23 | 4.59 | 1.27 | 27.75 | 1.05 | 2.08 | 892,631 | — |
+| SON | Sonoco Products Company | lynch | ✅ | 75% | 46.23 | 4.59 | 1.27 | 27.75 | 1.05 | 2.08 | 892,631 | — |
+| EZPW | EZCORP, INC. | graham | ✅ | 89% | 24.31 | 11.74 | 1.71 | 13.91 | 4.54 | 0.87 | 674,758 | — |
+| EZPW | EZCORP, INC. | piotroski | ✅ | 89% | 24.31 | 11.74 | 1.71 | 13.91 | 4.54 | 0.87 | 674,758 | — |
+| AROC | Archrock, Inc. | piotroski | ✅ | 89% | 25.99 | 14.20 | 3.05 | 21.61 | 1.54 | 1.92 | 1M | — |
+| WING | WINGSTOP INC. | lynch | ✅ | 100% | 155 | 24.89 | — | -23.65 | 3.26 | -1.94 | 671,889 | — |
+| KRYS | Krystal Biotech, Inc. | piotroski | ✅ | 89% | 354 | 51.72 | 8.69 | 16.80 | 9.95 | 0.09 | 205,749 | — |
+| MAT | MATTEL INC /DE/ | lynch | ✅ | 75% | 14.24 | 11.48 | 2.05 | 17.80 | 2.15 | — | 3M | — |
+| CRVL | CORVEL CORPORATION | buffett | ✅ | 83% | 88.84 | 41.51 | 11.63 | 27.99 | 2.03 | 0.63 | 134,479 | — |
+| CRVL | CORVEL CORPORATION | piotroski | ✅ | 78% | 88.84 | 41.51 | 11.63 | 27.99 | 2.03 | 0.63 | 134,479 | — |
+| CRVL | CORVEL CORPORATION | lynch | ✅ | 75% | 88.84 | 41.51 | 11.63 | 27.99 | 2.03 | 0.63 | 134,479 | — |
+| BRC | BRADY CORP | buffett | ✅ | 100% | 78.92 | 18.35 | 2.78 | 15.13 | 1.94 | 0.36 | 489,759 | — |
+| BRC | BRADY CORP | piotroski | ✅ | 89% | 78.92 | 18.35 | 2.78 | 15.13 | 1.94 | 0.36 | 489,759 | — |
+| AIR | AAR CORP | piotroski | ✅ | 78% | 107 | 21.98 | 2.41 | 11.02 | 2.84 | — | 240,807 | — |
+| AIR | AAR CORP | lynch | ✅ | 75% | 107 | 21.98 | 2.41 | 11.02 | 2.84 | — | 240,807 | — |
+| HAFC | HANMI FINANCIAL CORPORATION | piotroski | ✅ | 89% | 27.68 | 11.03 | 1.04 | 9.55 | — | 8.88 | 214,724 | — |
+| BCPC | Balchem Corporation | piotroski | ✅ | 100% | 166 | 34.92 | 4.30 | 12.31 | 2.07 | 0.34 | 285,116 | — |
+| BSY | BENTLEY SYSTEMS, INCORPORATE | piotroski | ✅ | 100% | 39.85 | 46.88 | 11.16 | 23.36 | 0.56 | 1.99 | 3M | — |
+| BSY | BENTLEY SYSTEMS, INCORPORATE | buffett | ✅ | 83% | 39.85 | 46.88 | 11.16 | 23.36 | 0.56 | 1.99 | 3M | — |
+| CART | MAPLEBEAR INC. | piotroski | ✅ | 78% | 56.44 | 35.27 | 6.27 | 17.75 | 2.40 | 0.39 | 2M | — |
+| EXTR | EXTREME NETWORKS, INC. | piotroski | ✅ | 89% | 27.94 | 90.13 | 42.57 | 47.54 | 0.93 | — | 1M | — |
+| DPZ | Domino’s Pizza, Inc. | piotroski | ✅ | 89% | 366 | 20.84 | — | -15.42 | 1.65 | -1.44 | 585,148 | — |
+| PFH | PRUDENTIAL FINANCIAL INC | piotroski | ✅ | 78% | 14.52 | 1.45 | 0.16 | 11.02 | — | 22.76 | 146,624 | — |
+| VVX | V2X, Inc. | piotroski | ✅ | 100% | 76.00 | 31.02 | 2.23 | 7.18 | 1.22 | 2.02 | 384,493 | — |
+| AIOT | POWERFLEET, INC. | piotroski | ✅ | 78% | 1.99 | — | 0.56 | -4.32 | 1.13 | 1.00 | 4M | — |
+| MCS | MARCUS CORP | piotroski | ✅ | 78% | 26.67 | 65.73 | 1.82 | 2.77 | 0.40 | — | 154,593 | — |
+| CGNX | COGNEX CORP | piotroski | ✅ | 89% | 45.79 | 67.34 | 5.20 | 7.67 | 3.80 | 0.35 | 2M | — |
+| VIXM | PROSHARES TRUST II | lynch | ▫️ | 50% | 29.44 | 2.13 | 0.64 | 29.91 | — | 0.06 | 68,375 | — |
+| VIXM | PROSHARES TRUST II | graham | ▫️ | 44% | 29.44 | 2.13 | 0.64 | 29.91 | — | 0.06 | 68,375 | — |
+| VIXM | PROSHARES TRUST II | buffett | ▫️ | 33% | 29.44 | 2.13 | 0.64 | 29.91 | — | 0.06 | 68,375 | — |
+| VIXM | PROSHARES TRUST II | piotroski | ▫️ | 33% | 29.44 | 2.13 | 0.64 | 29.91 | — | 0.06 | 68,375 | — |
+| VIXM | PROSHARES TRUST II | netnet | ▫️ | 25% | 29.44 | 2.13 | 0.64 | 29.91 | — | 0.06 | 68,375 | — |
+| VIXM | PROSHARES TRUST II | custom | ▫️ | 0% | 29.44 | 2.13 | 0.64 | 29.91 | — | 0.06 | 68,375 | — |
+| GOOGM | Alphabet Inc. | piotroski | ▫️ | 67% | 40.17 | 3.72 | 1.18 | 31.83 | 2.01 | 0.43 | 1M | — |
+| GOOGM | Alphabet Inc. | netnet | ▫️ | 50% | 40.17 | 3.72 | 1.18 | 31.83 | 2.01 | 0.43 | 1M | — |
+| GOOGM | Alphabet Inc. | custom | ▫️ | 0% | 40.17 | 3.72 | 1.18 | 31.83 | 2.01 | 0.43 | 1M | — |
+| BSM | Black Stone Minerals, L.P. | lynch | ▫️ | 50% | 13.00 | — | — | — | 3.88 | — | 431,289 | — |
+| BSM | Black Stone Minerals, L.P. | graham | ▫️ | 44% | 13.00 | — | — | — | 3.88 | — | 431,289 | — |
+| BSM | Black Stone Minerals, L.P. | buffett | ▫️ | 33% | 13.00 | — | — | — | 3.88 | — | 431,289 | — |
+| BSM | Black Stone Minerals, L.P. | greenblatt | ▫️ | 33% | 13.00 | — | — | — | 3.88 | — | 431,289 | — |
+| BSM | Black Stone Minerals, L.P. | netnet | ▫️ | 25% | 13.00 | — | — | — | 3.88 | — | 431,289 | — |
+| BSM | Black Stone Minerals, L.P. | custom | ▫️ | 0% | 13.00 | — | — | — | 3.88 | — | 431,289 | — |
+| UNIT | Uniti Group Inc. | greenblatt | ▫️ | 67% | 4.04 | 0.83 | 2.83 | 343 | 0.74 | 30.65 | 3M | — |
+| UNIT | Uniti Group Inc. | graham | ▫️ | 44% | 4.04 | 0.83 | 2.83 | 343 | 0.74 | 30.65 | 3M | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
