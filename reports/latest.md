@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-15 12:33 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-16 06:13 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **33** strategy matches passed.
+Screened **75** companies · **43** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| VIXM | PROSHARES TRUST II | greenblatt | ✅ | 100% | 29.44 | 2.13 | 0.64 | 29.91 | — | 0.06 | 68,375 | — |
-| GOOGM | Alphabet Inc. | graham | ✅ | 100% | 40.17 | 3.72 | 1.18 | 31.83 | 2.01 | 0.43 | 1M | — |
-| GOOGM | Alphabet Inc. | buffett | ✅ | 100% | 40.17 | 3.72 | 1.18 | 31.83 | 2.01 | 0.43 | 1M | — |
-| GOOGM | Alphabet Inc. | greenblatt | ✅ | 100% | 40.17 | 3.72 | 1.18 | 31.83 | 2.01 | 0.43 | 1M | — |
-| GOOGM | Alphabet Inc. | lynch | ✅ | 100% | 40.17 | 3.72 | 1.18 | 31.83 | 2.01 | 0.43 | 1M | — |
-| BSM | Black Stone Minerals, L.P. | piotroski | ✅ | 78% | 13.00 | — | — | — | 3.88 | — | 431,289 | — |
-| SON | Sonoco Products Company | piotroski | ✅ | 89% | 46.23 | 4.59 | 1.27 | 27.75 | 1.05 | 2.08 | 892,631 | — |
-| SON | Sonoco Products Company | lynch | ✅ | 75% | 46.23 | 4.59 | 1.27 | 27.75 | 1.05 | 2.08 | 892,631 | — |
-| EZPW | EZCORP, INC. | graham | ✅ | 89% | 24.31 | 11.74 | 1.71 | 13.91 | 4.54 | 0.87 | 674,758 | — |
-| EZPW | EZCORP, INC. | piotroski | ✅ | 89% | 24.31 | 11.74 | 1.71 | 13.91 | 4.54 | 0.87 | 674,758 | — |
-| AROC | Archrock, Inc. | piotroski | ✅ | 89% | 25.99 | 14.20 | 3.05 | 21.61 | 1.54 | 1.92 | 1M | — |
-| WING | WINGSTOP INC. | lynch | ✅ | 100% | 155 | 24.89 | — | -23.65 | 3.26 | -1.94 | 671,889 | — |
-| KRYS | Krystal Biotech, Inc. | piotroski | ✅ | 89% | 354 | 51.72 | 8.69 | 16.80 | 9.95 | 0.09 | 205,749 | — |
-| MAT | MATTEL INC /DE/ | lynch | ✅ | 75% | 14.24 | 11.48 | 2.05 | 17.80 | 2.15 | — | 3M | — |
-| CRVL | CORVEL CORPORATION | buffett | ✅ | 83% | 88.84 | 41.51 | 11.63 | 27.99 | 2.03 | 0.63 | 134,479 | — |
-| CRVL | CORVEL CORPORATION | piotroski | ✅ | 78% | 88.84 | 41.51 | 11.63 | 27.99 | 2.03 | 0.63 | 134,479 | — |
-| CRVL | CORVEL CORPORATION | lynch | ✅ | 75% | 88.84 | 41.51 | 11.63 | 27.99 | 2.03 | 0.63 | 134,479 | — |
-| BRC | BRADY CORP | buffett | ✅ | 100% | 78.92 | 18.35 | 2.78 | 15.13 | 1.94 | 0.36 | 489,759 | — |
-| BRC | BRADY CORP | piotroski | ✅ | 89% | 78.92 | 18.35 | 2.78 | 15.13 | 1.94 | 0.36 | 489,759 | — |
-| AIR | AAR CORP | piotroski | ✅ | 78% | 107 | 21.98 | 2.41 | 11.02 | 2.84 | — | 240,807 | — |
-| AIR | AAR CORP | lynch | ✅ | 75% | 107 | 21.98 | 2.41 | 11.02 | 2.84 | — | 240,807 | — |
-| HAFC | HANMI FINANCIAL CORPORATION | piotroski | ✅ | 89% | 27.68 | 11.03 | 1.04 | 9.55 | — | 8.88 | 214,724 | — |
-| BCPC | Balchem Corporation | piotroski | ✅ | 100% | 166 | 34.92 | 4.30 | 12.31 | 2.07 | 0.34 | 285,116 | — |
-| BSY | BENTLEY SYSTEMS, INCORPORATE | piotroski | ✅ | 100% | 39.85 | 46.88 | 11.16 | 23.36 | 0.56 | 1.99 | 3M | — |
-| BSY | BENTLEY SYSTEMS, INCORPORATE | buffett | ✅ | 83% | 39.85 | 46.88 | 11.16 | 23.36 | 0.56 | 1.99 | 3M | — |
-| CART | MAPLEBEAR INC. | piotroski | ✅ | 78% | 56.44 | 35.27 | 6.27 | 17.75 | 2.40 | 0.39 | 2M | — |
-| EXTR | EXTREME NETWORKS, INC. | piotroski | ✅ | 89% | 27.94 | 90.13 | 42.57 | 47.54 | 0.93 | — | 1M | — |
-| DPZ | Domino’s Pizza, Inc. | piotroski | ✅ | 89% | 366 | 20.84 | — | -15.42 | 1.65 | -1.44 | 585,148 | — |
-| PFH | PRUDENTIAL FINANCIAL INC | piotroski | ✅ | 78% | 14.52 | 1.45 | 0.16 | 11.02 | — | 22.76 | 146,624 | — |
-| VVX | V2X, Inc. | piotroski | ✅ | 100% | 76.00 | 31.02 | 2.23 | 7.18 | 1.22 | 2.02 | 384,493 | — |
-| AIOT | POWERFLEET, INC. | piotroski | ✅ | 78% | 1.99 | — | 0.56 | -4.32 | 1.13 | 1.00 | 4M | — |
-| MCS | MARCUS CORP | piotroski | ✅ | 78% | 26.67 | 65.73 | 1.82 | 2.77 | 0.40 | — | 154,593 | — |
-| CGNX | COGNEX CORP | piotroski | ✅ | 89% | 45.79 | 67.34 | 5.20 | 7.67 | 3.80 | 0.35 | 2M | — |
-| VIXM | PROSHARES TRUST II | lynch | ▫️ | 50% | 29.44 | 2.13 | 0.64 | 29.91 | — | 0.06 | 68,375 | — |
-| VIXM | PROSHARES TRUST II | graham | ▫️ | 44% | 29.44 | 2.13 | 0.64 | 29.91 | — | 0.06 | 68,375 | — |
-| VIXM | PROSHARES TRUST II | buffett | ▫️ | 33% | 29.44 | 2.13 | 0.64 | 29.91 | — | 0.06 | 68,375 | — |
-| VIXM | PROSHARES TRUST II | piotroski | ▫️ | 33% | 29.44 | 2.13 | 0.64 | 29.91 | — | 0.06 | 68,375 | — |
-| VIXM | PROSHARES TRUST II | netnet | ▫️ | 25% | 29.44 | 2.13 | 0.64 | 29.91 | — | 0.06 | 68,375 | — |
-| VIXM | PROSHARES TRUST II | custom | ▫️ | 0% | 29.44 | 2.13 | 0.64 | 29.91 | — | 0.06 | 68,375 | — |
-| GOOGM | Alphabet Inc. | piotroski | ▫️ | 67% | 40.17 | 3.72 | 1.18 | 31.83 | 2.01 | 0.43 | 1M | — |
-| GOOGM | Alphabet Inc. | netnet | ▫️ | 50% | 40.17 | 3.72 | 1.18 | 31.83 | 2.01 | 0.43 | 1M | — |
-| GOOGM | Alphabet Inc. | custom | ▫️ | 0% | 40.17 | 3.72 | 1.18 | 31.83 | 2.01 | 0.43 | 1M | — |
-| BSM | Black Stone Minerals, L.P. | lynch | ▫️ | 50% | 13.00 | — | — | — | 3.88 | — | 431,289 | — |
-| BSM | Black Stone Minerals, L.P. | graham | ▫️ | 44% | 13.00 | — | — | — | 3.88 | — | 431,289 | — |
-| BSM | Black Stone Minerals, L.P. | buffett | ▫️ | 33% | 13.00 | — | — | — | 3.88 | — | 431,289 | — |
-| BSM | Black Stone Minerals, L.P. | greenblatt | ▫️ | 33% | 13.00 | — | — | — | 3.88 | — | 431,289 | — |
-| BSM | Black Stone Minerals, L.P. | netnet | ▫️ | 25% | 13.00 | — | — | — | 3.88 | — | 431,289 | — |
-| BSM | Black Stone Minerals, L.P. | custom | ▫️ | 0% | 13.00 | — | — | — | 3.88 | — | 431,289 | — |
-| UNIT | Uniti Group Inc. | greenblatt | ▫️ | 67% | 4.04 | 0.83 | 2.83 | 343 | 0.74 | 30.65 | 3M | — |
-| UNIT | Uniti Group Inc. | graham | ▫️ | 44% | 4.04 | 0.83 | 2.83 | 343 | 0.74 | 30.65 | 3M | — |
+| GOOGM | Alphabet Inc. | graham | ✅ | 100% | 39.72 | 3.67 | 1.17 | 31.83 | 2.01 | 0.43 | 956,070 | — |
+| GOOGM | Alphabet Inc. | buffett | ✅ | 100% | 39.72 | 3.67 | 1.17 | 31.83 | 2.01 | 0.43 | 956,070 | — |
+| GOOGM | Alphabet Inc. | greenblatt | ✅ | 100% | 39.72 | 3.67 | 1.17 | 31.83 | 2.01 | 0.43 | 956,070 | — |
+| GOOGM | Alphabet Inc. | lynch | ✅ | 100% | 39.72 | 3.67 | 1.17 | 31.83 | 2.01 | 0.43 | 956,070 | — |
+| VRRM | VERRA MOBILITY CORPORATION | piotroski | ✅ | 100% | 1.37 | 1.61 | 0.75 | 46.64 | 2.09 | 4.62 | 3M | — |
+| USLM | UNITED STATES LIME & MINERAL | lynch | ✅ | 100% | 102 | 21.81 | 4.64 | 21.29 | 19.27 | 0.08 | 225,374 | — |
+| USLM | UNITED STATES LIME & MINERAL | buffett | ✅ | 83% | 102 | 21.81 | 4.64 | 21.29 | 19.27 | 0.08 | 225,374 | — |
+| SBC | SBC Medical Group Holdings I | lynch | ✅ | 75% | 6.31 | 12.62 | 2.62 | 20.54 | 3.78 | 0.47 | 214,571 | — |
+| OTTR | OTTER TAIL CORPORATION | lynch | ✅ | 75% | 70.27 | 10.73 | 1.59 | 14.82 | 2.28 | — | 222,742 | — |
+| SEIC | SEI INVESTMENTS COMPANY | buffett | ✅ | 83% | 96.68 | 17.17 | 5.02 | 29.22 | 3.29 | — | 767,377 | — |
+| WING | WINGSTOP INC. | lynch | ✅ | 100% | 150 | 24.15 | — | -23.65 | 3.26 | -1.94 | 700,470 | — |
+| GFF | GRIFFON CORP | lynch | ✅ | 75% | 94.06 | 13.29 | 13.91 | 105 | 2.66 | 4.60 | 337,339 | — |
+| EG | EVEREST GROUP, LTD. | piotroski | ✅ | 78% | 387 | 10.24 | 1.04 | 10.29 | — | 3.04 | 531,015 | — |
+| EG | EVEREST GROUP, LTD. | lynch | ✅ | 75% | 387 | 10.24 | 1.04 | 10.29 | — | 3.04 | 531,015 | — |
+| ACLS | AXCELIS TECHNOLOGIES INC | lynch | ✅ | 75% | 95.10 | 25.03 | 2.91 | 11.62 | 4.77 | 0.32 | 252,209 | — |
+| LECO | LINCOLN ELECTRIC HOLDINGS IN | buffett | ✅ | 83% | 248 | 26.64 | 9.44 | 35.42 | 1.82 | 1.57 | 298,111 | — |
+| LECO | LINCOLN ELECTRIC HOLDINGS IN | piotroski | ✅ | 78% | 248 | 26.64 | 9.44 | 35.42 | 1.82 | 1.57 | 298,111 | — |
+| WMS | ADVANCED DRAINAGE SYSTEMS, I | buffett | ✅ | 83% | 114 | 20.98 | 4.81 | 22.94 | 2.42 | 1.37 | 716,142 | — |
+| GPK | Graphic Packaging Holding Co | lynch | ✅ | 75% | 10.22 | 6.91 | 0.92 | 13.31 | 1.30 | — | 4M | — |
+| FIVE | Five Below, Inc. | piotroski | ✅ | 100% | 186 | 28.75 | 4.70 | 16.35 | 2.01 | 1.25 | 1M | — |
+| TILE | INTERFACE INC | piotroski | ✅ | 89% | 27.75 | 14.16 | 2.56 | 18.12 | 2.34 | 0.88 | 614,429 | — |
+| DCI | DONALDSON COMPANY, INC. | buffett | ✅ | 83% | 84.59 | 21.97 | 5.65 | 25.72 | 2.08 | 1.26 | 731,014 | — |
+| FHN | FIRST HORIZON CORP | piotroski | ✅ | 78% | 19.69 | 10.53 | 1.14 | 11.10 | — | 8.45 | 9M | — |
+| AXTA | AXALTA COATING SYSTEMS LTD. | lynch | ✅ | 75% | 36.78 | 21.14 | 3.40 | 16.11 | 2.06 | 2.22 | 2M | — |
+| EGP | EastGroup Properties, Inc. | piotroski | ✅ | 78% | 196 | 40.20 | 2.96 | 7.36 | — | 0.55 | 463,753 | — |
+| EGP | EastGroup Properties, Inc. | lynch | ✅ | 75% | 196 | 40.20 | 2.96 | 7.36 | — | 0.55 | 463,753 | — |
+| AIZ | Assurant, Inc. | piotroski | ✅ | 89% | 296 | 17.46 | 2.57 | 14.86 | — | 5.18 | 450,409 | — |
+| OGE | OGE ENERGY CORP. | piotroski | ✅ | 78% | 49.32 | 21.26 | 2.01 | 9.46 | 0.78 | 1.89 | 2M | — |
+| HLIO | HELIOS TECHNOLOGIES, INC. | piotroski | ✅ | 100% | 44.72 | 30.84 | 1.60 | 5.20 | 2.90 | 0.63 | 339,277 | — |
+| HLIO | HELIOS TECHNOLOGIES, INC. | lynch | ✅ | 75% | 44.72 | 30.84 | 1.60 | 5.20 | 2.90 | 0.63 | 339,277 | — |
+| SHLS | Shoals Technologies Group, I | piotroski | ✅ | 78% | 6.57 | 32.85 | 1.84 | 5.60 | 2.03 | 0.51 | 3M | — |
+| SHLS | Shoals Technologies Group, I | lynch | ✅ | 75% | 6.57 | 32.85 | 1.84 | 5.60 | 2.03 | 0.51 | 3M | — |
+| ESE | ESCO TECHNOLOGIES INC. | piotroski | ✅ | 78% | 217 | 38.23 | 3.36 | 8.78 | 1.39 | 0.44 | 184,552 | — |
+| ESE | ESCO TECHNOLOGIES INC. | lynch | ✅ | 75% | 217 | 38.23 | 3.36 | 8.78 | 1.39 | 0.44 | 184,552 | — |
+| FBNC | FIRST BANCORP | piotroski | ✅ | 78% | 53.07 | 19.80 | 1.33 | 6.71 | — | 6.66 | 250,790 | — |
+| DTM | DT Midstream, Inc. | piotroski | ✅ | 78% | 116 | 26.91 | 2.50 | 9.31 | 1.07 | 1.10 | 2M | — |
+| PFH | PRUDENTIAL FINANCIAL INC | piotroski | ✅ | 78% | 14.52 | 1.45 | 0.16 | 11.02 | — | 22.76 | 63,615 | — |
+| SLGN | SILGAN HOLDINGS INC | piotroski | ✅ | 78% | 37.43 | 13.86 | 1.76 | 12.68 | 1.22 | — | 1M | — |
+| ARLO | ARLO TECHNOLOGIES, INC. | piotroski | ✅ | 78% | 13.93 | 99.50 | 12.00 | 11.68 | 1.51 | 1.43 | 1M | — |
+| ALNT | ALLIENT INC | piotroski | ✅ | 89% | 77.11 | 58.42 | 4.28 | 7.31 | 3.66 | 0.92 | 126,999 | — |
+| PBI | PITNEY BOWES INC | piotroski | ✅ | 78% | 14.33 | 17.06 | — | -18.03 | 0.71 | -4.95 | 2M | — |
+| PTON | Peloton Interactive, Inc. | piotroski | ✅ | 89% | 5.15 | 36.79 | — | -45.24 | 2.84 | -15.72 | 8M | — |
+| TDAY | USA TODAY CO., INC. | piotroski | ✅ | 78% | 6.30 | 630 | 5.93 | 1.13 | 0.75 | 10.85 | 2M | — |
+| GOOGM | Alphabet Inc. | piotroski | ▫️ | 67% | 39.72 | 3.67 | 1.17 | 31.83 | 2.01 | 0.43 | 956,070 | — |
+| GOOGM | Alphabet Inc. | netnet | ▫️ | 50% | 39.72 | 3.67 | 1.17 | 31.83 | 2.01 | 0.43 | 956,070 | — |
+| GOOGM | Alphabet Inc. | custom | ▫️ | 0% | 39.72 | 3.67 | 1.17 | 31.83 | 2.01 | 0.43 | 956,070 | — |
+| VRRM | VERRA MOBILITY CORPORATION | graham | ▫️ | 78% | 1.37 | 1.61 | 0.75 | 46.64 | 2.09 | 4.62 | 3M | — |
+| VRRM | VERRA MOBILITY CORPORATION | greenblatt | ▫️ | 67% | 1.37 | 1.61 | 0.75 | 46.64 | 2.09 | 4.62 | 3M | — |
+| VRRM | VERRA MOBILITY CORPORATION | buffett | ▫️ | 50% | 1.37 | 1.61 | 0.75 | 46.64 | 2.09 | 4.62 | 3M | — |
+| VRRM | VERRA MOBILITY CORPORATION | lynch | ▫️ | 25% | 1.37 | 1.61 | 0.75 | 46.64 | 2.09 | 4.62 | 3M | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
