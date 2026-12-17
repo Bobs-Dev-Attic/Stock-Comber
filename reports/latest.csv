@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-GOOGM,Alphabet Inc.,graham,True,9,9,100.0,40.08,3.71,1.18,31.83,2.01,0.43,90.88,"515,040",—
-GOOGM,Alphabet Inc.,buffett,True,6,6,100.0,40.08,3.71,1.18,31.83,2.01,0.43,90.88,"515,040",—
-GOOGM,Alphabet Inc.,greenblatt,True,3,3,100.0,40.08,3.71,1.18,31.83,2.01,0.43,90.88,"515,040",—
-GOOGM,Alphabet Inc.,lynch,True,4,4,100.0,40.08,3.71,1.18,31.83,2.01,0.43,90.88,"515,040",—
-PIPR,PIPER SANDLER COMPANIES,greenblatt,True,3,3,100.0,55.52,3.51,0.72,20.52,—,0.74,166,"76,742",—
-PIPR,PIPER SANDLER COMPANIES,lynch,True,4,4,100.0,55.52,3.51,0.72,20.52,—,0.74,166,"76,742",—
-PIPR,PIPER SANDLER COMPANIES,piotroski,True,8,9,88.9,55.52,3.51,0.72,20.52,—,0.74,166,"76,742",—
-VITL,"Vital Farms, Inc.",graham,True,9,9,100.0,9.06,6.29,1.19,18.87,2.16,0.48,15.73,1M,—
-VITL,"Vital Farms, Inc.",lynch,True,4,4,100.0,9.06,6.29,1.19,18.87,2.16,0.48,15.73,1M,—
-LPG,DORIAN LPG LTD.,lynch,True,4,4,100.0,47.27,10.41,1.77,17.00,2.67,0.64,52.25,"138,789",—
-LPG,DORIAN LPG LTD.,piotroski,True,8,9,88.9,47.27,10.41,1.77,17.00,2.67,0.64,52.25,"138,789",—
-AX,"AXOS FINANCIAL, INC.",lynch,True,3,4,75.0,78.96,9.31,1.41,15.49,—,8.46,103,"135,986",—
-BMI,"BADGER METER, INC.",buffett,True,5,6,83.3,155,32.30,6.41,19.86,3.36,—,50.99,"22,271",—
-KFY,KORN FERRY,piotroski,True,9,9,100.0,66.99,12.83,1.78,14.06,1.94,1.06,66.42,"728,432",—
-KFY,KORN FERRY,lynch,True,3,4,75.0,66.99,12.83,1.78,14.06,1.94,1.06,66.42,"728,432",—
-SSD,"Simpson Manufacturing Co., Inc.",buffett,True,5,6,83.3,180,21.90,3.72,17.00,3.54,0.51,94.81,"53,882",—
-SSD,"Simpson Manufacturing Co., Inc.",piotroski,True,7,9,77.8,180,21.90,3.72,17.00,3.54,0.51,94.81,"53,882",—
-SNA,Snap-on Inc,buffett,True,5,6,83.3,337,17.58,3.02,17.14,4.79,0.41,220,"72,361",—
-LECO,LINCOLN ELECTRIC HOLDINGS INC,buffett,True,5,6,83.3,254,27.29,9.67,35.42,1.82,1.57,74.27,"59,334",—
-LECO,LINCOLN ELECTRIC HOLDINGS INC,piotroski,True,7,9,77.8,254,27.29,9.67,35.42,1.82,1.57,74.27,"59,334",—
-CMC,COMMERCIAL METALS COMPANY,graham,True,8,9,88.9,53.94,9.20,1.28,13.96,2.34,1.18,74.40,"159,129",—
-EVTC,"EVERTEC, Inc.",piotroski,True,8,9,88.9,28.30,12.86,2.93,22.78,2.07,2.46,21.85,"118,261",—
-PEN,"Penumbra, Inc",piotroski,True,8,9,88.9,326,72.08,8.97,12.45,6.64,0.28,60.79,"30,807",—
-DLX,DELUXE CORPORATION,piotroski,True,7,9,77.8,20.14,11.19,1.35,12.06,1.04,—,24.61,"618,093",—
-LTH,"Life Time Group Holdings, Inc.",piotroski,True,8,9,88.9,43.30,26.08,3.12,11.95,0.63,1.56,22.76,"319,118",—
-SBH,"SALLY BEAUTY HOLDINGS, INC.",piotroski,True,8,9,88.9,17.11,8.47,1.90,22.51,2.37,2.27,20.22,"181,150",—
-ONTO,ONTO INNOVATION INC.,lynch,True,3,4,75.0,190,68.27,4.45,6.51,5.79,0.13,51.64,"600,828",—
-SARO,"StandardAero, Inc.",piotroski,True,8,9,88.9,28.65,34.52,3.59,10.40,2.20,1.46,12.21,4M,—
-LFST,"LifeStance Health Group, Inc.",piotroski,True,8,9,88.9,14.82,600,3.81,0.64,1.65,0.45,1.47,9M,—
-PBI,PITNEY BOWES INC,piotroski,True,7,9,77.8,14.52,17.28,—,-18.03,0.71,-4.95,—,"184,919",—
-PRLB,"Proto Labs, Inc.",piotroski,True,8,9,88.9,74.92,85.14,2.70,3.15,3.49,0.13,23.46,"29,586",—
-DAR,DARLING INGREDIENTS INC.,piotroski,True,7,9,77.8,47.89,123,1.62,1.33,1.50,1.16,16.11,"267,830",—
-SWK,"STANLEY BLACK & DECKER, INC.",piotroski,True,8,9,88.9,96.64,36.47,1.62,4.44,1.14,—,59.62,3M,—
-CTRI,"Centuri Holdings, Inc.",piotroski,True,7,9,77.8,23.92,95.68,2.47,2.57,1.78,1.75,7.37,7M,—
-GOOGM,Alphabet Inc.,piotroski,False,6,9,66.7,40.08,3.71,1.18,31.83,2.01,0.43,90.88,"515,040",—
-GOOGM,Alphabet Inc.,netnet,False,2,4,50.0,40.08,3.71,1.18,31.83,2.01,0.43,90.88,"515,040",—
-GOOGM,Alphabet Inc.,custom,False,0,0,0.0,40.08,3.71,1.18,31.83,2.01,0.43,90.88,"515,040",—
-PIPR,PIPER SANDLER COMPANIES,graham,False,7,9,77.8,55.52,3.51,0.72,20.52,—,0.74,166,"76,742",—
-PIPR,PIPER SANDLER COMPANIES,buffett,False,3,6,50.0,55.52,3.51,0.72,20.52,—,0.74,166,"76,742",—
-PIPR,PIPER SANDLER COMPANIES,netnet,False,1,4,25.0,55.52,3.51,0.72,20.52,—,0.74,166,"76,742",—
-PIPR,PIPER SANDLER COMPANIES,custom,False,0,0,0.0,55.52,3.51,0.72,20.52,—,0.74,166,"76,742",—
-VITL,"Vital Farms, Inc.",greenblatt,False,2,3,66.7,9.06,6.29,1.19,18.87,2.16,0.48,15.73,1M,—
-VITL,"Vital Farms, Inc.",buffett,False,3,6,50.0,9.06,6.29,1.19,18.87,2.16,0.48,15.73,1M,—
-VITL,"Vital Farms, Inc.",netnet,False,2,4,50.0,9.06,6.29,1.19,18.87,2.16,0.48,15.73,1M,—
-VITL,"Vital Farms, Inc.",piotroski,False,3,9,33.3,9.06,6.29,1.19,18.87,2.16,0.48,15.73,1M,—
-VITL,"Vital Farms, Inc.",custom,False,0,0,0.0,9.06,6.29,1.19,18.87,2.16,0.48,15.73,1M,—
-LPG,DORIAN LPG LTD.,graham,False,6,9,66.7,47.27,10.41,1.77,17.00,2.67,0.64,52.25,"138,789",—
-LPG,DORIAN LPG LTD.,buffett,False,4,6,66.7,47.27,10.41,1.77,17.00,2.67,0.64,52.25,"138,789",—
-LPG,DORIAN LPG LTD.,greenblatt,False,2,3,66.7,47.27,10.41,1.77,17.00,2.67,0.64,52.25,"138,789",—
-LPG,DORIAN LPG LTD.,netnet,False,1,4,25.0,47.27,10.41,1.77,17.00,2.67,0.64,52.25,"138,789",—
+PD,"PAGERDUTY, INC.",greenblatt,True,3,3,100.0,16.00,8.56,5.87,68.37,2.01,2.84,10.71,1M,—
+PPC,PILGRIM’S PRIDE CORPORATION,piotroski,True,7,9,77.8,28.36,6.25,1.84,29.41,1.47,1.81,39.71,"736,588",—
+VEL,"Velocity Financial, Inc.",lynch,True,3,4,75.0,14.49,5.27,0.82,15.62,—,9.97,33.01,"112,692",—
+XPEL,"XPEL, INC.",buffett,True,6,6,100.0,35.08,18.96,3.46,18.28,3.25,0.35,20.53,"594,451",—
+XPEL,"XPEL, INC.",lynch,True,4,4,100.0,35.08,18.96,3.46,18.28,3.25,0.35,20.53,"594,451",—
+VTOL,Bristow Group Inc.,piotroski,True,7,9,77.8,36.23,8.39,1.02,12.18,1.90,1.18,58.71,"385,675",—
+SNA,Snap-on Inc,buffett,True,5,6,83.3,338,17.63,3.02,17.14,4.79,0.41,220,"258,426",—
+FRPT,"FRESHPET, INC.",piotroski,True,8,9,88.9,62.13,23.54,2.88,11.51,5.54,0.47,35.79,"885,685",—
+SFD,"SMITHFIELD FOODS, INC.",graham,True,9,9,100.0,18.26,7.27,1.05,14.51,2.97,—,31.27,1M,—
+WNC,WABASH NATIONAL CORPORATION,greenblatt,True,3,3,100.0,10.39,2.05,1.18,57.56,1.39,2.18,31.68,"616,525",—
+GTX,Garrett Motion Inc.,lynch,True,4,4,100.0,20.79,13.67,—,-38.65,0.97,-3.95,—,3M,—
+GTX,Garrett Motion Inc.,piotroski,True,8,9,88.9,20.79,13.67,—,-38.65,0.97,-3.95,—,3M,—
+ADUS,Addus HomeCare Corp,lynch,True,4,4,100.0,119,22.70,2.01,8.84,1.80,0.32,83.25,"138,313",—
+ADUS,Addus HomeCare Corp,piotroski,True,8,9,88.9,119,22.70,2.01,8.84,1.80,0.32,83.25,"138,313",—
+PCTY,Paylocity Holding Corporation,piotroski,True,8,9,88.9,174,35.39,7.81,22.08,1.09,3.00,49.69,"217,685",—
+AM,ANTERO MIDSTREAM CORPORATION,piotroski,True,7,9,77.8,20.36,23.67,4.98,20.95,3.41,1.98,8.90,1M,—
+OLLI,"Ollie’s Bargain Outlet Holdings, Inc.",piotroski,True,7,9,77.8,95.97,24.67,3.14,12.74,2.41,0.57,51.72,"735,714",—
+M,"Macy's, Inc.",piotroski,True,8,9,88.9,18.23,7.86,1.04,13.21,1.49,—,30.29,5M,—
+RH,RH,greenblatt,True,3,3,100.0,59.06,9.36,19.29,206,1.19,78.80,20.85,1M,—
+RH,RH,piotroski,True,8,9,88.9,59.06,9.36,19.29,206,1.19,78.80,20.85,1M,—
+DRS,"Leonardo DRS, Inc.",piotroski,True,8,9,88.9,36.87,35.80,3.63,10.18,1.89,—,15.34,"553,466",—
+PGC,PEAPACK-GLADSTONE FINANCIAL CORPORATION,piotroski,True,7,9,77.8,37.55,17.88,1.01,5.67,—,10.43,41.86,"95,802",—
+BROS,DUTCH BROS INC.,piotroski,True,7,9,77.8,32.58,50.91,6.02,11.73,1.49,3.10,8.83,2M,—
+WOR,"WORTHINGTON ENTERPRISES, INC",piotroski,True,8,9,88.9,65.24,20.78,3.16,15.20,2.37,0.80,38.20,"304,190",—
+AORT,"ARTIVION, INC.",piotroski,True,7,9,77.8,21.28,101,2.24,2.18,3.53,0.97,6.70,"326,593",—
+SCI,SERVICE CORPORATION INTERNATIONAL,piotroski,True,7,9,77.8,72.42,19.06,6.31,33.12,0.55,—,31.33,"624,865",—
+KOP,KOPPERS HOLDINGS INC.,piotroski,True,8,9,88.9,30.52,11.14,1.08,9.76,2.94,2.29,41.64,"214,802",—
+MYE,"Myers Industries, Inc.",piotroski,True,7,9,77.8,27.30,29.36,3.49,11.87,1.67,1.89,12.80,"199,992",—
+MTRX,MATRIX SERVICE CO,piotroski,True,7,9,77.8,7.79,—,1.55,-1.82,0.98,3.25,—,"184,016",—
+TRLV,TRULIEVE CANNABIS CORP.,piotroski,True,8,9,88.9,10.64,—,1.78,-10.70,4.43,1.36,—,2M,—
+SHC,SOTERA HEALTH COMPANY,piotroski,True,7,9,77.8,16.82,62.28,7.95,12.86,2.46,4.38,3.59,1M,—
+VREX,VAREX IMAGING CORPORATION,piotroski,True,7,9,77.8,18.36,204,1.55,0.73,3.37,1.15,4.89,"264,697",—
+TLYS,"TILLY’S, INC.",piotroski,True,7,9,77.8,2.71,—,0.96,-20.50,1.25,2.65,—,"241,850",—
+PD,"PAGERDUTY, INC.",piotroski,False,6,9,66.7,16.00,8.56,5.87,68.37,2.01,2.84,10.71,1M,—
+PD,"PAGERDUTY, INC.",buffett,False,3,6,50.0,16.00,8.56,5.87,68.37,2.01,2.84,10.71,1M,—
+PD,"PAGERDUTY, INC.",graham,False,3,9,33.3,16.00,8.56,5.87,68.37,2.01,2.84,10.71,1M,—
+PD,"PAGERDUTY, INC.",lynch,False,1,4,25.0,16.00,8.56,5.87,68.37,2.01,2.84,10.71,1M,—
+PD,"PAGERDUTY, INC.",netnet,False,1,4,25.0,16.00,8.56,5.87,68.37,2.01,2.84,10.71,1M,—
+PD,"PAGERDUTY, INC.",custom,False,0,0,0.0,16.00,8.56,5.87,68.37,2.01,2.84,10.71,1M,—
+PPC,PILGRIM’S PRIDE CORPORATION,graham,False,6,9,66.7,28.36,6.25,1.84,29.41,1.47,1.81,39.71,"736,588",—
+PPC,PILGRIM’S PRIDE CORPORATION,greenblatt,False,2,3,66.7,28.36,6.25,1.84,29.41,1.47,1.81,39.71,"736,588",—
+PPC,PILGRIM’S PRIDE CORPORATION,buffett,False,3,6,50.0,28.36,6.25,1.84,29.41,1.47,1.81,39.71,"736,588",—
+PPC,PILGRIM’S PRIDE CORPORATION,lynch,False,2,4,50.0,28.36,6.25,1.84,29.41,1.47,1.81,39.71,"736,588",—
+PPC,PILGRIM’S PRIDE CORPORATION,netnet,False,1,4,25.0,28.36,6.25,1.84,29.41,1.47,1.81,39.71,"736,588",—
+PPC,PILGRIM’S PRIDE CORPORATION,custom,False,0,0,0.0,28.36,6.25,1.84,29.41,1.47,1.81,39.71,"736,588",—
+VEL,"Velocity Financial, Inc.",graham,False,6,9,66.7,14.49,5.27,0.82,15.62,—,9.97,33.01,"112,692",—
+VEL,"Velocity Financial, Inc.",greenblatt,False,2,3,66.7,14.49,5.27,0.82,15.62,—,9.97,33.01,"112,692",—
+VEL,"Velocity Financial, Inc.",buffett,False,3,6,50.0,14.49,5.27,0.82,15.62,—,9.97,33.01,"112,692",—
+VEL,"Velocity Financial, Inc.",piotroski,False,4,9,44.4,14.49,5.27,0.82,15.62,—,9.97,33.01,"112,692",—
+VEL,"Velocity Financial, Inc.",netnet,False,1,4,25.0,14.49,5.27,0.82,15.62,—,9.97,33.01,"112,692",—
