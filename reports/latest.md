@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-17 10:00 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-17 16:20 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **31** strategy matches passed.
+Screened **75** companies · **34** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| KRP | Kimbell Royalty Partners, LP | piotroski | ✅ | 78% | 12.67 | — | — | — | 8.64 | — | 1M | — |
-| UCFIW | CN Healthy Food Tech Group C | greenblatt | ✅ | 100% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
-| UCFIW | CN Healthy Food Tech Group C | netnet | ✅ | 100% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
-| EZPW | EZCORP, INC. | graham | ✅ | 89% | 23.81 | 11.50 | 1.67 | 13.91 | 4.54 | 0.87 | 1M | — |
-| EZPW | EZCORP, INC. | piotroski | ✅ | 89% | 23.81 | 11.50 | 1.67 | 13.91 | 4.54 | 0.87 | 1M | — |
-| SFM | Sprouts Farmers Market, Inc. | greenblatt | ✅ | 100% | 46.59 | 8.77 | 3.28 | 37.32 | 0.93 | 1.96 | 2M | — |
-| SFM | Sprouts Farmers Market, Inc. | piotroski | ✅ | 78% | 46.59 | 8.77 | 3.28 | 37.32 | 0.93 | 1.96 | 2M | — |
-| SFD | SMITHFIELD FOODS, INC. | graham | ✅ | 100% | 18.26 | 7.27 | 1.05 | 14.51 | 2.97 | — | 1M | — |
-| WMS | ADVANCED DRAINAGE SYSTEMS, I | buffett | ✅ | 83% | 114 | 21.02 | 4.82 | 22.94 | 2.42 | 1.37 | 630,642 | — |
-| BURL | BURLINGTON STORES, INC. | piotroski | ✅ | 78% | 222 | 23.36 | 7.88 | 33.76 | 1.23 | — | 894,097 | — |
-| NHC | NATIONAL HEALTHCARE CORP | piotroski | ✅ | 100% | 181 | 23.54 | 2.64 | 11.23 | 1.82 | 0.42 | 139,678 | — |
-| NHC | NATIONAL HEALTHCARE CORP | lynch | ✅ | 75% | 181 | 23.54 | 2.64 | 11.23 | 1.82 | 0.42 | 139,678 | — |
-| ACEL | Accel Entertainment, Inc. | piotroski | ✅ | 78% | 13.17 | 21.95 | 4.22 | 19.09 | 2.61 | — | 311,006 | — |
-| PLUS | ePlus inc. | piotroski | ✅ | 78% | 97.58 | 19.40 | 2.41 | 12.41 | 2.24 | 0.68 | 242,218 | — |
-| INVH | Invitation Homes Inc. | piotroski | ✅ | 78% | 27.10 | 28.23 | 1.74 | 6.17 | — | 0.96 | 7M | — |
-| M | Macy's, Inc. | piotroski | ✅ | 89% | 17.75 | 7.65 | 1.01 | 13.21 | 1.49 | — | 7M | — |
-| AIZ | Assurant, Inc. | piotroski | ✅ | 89% | 296 | 17.51 | 2.58 | 14.86 | — | 5.18 | 395,193 | — |
-| ITRI | Itron, Inc. | piotroski | ✅ | 78% | 98.78 | 15.20 | 2.67 | 17.54 | 1.80 | 1.15 | 301,566 | — |
-| BCO | BRINK’S CO | piotroski | ✅ | 78% | 123 | 26.26 | 18.85 | 71.91 | 1.51 | 24.96 | 545,403 | — |
-| SSTK | SHUTTERSTOCK, INC. | piotroski | ✅ | 89% | 2.50 | 2.00 | 0.16 | 7.83 | 0.54 | 1.33 | 1M | — |
-| CRCT | Cricut, Inc. | piotroski | ✅ | 89% | 10.08 | 28.80 | 6.38 | 22.33 | 2.26 | 0.69 | 2M | — |
-| AVPT | AvePoint, Inc. | piotroski | ✅ | 78% | 18.63 | 124 | 8.92 | 7.27 | 2.28 | 0.65 | 3M | — |
-| ZWS | ZURN ELKAY WATER SOLUTIONS C | piotroski | ✅ | 100% | 45.00 | 39.13 | 4.81 | 12.35 | 3.13 | 0.67 | 999,521 | — |
-| ACTG | ACACIA RESEARCH CORP | piotroski | ✅ | 89% | 3.97 | 18.05 | 0.71 | 3.99 | 9.18 | 0.34 | 213,621 | — |
-| FIGS | FIGS, Inc. | piotroski | ✅ | 89% | 22.51 | 118 | 9.24 | 7.83 | 4.94 | 0.33 | 5M | — |
-| NPKI | NPK International Inc. | piotroski | ✅ | 78% | 8.42 | 18.71 | 2.06 | 11.09 | 1.43 | 0.26 | 648,279 | — |
-| TDOC | TELADOC HEALTH, INC. | piotroski | ✅ | 78% | 8.19 | — | 1.04 | -14.46 | 2.77 | 1.06 | 4M | — |
-| LUV | SOUTHWEST AIRLINES CO | piotroski | ✅ | 78% | 41.23 | 52.19 | 2.88 | 5.53 | 0.52 | — | 5M | — |
-| MOS | MOSAIC CO | piotroski | ✅ | 89% | 20.88 | 12.28 | 0.55 | 4.47 | 1.32 | — | 10M | — |
-| AEIS | ADVANCED ENERGY INDUSTRIES,  | piotroski | ✅ | 78% | 219 | 57.10 | 6.21 | 10.89 | 1.59 | 0.86 | 525,799 | — |
-| PTON | Peloton Interactive, Inc. | piotroski | ✅ | 89% | 5.33 | 38.07 | — | -45.24 | 2.84 | -15.72 | 8M | — |
-| KRP | Kimbell Royalty Partners, LP | graham | ▫️ | 33% | 12.67 | — | — | — | 8.64 | — | 1M | — |
-| KRP | Kimbell Royalty Partners, LP | greenblatt | ▫️ | 33% | 12.67 | — | — | — | 8.64 | — | 1M | — |
-| KRP | Kimbell Royalty Partners, LP | lynch | ▫️ | 25% | 12.67 | — | — | — | 8.64 | — | 1M | — |
-| KRP | Kimbell Royalty Partners, LP | netnet | ▫️ | 25% | 12.67 | — | — | — | 8.64 | — | 1M | — |
-| KRP | Kimbell Royalty Partners, LP | buffett | ▫️ | 17% | 12.67 | — | — | — | 8.64 | — | 1M | — |
-| KRP | Kimbell Royalty Partners, LP | custom | ▫️ | 0% | 12.67 | — | — | — | 8.64 | — | 1M | — |
-| UCFIW | CN Healthy Food Tech Group C | graham | ▫️ | 56% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
-| UCFIW | CN Healthy Food Tech Group C | piotroski | ▫️ | 44% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
-| UCFIW | CN Healthy Food Tech Group C | buffett | ▫️ | 33% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
-| UCFIW | CN Healthy Food Tech Group C | lynch | ▫️ | 25% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
-| UCFIW | CN Healthy Food Tech Group C | custom | ▫️ | 0% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
-| LIF | Life360, Inc. | piotroski | ▫️ | 67% | 34.60 | 19.55 | 5.38 | 27.51 | 6.26 | 0.75 | 1M | — |
-| LIF | Life360, Inc. | greenblatt | ▫️ | 67% | 34.60 | 19.55 | 5.38 | 27.51 | 6.26 | 0.75 | 1M | — |
-| LIF | Life360, Inc. | buffett | ▫️ | 50% | 34.60 | 19.55 | 5.38 | 27.51 | 6.26 | 0.75 | 1M | — |
-| LIF | Life360, Inc. | lynch | ▫️ | 50% | 34.60 | 19.55 | 5.38 | 27.51 | 6.26 | 0.75 | 1M | — |
-| LIF | Life360, Inc. | netnet | ▫️ | 50% | 34.60 | 19.55 | 5.38 | 27.51 | 6.26 | 0.75 | 1M | — |
-| LIF | Life360, Inc. | graham | ▫️ | 33% | 34.60 | 19.55 | 5.38 | 27.51 | 6.26 | 0.75 | 1M | — |
-| LIF | Life360, Inc. | custom | ▫️ | 0% | 34.60 | 19.55 | 5.38 | 27.51 | 6.26 | 0.75 | 1M | — |
-| ADMA | ADMA BIOLOGICS, INC. | buffett | ▫️ | 67% | 12.51 | 20.85 | 6.42 | 30.78 | 6.71 | 0.31 | 3M | — |
+| GOOGM | Alphabet Inc. | graham | ✅ | 100% | 40.08 | 3.71 | 1.18 | 31.83 | 2.01 | 0.43 | 515,040 | — |
+| GOOGM | Alphabet Inc. | buffett | ✅ | 100% | 40.08 | 3.71 | 1.18 | 31.83 | 2.01 | 0.43 | 515,040 | — |
+| GOOGM | Alphabet Inc. | greenblatt | ✅ | 100% | 40.08 | 3.71 | 1.18 | 31.83 | 2.01 | 0.43 | 515,040 | — |
+| GOOGM | Alphabet Inc. | lynch | ✅ | 100% | 40.08 | 3.71 | 1.18 | 31.83 | 2.01 | 0.43 | 515,040 | — |
+| PIPR | PIPER SANDLER COMPANIES | greenblatt | ✅ | 100% | 55.52 | 3.51 | 0.72 | 20.52 | — | 0.74 | 76,742 | — |
+| PIPR | PIPER SANDLER COMPANIES | lynch | ✅ | 100% | 55.52 | 3.51 | 0.72 | 20.52 | — | 0.74 | 76,742 | — |
+| PIPR | PIPER SANDLER COMPANIES | piotroski | ✅ | 89% | 55.52 | 3.51 | 0.72 | 20.52 | — | 0.74 | 76,742 | — |
+| VITL | Vital Farms, Inc. | graham | ✅ | 100% | 9.06 | 6.29 | 1.19 | 18.87 | 2.16 | 0.48 | 1M | — |
+| VITL | Vital Farms, Inc. | lynch | ✅ | 100% | 9.06 | 6.29 | 1.19 | 18.87 | 2.16 | 0.48 | 1M | — |
+| LPG | DORIAN LPG LTD. | lynch | ✅ | 100% | 47.27 | 10.41 | 1.77 | 17.00 | 2.67 | 0.64 | 138,789 | — |
+| LPG | DORIAN LPG LTD. | piotroski | ✅ | 89% | 47.27 | 10.41 | 1.77 | 17.00 | 2.67 | 0.64 | 138,789 | — |
+| AX | AXOS FINANCIAL, INC. | lynch | ✅ | 75% | 78.96 | 9.31 | 1.41 | 15.49 | — | 8.46 | 135,986 | — |
+| BMI | BADGER METER, INC. | buffett | ✅ | 83% | 155 | 32.30 | 6.41 | 19.86 | 3.36 | — | 22,271 | — |
+| KFY | KORN FERRY | piotroski | ✅ | 100% | 66.99 | 12.83 | 1.78 | 14.06 | 1.94 | 1.06 | 728,432 | — |
+| KFY | KORN FERRY | lynch | ✅ | 75% | 66.99 | 12.83 | 1.78 | 14.06 | 1.94 | 1.06 | 728,432 | — |
+| SSD | Simpson Manufacturing Co., I | buffett | ✅ | 83% | 180 | 21.90 | 3.72 | 17.00 | 3.54 | 0.51 | 53,882 | — |
+| SSD | Simpson Manufacturing Co., I | piotroski | ✅ | 78% | 180 | 21.90 | 3.72 | 17.00 | 3.54 | 0.51 | 53,882 | — |
+| SNA | Snap-on Inc | buffett | ✅ | 83% | 337 | 17.58 | 3.02 | 17.14 | 4.79 | 0.41 | 72,361 | — |
+| LECO | LINCOLN ELECTRIC HOLDINGS IN | buffett | ✅ | 83% | 254 | 27.29 | 9.67 | 35.42 | 1.82 | 1.57 | 59,334 | — |
+| LECO | LINCOLN ELECTRIC HOLDINGS IN | piotroski | ✅ | 78% | 254 | 27.29 | 9.67 | 35.42 | 1.82 | 1.57 | 59,334 | — |
+| CMC | COMMERCIAL METALS COMPANY | graham | ✅ | 89% | 53.94 | 9.20 | 1.28 | 13.96 | 2.34 | 1.18 | 159,129 | — |
+| EVTC | EVERTEC, Inc. | piotroski | ✅ | 89% | 28.30 | 12.86 | 2.93 | 22.78 | 2.07 | 2.46 | 118,261 | — |
+| PEN | Penumbra, Inc | piotroski | ✅ | 89% | 326 | 72.08 | 8.97 | 12.45 | 6.64 | 0.28 | 30,807 | — |
+| DLX | DELUXE CORPORATION | piotroski | ✅ | 78% | 20.14 | 11.19 | 1.35 | 12.06 | 1.04 | — | 618,093 | — |
+| LTH | Life Time Group Holdings, In | piotroski | ✅ | 89% | 43.30 | 26.08 | 3.12 | 11.95 | 0.63 | 1.56 | 319,118 | — |
+| SBH | SALLY BEAUTY HOLDINGS, INC. | piotroski | ✅ | 89% | 17.11 | 8.47 | 1.90 | 22.51 | 2.37 | 2.27 | 181,150 | — |
+| ONTO | ONTO INNOVATION INC. | lynch | ✅ | 75% | 190 | 68.27 | 4.45 | 6.51 | 5.79 | 0.13 | 600,828 | — |
+| SARO | StandardAero, Inc. | piotroski | ✅ | 89% | 28.65 | 34.52 | 3.59 | 10.40 | 2.20 | 1.46 | 4M | — |
+| LFST | LifeStance Health Group, Inc | piotroski | ✅ | 89% | 14.82 | 600 | 3.81 | 0.64 | 1.65 | 0.45 | 9M | — |
+| PBI | PITNEY BOWES INC | piotroski | ✅ | 78% | 14.52 | 17.28 | — | -18.03 | 0.71 | -4.95 | 184,919 | — |
+| PRLB | Proto Labs, Inc. | piotroski | ✅ | 89% | 74.92 | 85.14 | 2.70 | 3.15 | 3.49 | 0.13 | 29,586 | — |
+| DAR | DARLING INGREDIENTS INC. | piotroski | ✅ | 78% | 47.89 | 123 | 1.62 | 1.33 | 1.50 | 1.16 | 267,830 | — |
+| SWK | STANLEY BLACK & DECKER, INC. | piotroski | ✅ | 89% | 96.64 | 36.47 | 1.62 | 4.44 | 1.14 | — | 3M | — |
+| CTRI | Centuri Holdings, Inc. | piotroski | ✅ | 78% | 23.92 | 95.68 | 2.47 | 2.57 | 1.78 | 1.75 | 7M | — |
+| GOOGM | Alphabet Inc. | piotroski | ▫️ | 67% | 40.08 | 3.71 | 1.18 | 31.83 | 2.01 | 0.43 | 515,040 | — |
+| GOOGM | Alphabet Inc. | netnet | ▫️ | 50% | 40.08 | 3.71 | 1.18 | 31.83 | 2.01 | 0.43 | 515,040 | — |
+| GOOGM | Alphabet Inc. | custom | ▫️ | 0% | 40.08 | 3.71 | 1.18 | 31.83 | 2.01 | 0.43 | 515,040 | — |
+| PIPR | PIPER SANDLER COMPANIES | graham | ▫️ | 78% | 55.52 | 3.51 | 0.72 | 20.52 | — | 0.74 | 76,742 | — |
+| PIPR | PIPER SANDLER COMPANIES | buffett | ▫️ | 50% | 55.52 | 3.51 | 0.72 | 20.52 | — | 0.74 | 76,742 | — |
+| PIPR | PIPER SANDLER COMPANIES | netnet | ▫️ | 25% | 55.52 | 3.51 | 0.72 | 20.52 | — | 0.74 | 76,742 | — |
+| PIPR | PIPER SANDLER COMPANIES | custom | ▫️ | 0% | 55.52 | 3.51 | 0.72 | 20.52 | — | 0.74 | 76,742 | — |
+| VITL | Vital Farms, Inc. | greenblatt | ▫️ | 67% | 9.06 | 6.29 | 1.19 | 18.87 | 2.16 | 0.48 | 1M | — |
+| VITL | Vital Farms, Inc. | buffett | ▫️ | 50% | 9.06 | 6.29 | 1.19 | 18.87 | 2.16 | 0.48 | 1M | — |
+| VITL | Vital Farms, Inc. | netnet | ▫️ | 50% | 9.06 | 6.29 | 1.19 | 18.87 | 2.16 | 0.48 | 1M | — |
+| VITL | Vital Farms, Inc. | piotroski | ▫️ | 33% | 9.06 | 6.29 | 1.19 | 18.87 | 2.16 | 0.48 | 1M | — |
+| VITL | Vital Farms, Inc. | custom | ▫️ | 0% | 9.06 | 6.29 | 1.19 | 18.87 | 2.16 | 0.48 | 1M | — |
+| LPG | DORIAN LPG LTD. | graham | ▫️ | 67% | 47.27 | 10.41 | 1.77 | 17.00 | 2.67 | 0.64 | 138,789 | — |
+| LPG | DORIAN LPG LTD. | buffett | ▫️ | 67% | 47.27 | 10.41 | 1.77 | 17.00 | 2.67 | 0.64 | 138,789 | — |
+| LPG | DORIAN LPG LTD. | greenblatt | ▫️ | 67% | 47.27 | 10.41 | 1.77 | 17.00 | 2.67 | 0.64 | 138,789 | — |
+| LPG | DORIAN LPG LTD. | netnet | ▫️ | 25% | 47.27 | 10.41 | 1.77 | 17.00 | 2.67 | 0.64 | 138,789 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
