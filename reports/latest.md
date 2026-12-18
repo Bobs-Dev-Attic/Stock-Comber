@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-18 20:09 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-18 23:26 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **28** strategy matches passed.
+Screened **75** companies · **39** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| ERIE | ERIE INDEMNITY COMPANY | buffett | ✅ | 100% | 253 | — | — | 24.50 | 1.27 | 0.47 | 126,526 | — |
-| SEIC | SEI INVESTMENTS COMPANY | buffett | ✅ | 83% | 102 | 18.05 | 5.28 | 29.22 | 3.29 | — | 512,740 | — |
-| FN | FABRINET | buffett | ✅ | 83% | 393 | 30.12 | 5.81 | 19.27 | 2.25 | 0.59 | 1M | — |
-| FN | FABRINET | lynch | ✅ | 75% | 393 | 30.12 | 5.81 | 19.27 | 2.25 | 0.59 | 1M | — |
-| PGY | Pagaya Technologies Ltd. | piotroski | ✅ | 78% | 15.76 | 16.95 | 2.73 | 16.96 | — | 2.00 | 2M | — |
-| WMG | Warner Music Group Corp. | piotroski | ✅ | 89% | 32.45 | — | — | 79.51 | 0.74 | 10.33 | 1M | — |
-| WMS | ADVANCED DRAINAGE SYSTEMS, I | buffett | ✅ | 83% | 114 | 20.97 | 4.81 | 22.94 | 2.42 | 1.37 | 803,155 | — |
-| JOE | The St. Joe Company | piotroski | ✅ | 89% | 61.63 | 30.97 | 4.66 | 15.09 | — | 0.97 | 118,176 | — |
-| EFC | Ellington Financial Inc. | lynch | ✅ | 75% | 11.30 | 9.50 | 0.62 | 6.47 | — | 9.53 | 938,516 | — |
-| WWD | WOODWARD, INC. | piotroski | ✅ | 78% | 364 | 38.41 | 9.13 | 23.77 | 2.04 | 1.19 | 326,378 | — |
-| WCC | WESCO International, Inc. | lynch | ✅ | 75% | 315 | 24.12 | 3.10 | 12.72 | 2.20 | 2.28 | 634,890 | — |
-| SIG | SIGNET JEWELERS LIMITED | piotroski | ✅ | 89% | 99.69 | 14.08 | 2.11 | 14.97 | 1.60 | 2.03 | 918,813 | — |
-| USAC | USA Compression Partners, LP | piotroski | ✅ | 78% | 24.42 | — | — | — | 1.27 | — | 257,944 | — |
-| NBIX | NEUROCRINE BIOSCIENCES, INC. | piotroski | ✅ | 78% | 162 | 34.60 | 5.09 | 14.71 | 3.39 | 0.42 | 465,302 | — |
-| ROAD | CONSTRUCTION PARTNERS, INC. | piotroski | ✅ | 78% | 73.93 | 29.22 | 3.69 | 12.62 | 1.60 | 2.48 | 351,152 | — |
-| ROAD | CONSTRUCTION PARTNERS, INC. | lynch | ✅ | 75% | 73.93 | 29.22 | 3.69 | 12.62 | 1.60 | 2.48 | 351,152 | — |
-| FIVN | Five9, Inc. | piotroski | ✅ | 89% | 25.85 | 57.44 | 2.89 | 5.02 | 4.51 | 1.28 | 832,137 | — |
-| SARO | StandardAero, Inc. | piotroski | ✅ | 89% | 28.82 | 34.72 | 3.61 | 10.40 | 2.20 | 1.46 | 3M | — |
-| MIR | Mirion Technologies, Inc. | piotroski | ✅ | 78% | 19.93 | 181 | 2.79 | 1.54 | 2.83 | 0.90 | 2M | — |
-| KOP | KOPPERS HOLDINGS INC. | piotroski | ✅ | 89% | 30.64 | 11.18 | 1.09 | 9.76 | 2.94 | 2.29 | 337,073 | — |
-| SONO | SONOS, INC. | piotroski | ✅ | 78% | 20.04 | 27.45 | 6.32 | 23.12 | 1.50 | 1.42 | 2M | — |
-| INGM | Ingram Micro Holding Corp | lynch | ✅ | 75% | 27.91 | 20.08 | 1.55 | 7.72 | 1.33 | 4.00 | 974,701 | — |
-| WRBY | Warby Parker Inc. | piotroski | ✅ | 78% | 19.13 | 1,913 | 6.51 | 0.45 | 2.35 | 0.96 | 4M | — |
-| INNV | InnovAge Holding Corp. | piotroski | ✅ | 78% | 9.68 | — | 5.58 | -1.08 | 1.05 | 1.23 | 383,230 | — |
-| DBD | Diebold Nixdorf, Incorporate | piotroski | ✅ | 78% | 49.20 | 19.37 | 1.66 | 8.60 | 1.30 | 2.50 | 103,541 | — |
-| NVST | Envista Holdings Corp | piotroski | ✅ | 89% | 23.32 | 83.27 | 1.27 | 1.51 | 2.38 | — | 2M | — |
-| SHC | SOTERA HEALTH COMPANY | piotroski | ✅ | 78% | 16.86 | 62.44 | 7.97 | 12.86 | 2.46 | 4.38 | 1M | — |
-| VREX | VAREX IMAGING CORPORATION | piotroski | ✅ | 78% | 18.29 | 203 | 1.55 | 0.73 | 3.37 | 1.15 | 414,945 | — |
-| UROY | URANIUM ROYALTY CORP. | graham | ▫️ | 67% | 2.27 | 7.84 | 1.01 | 12.87 | 5.94 | 0.19 | 4M | — |
-| UROY | URANIUM ROYALTY CORP. | greenblatt | ▫️ | 67% | 2.27 | 7.84 | 1.01 | 12.87 | 5.94 | 0.19 | 4M | — |
-| UROY | URANIUM ROYALTY CORP. | lynch | ▫️ | 50% | 2.27 | 7.84 | 1.01 | 12.87 | 5.94 | 0.19 | 4M | — |
-| UROY | URANIUM ROYALTY CORP. | netnet | ▫️ | 50% | 2.27 | 7.84 | 1.01 | 12.87 | 5.94 | 0.19 | 4M | — |
-| UROY | URANIUM ROYALTY CORP. | buffett | ▫️ | 33% | 2.27 | 7.84 | 1.01 | 12.87 | 5.94 | 0.19 | 4M | — |
-| UROY | URANIUM ROYALTY CORP. | piotroski | ▫️ | 33% | 2.27 | 7.84 | 1.01 | 12.87 | 5.94 | 0.19 | 4M | — |
-| UROY | URANIUM ROYALTY CORP. | custom | ▫️ | 0% | 2.27 | 7.84 | 1.01 | 12.87 | 5.94 | 0.19 | 4M | — |
-| ERIE | ERIE INDEMNITY COMPANY | greenblatt | ▫️ | 67% | 253 | — | — | 24.50 | 1.27 | 0.47 | 126,526 | — |
-| ERIE | ERIE INDEMNITY COMPANY | graham | ▫️ | 56% | 253 | — | — | 24.50 | 1.27 | 0.47 | 126,526 | — |
-| ERIE | ERIE INDEMNITY COMPANY | lynch | ▫️ | 50% | 253 | — | — | 24.50 | 1.27 | 0.47 | 126,526 | — |
-| ERIE | ERIE INDEMNITY COMPANY | piotroski | ▫️ | 44% | 253 | — | — | 24.50 | 1.27 | 0.47 | 126,526 | — |
-| ERIE | ERIE INDEMNITY COMPANY | netnet | ▫️ | 25% | 253 | — | — | 24.50 | 1.27 | 0.47 | 126,526 | — |
-| ERIE | ERIE INDEMNITY COMPANY | custom | ▫️ | 0% | 253 | — | — | 24.50 | 1.27 | 0.47 | 126,526 | — |
-| WLFC | WILLIS LEASE FINANCE CORP | graham | ▫️ | 78% | 37.54 | 2.44 | 0.40 | 17.18 | — | 4.85 | 88,474 | — |
-| WLFC | WILLIS LEASE FINANCE CORP | buffett | ▫️ | 67% | 37.54 | 2.44 | 0.40 | 17.18 | — | 4.85 | 88,474 | — |
-| WLFC | WILLIS LEASE FINANCE CORP | greenblatt | ▫️ | 67% | 37.54 | 2.44 | 0.40 | 17.18 | — | 4.85 | 88,474 | — |
-| WLFC | WILLIS LEASE FINANCE CORP | piotroski | ▫️ | 56% | 37.54 | 2.44 | 0.40 | 17.18 | — | 4.85 | 88,474 | — |
-| WLFC | WILLIS LEASE FINANCE CORP | lynch | ▫️ | 50% | 37.54 | 2.44 | 0.40 | 17.18 | — | 4.85 | 88,474 | — |
-| WLFC | WILLIS LEASE FINANCE CORP | netnet | ▫️ | 25% | 37.54 | 2.44 | 0.40 | 17.18 | — | 4.85 | 88,474 | — |
-| WLFC | WILLIS LEASE FINANCE CORP | custom | ▫️ | 0% | 37.54 | 2.44 | 0.40 | 17.18 | — | 4.85 | 88,474 | — |
-| SEIC | SEI INVESTMENTS COMPANY | graham | ▫️ | 67% | 102 | 18.05 | 5.28 | 29.22 | 3.29 | — | 512,740 | — |
-| SEIC | SEI INVESTMENTS COMPANY | greenblatt | ▫️ | 67% | 102 | 18.05 | 5.28 | 29.22 | 3.29 | — | 512,740 | — |
+| SOLV | SOLVENTUM CORPORATION | piotroski | ✅ | 89% | 88.56 | 9.97 | 3.07 | 30.82 | 1.23 | 1.83 | 3M | — |
+| TREE | LendingTree, Inc. | greenblatt | ✅ | 100% | 39.79 | 3.69 | 1.95 | 52.76 | 1.67 | 1.98 | 470,686 | — |
+| CRS | CARPENTER TECHNOLOGY CORPORA | piotroski | ✅ | 89% | 313 | 29.73 | 7.08 | 23.78 | 3.81 | 0.72 | 2M | — |
+| PLMR | Palomar Holdings, Inc. | piotroski | ✅ | 78% | 169 | 23.55 | 4.92 | 20.91 | — | 2.24 | 437,674 | — |
+| KFY | KORN FERRY | piotroski | ✅ | 100% | 67.45 | 12.92 | 1.80 | 14.06 | 1.94 | 1.06 | 2M | — |
+| KFY | KORN FERRY | lynch | ✅ | 75% | 67.45 | 12.92 | 1.80 | 14.06 | 1.94 | 1.06 | 2M | — |
+| CVSA | Covista Inc. | lynch | ✅ | 75% | 119 | 16.89 | 2.94 | 17.40 | 1.09 | 1.08 | 754,511 | — |
+| IBP | Installed Building Products, | piotroski | ✅ | 89% | 211 | 21.75 | 8.13 | 37.39 | 3.03 | 1.91 | 842,887 | — |
+| IBP | Installed Building Products, | lynch | ✅ | 75% | 211 | 21.75 | 8.13 | 37.39 | 3.03 | 1.91 | 842,887 | — |
+| CSTM | Constellium SE | piotroski | ✅ | 100% | 21.15 | 11.02 | 3.15 | 28.68 | 1.29 | 4.60 | 2M | — |
+| EFC | Ellington Financial Inc. | lynch | ✅ | 75% | 11.23 | 9.44 | 0.62 | 6.47 | — | 9.53 | 7M | — |
+| ORI | OLD REPUBLIC INTERNATIONAL C | piotroski | ✅ | 78% | 37.38 | 10.05 | 1.59 | 15.82 | — | 4.05 | 4M | — |
+| DY | DYCOM INDUSTRIES, INC. | lynch | ✅ | 75% | 183 | 19.17 | 2.90 | 15.12 | 2.74 | 2.22 | 586,280 | — |
+| FIZZ | National Beverage Corp. | buffett | ✅ | 83% | 35.12 | 17.92 | 5.17 | 28.89 | 4.39 | 0.34 | 447,850 | — |
+| SWX | Southwest Gas Holdings, Inc. | piotroski | ✅ | 78% | 81.07 | 13.33 | 1.48 | 11.10 | 1.28 | — | 1M | — |
+| TOST | Toast, Inc. | piotroski | ✅ | 78% | 33.02 | 58.96 | 9.44 | 16.10 | 2.75 | 0.48 | 16M | — |
+| RGA | REINSURANCE GROUP OF AMERICA | piotroski | ✅ | 78% | 245 | 13.84 | 1.21 | 8.78 | — | 10.63 | 1M | — |
+| INVH | Invitation Homes Inc. | piotroski | ✅ | 78% | 27.08 | 28.21 | 1.74 | 6.17 | — | 0.96 | 13M | — |
+| RGA | REINSURANCE GROUP OF AMERICA | lynch | ✅ | 75% | 245 | 13.84 | 1.21 | 8.78 | — | 10.63 | 1M | — |
+| GEO | The GEO Group, Inc. | piotroski | ✅ | 78% | 34.41 | 18.91 | 3.19 | 16.89 | 2.01 | — | 3M | — |
+| AXTA | AXALTA COATING SYSTEMS LTD. | lynch | ✅ | 75% | 36.74 | 21.11 | 3.40 | 16.11 | 2.06 | 2.22 | 2M | — |
+| STRA | Strategic Education, Inc. | graham | ✅ | 89% | 52.38 | 9.68 | 0.74 | 7.69 | 1.27 | 0.24 | 772,322 | — |
+| STRA | Strategic Education, Inc. | piotroski | ✅ | 89% | 52.38 | 9.68 | 0.74 | 7.69 | 1.27 | 0.24 | 772,322 | — |
+| BKU | BankUnited, Inc. | piotroski | ✅ | 89% | 37.25 | 10.55 | 0.91 | 8.79 | — | 10.47 | 2M | — |
+| WCC | WESCO International, Inc. | lynch | ✅ | 75% | 320 | 24.53 | 3.15 | 12.72 | 2.20 | 2.28 | 614,335 | — |
+| SBH | SALLY BEAUTY HOLDINGS, INC. | piotroski | ✅ | 89% | 17.20 | 8.51 | 1.91 | 22.51 | 2.37 | 2.27 | 4M | — |
+| R | RYDER SYSTEM INC | piotroski | ✅ | 100% | 269 | 22.54 | 3.69 | 16.35 | 0.89 | 4.37 | 433,159 | — |
+| RH | RH | greenblatt | ✅ | 100% | 60.92 | 9.65 | 19.90 | 206 | 1.19 | 78.80 | 3M | — |
+| RH | RH | piotroski | ✅ | 89% | 60.92 | 9.65 | 19.90 | 206 | 1.19 | 78.80 | 3M | — |
+| CRCT | Cricut, Inc. | piotroski | ✅ | 89% | 10.51 | 30.03 | 6.65 | 22.33 | 2.26 | 0.69 | 2M | — |
+| AMCX | AMC Global Media Inc. | piotroski | ✅ | 78% | 9.04 | 5.45 | 0.52 | 9.11 | 1.67 | 2.98 | 932,355 | — |
+| SONO | SONOS, INC. | piotroski | ✅ | 78% | 19.82 | 27.15 | 6.25 | 23.12 | 1.50 | 1.42 | 6M | — |
+| SLGN | SILGAN HOLDINGS INC | piotroski | ✅ | 78% | 37.20 | 13.78 | 1.75 | 12.68 | 1.22 | — | 1M | — |
+| INGM | Ingram Micro Holding Corp | lynch | ✅ | 75% | 28.03 | 20.17 | 1.55 | 7.72 | 1.33 | 4.00 | 7M | — |
+| FUL | FULLER H B CO | piotroski | ✅ | 78% | 45.57 | 16.57 | 1.26 | 7.59 | 1.70 | 1.59 | 816,362 | — |
+| HAYW | Hayward Holdings, Inc. | piotroski | ✅ | 100% | 15.12 | 22.24 | 2.11 | 9.51 | 2.94 | 0.98 | 4M | — |
+| RRX | REGAL REXNORD CORP | piotroski | ✅ | 78% | 169 | 40.21 | 1.64 | 4.08 | 2.15 | — | 1M | — |
+| SENS | Senseonics Holdings, Inc. | piotroski | ✅ | 78% | 11.81 | — | 8.07 | -113 | 4.83 | 1.07 | 898,692 | — |
+| ADT | ADT Inc. | piotroski | ✅ | 89% | 9.94 | — | — | 15.77 | 0.93 | 3.19 | 15M | — |
+| ANF | Abercrombie & Fitch Co. | piotroski | ▫️ | 67% | 179 | 17.11 | 6.18 | 36.11 | 1.49 | — | 2M | — |
+| ANF | Abercrombie & Fitch Co. | greenblatt | ▫️ | 67% | 179 | 17.11 | 6.18 | 36.11 | 1.49 | — | 2M | — |
+| ANF | Abercrombie & Fitch Co. | buffett | ▫️ | 50% | 179 | 17.11 | 6.18 | 36.11 | 1.49 | — | 2M | — |
+| ANF | Abercrombie & Fitch Co. | lynch | ▫️ | 50% | 179 | 17.11 | 6.18 | 36.11 | 1.49 | — | 2M | — |
+| ANF | Abercrombie & Fitch Co. | graham | ▫️ | 44% | 179 | 17.11 | 6.18 | 36.11 | 1.49 | — | 2M | — |
+| ANF | Abercrombie & Fitch Co. | netnet | ▫️ | 25% | 179 | 17.11 | 6.18 | 36.11 | 1.49 | — | 2M | — |
+| ANF | Abercrombie & Fitch Co. | custom | ▫️ | 0% | 179 | 17.11 | 6.18 | 36.11 | 1.49 | — | 2M | — |
+| SOLV | SOLVENTUM CORPORATION | greenblatt | ▫️ | 67% | 88.56 | 9.97 | 3.07 | 30.82 | 1.23 | 1.83 | 3M | — |
+| SOLV | SOLVENTUM CORPORATION | buffett | ▫️ | 50% | 88.56 | 9.97 | 3.07 | 30.82 | 1.23 | 1.83 | 3M | — |
+| SOLV | SOLVENTUM CORPORATION | lynch | ▫️ | 50% | 88.56 | 9.97 | 3.07 | 30.82 | 1.23 | 1.83 | 3M | — |
+| SOLV | SOLVENTUM CORPORATION | graham | ▫️ | 44% | 88.56 | 9.97 | 3.07 | 30.82 | 1.23 | 1.83 | 3M | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
