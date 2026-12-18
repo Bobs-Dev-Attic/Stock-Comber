@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-18 03:01 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-18 09:04 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **22** strategy matches passed.
+Screened **75** companies · **31** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| OTTR | OTTER TAIL CORPORATION | lynch | ✅ | 75% | 71.35 | 10.89 | 1.61 | 14.82 | 2.28 | — | 218,178 | — |
-| TRNO | Terreno Realty Corp | lynch | ✅ | 100% | 63.32 | 16.19 | 1.57 | 9.72 | — | 0.30 | 1M | — |
-| GFF | GRIFFON CORP | lynch | ✅ | 75% | 95.85 | 13.54 | 14.17 | 105 | 2.66 | 4.60 | 281,629 | — |
-| SFD | SMITHFIELD FOODS, INC. | graham | ✅ | 100% | 18.27 | 7.28 | 1.05 | 14.51 | 2.97 | — | 1M | — |
-| FCFS | FIRSTCASH HOLDINGS, INC. | piotroski | ✅ | 78% | 173 | 23.36 | 3.39 | 14.51 | 4.55 | 1.33 | 857,823 | — |
-| FCFS | FIRSTCASH HOLDINGS, INC. | lynch | ✅ | 75% | 173 | 23.36 | 3.39 | 14.51 | 4.55 | 1.33 | 857,823 | — |
-| PNR | Pentair plc | buffett | ✅ | 83% | 65.39 | 16.51 | 2.80 | 16.90 | 1.61 | 0.78 | 2M | — |
-| PNR | Pentair plc | piotroski | ✅ | 78% | 65.39 | 16.51 | 2.80 | 16.90 | 1.61 | 0.78 | 2M | — |
-| SKY | Champion Homes, Inc. | piotroski | ✅ | 89% | 93.44 | 25.53 | 3.36 | 13.15 | 2.48 | — | 387,038 | — |
-| TOST | Toast, Inc. | piotroski | ✅ | 78% | 32.31 | 57.70 | 9.23 | 16.10 | 2.75 | 0.48 | 6M | — |
-| TBB | AT&T INC. | piotroski | ✅ | 78% | 18.00 | 5.92 | 1.02 | 17.36 | 0.91 | — | 423,148 | — |
-| BCO | BRINK’S CO | piotroski | ✅ | 78% | 124 | 26.36 | 18.92 | 71.91 | 1.51 | 24.96 | 542,833 | — |
-| IMAX | IMAX Corporation | piotroski | ✅ | 78% | 49.41 | 78.43 | 8.12 | 10.32 | — | 1.38 | 751,188 | — |
-| NMRK | NEWMARK GROUP, INC. | piotroski | ✅ | 89% | 10.69 | 15.72 | 1.85 | 8.63 | 1.05 | 2.24 | 3M | — |
-| IEX | IDEX CORP | piotroski | ✅ | 78% | 227 | 35.42 | 4.24 | 12.00 | 2.86 | 0.72 | 769,969 | — |
-| MAS | Masco Corporation | piotroski | ✅ | 78% | 77.10 | 19.97 | — | -438 | 1.81 | -27.70 | 2M | — |
-| MIR | Mirion Technologies, Inc. | piotroski | ✅ | 78% | 19.11 | 174 | 2.67 | 1.54 | 2.83 | 0.90 | 3M | — |
-| AIOT | POWERFLEET, INC. | piotroski | ✅ | 78% | 2.04 | — | 0.57 | -4.32 | 1.13 | 1.00 | 2M | — |
-| ULS | UL Solutions Inc. | piotroski | ✅ | 78% | 77.97 | 48.73 | 12.54 | 25.75 | 1.32 | 1.29 | 437,596 | — |
-| WGO | WINNEBAGO INDUSTRIES, INC. | piotroski | ✅ | 78% | 22.99 | 19.00 | 0.53 | 2.79 | 2.17 | 0.70 | 2M | — |
-| VSAT | VIASAT, INC. | piotroski | ✅ | 78% | 62.50 | — | 1.81 | -0.73 | 2.41 | 2.25 | 2M | — |
-| SNDR | Schneider National, Inc. | piotroski | ✅ | 78% | 27.33 | 46.32 | 1.59 | 3.43 | 2.13 | 0.60 | 708,835 | — |
-| XZO | Exzeo Group, Inc. | greenblatt | ▫️ | 67% | 13.75 | 13.89 | 4.34 | 32.56 | 3.86 | 0.37 | 136,355 | — |
-| XZO | Exzeo Group, Inc. | buffett | ▫️ | 50% | 13.75 | 13.89 | 4.34 | 32.56 | 3.86 | 0.37 | 136,355 | — |
-| XZO | Exzeo Group, Inc. | lynch | ▫️ | 50% | 13.75 | 13.89 | 4.34 | 32.56 | 3.86 | 0.37 | 136,355 | — |
-| XZO | Exzeo Group, Inc. | netnet | ▫️ | 50% | 13.75 | 13.89 | 4.34 | 32.56 | 3.86 | 0.37 | 136,355 | — |
-| XZO | Exzeo Group, Inc. | graham | ▫️ | 44% | 13.75 | 13.89 | 4.34 | 32.56 | 3.86 | 0.37 | 136,355 | — |
-| XZO | Exzeo Group, Inc. | piotroski | ▫️ | 33% | 13.75 | 13.89 | 4.34 | 32.56 | 3.86 | 0.37 | 136,355 | — |
-| XZO | Exzeo Group, Inc. | custom | ▫️ | 0% | 13.75 | 13.89 | 4.34 | 32.56 | 3.86 | 0.37 | 136,355 | — |
-| UNIT | Uniti Group Inc. | greenblatt | ▫️ | 67% | 4.26 | 0.87 | 2.99 | 343 | 0.74 | 30.65 | 6M | — |
-| UNIT | Uniti Group Inc. | graham | ▫️ | 44% | 4.26 | 0.87 | 2.99 | 343 | 0.74 | 30.65 | 6M | — |
-| UNIT | Uniti Group Inc. | buffett | ▫️ | 33% | 4.26 | 0.87 | 2.99 | 343 | 0.74 | 30.65 | 6M | — |
-| UNIT | Uniti Group Inc. | lynch | ▫️ | 25% | 4.26 | 0.87 | 2.99 | 343 | 0.74 | 30.65 | 6M | — |
-| UNIT | Uniti Group Inc. | netnet | ▫️ | 25% | 4.26 | 0.87 | 2.99 | 343 | 0.74 | 30.65 | 6M | — |
-| UNIT | Uniti Group Inc. | piotroski | ▫️ | 22% | 4.26 | 0.87 | 2.99 | 343 | 0.74 | 30.65 | 6M | — |
-| UNIT | Uniti Group Inc. | custom | ▫️ | 0% | 4.26 | 0.87 | 2.99 | 343 | 0.74 | 30.65 | 6M | — |
-| OTTR | OTTER TAIL CORPORATION | graham | ▫️ | 78% | 71.35 | 10.89 | 1.61 | 14.82 | 2.28 | — | 218,178 | — |
-| OTTR | OTTER TAIL CORPORATION | piotroski | ▫️ | 67% | 71.35 | 10.89 | 1.61 | 14.82 | 2.28 | — | 218,178 | — |
-| OTTR | OTTER TAIL CORPORATION | greenblatt | ▫️ | 67% | 71.35 | 10.89 | 1.61 | 14.82 | 2.28 | — | 218,178 | — |
-| OTTR | OTTER TAIL CORPORATION | buffett | ▫️ | 50% | 71.35 | 10.89 | 1.61 | 14.82 | 2.28 | — | 218,178 | — |
-| OTTR | OTTER TAIL CORPORATION | netnet | ▫️ | 25% | 71.35 | 10.89 | 1.61 | 14.82 | 2.28 | — | 218,178 | — |
-| OTTR | OTTER TAIL CORPORATION | custom | ▫️ | 0% | 71.35 | 10.89 | 1.61 | 14.82 | 2.28 | — | 218,178 | — |
-| TRNO | Terreno Realty Corp | piotroski | ▫️ | 56% | 63.32 | 16.19 | 1.57 | 9.72 | — | 0.30 | 1M | — |
-| TRNO | Terreno Realty Corp | buffett | ▫️ | 50% | 63.32 | 16.19 | 1.57 | 9.72 | — | 0.30 | 1M | — |
-| TRNO | Terreno Realty Corp | graham | ▫️ | 33% | 63.32 | 16.19 | 1.57 | 9.72 | — | 0.30 | 1M | — |
-| TRNO | Terreno Realty Corp | greenblatt | ▫️ | 33% | 63.32 | 16.19 | 1.57 | 9.72 | — | 0.30 | 1M | — |
-| TRNO | Terreno Realty Corp | netnet | ▫️ | 25% | 63.32 | 16.19 | 1.57 | 9.72 | — | 0.30 | 1M | — |
-| TRNO | Terreno Realty Corp | custom | ▫️ | 0% | 63.32 | 16.19 | 1.57 | 9.72 | — | 0.30 | 1M | — |
-| GFF | GRIFFON CORP | buffett | ▫️ | 67% | 95.85 | 13.54 | 14.17 | 105 | 2.66 | 4.60 | 281,629 | — |
-| GFF | GRIFFON CORP | piotroski | ▫️ | 67% | 95.85 | 13.54 | 14.17 | 105 | 2.66 | 4.60 | 281,629 | — |
+| UVXY | PROSHARES TRUST II | greenblatt | ✅ | 100% | 19.31 | 1.40 | 0.42 | 29.91 | — | 0.06 | 9M | — |
+| SPIR | SPIRE GLOBAL, INC. | greenblatt | ✅ | 100% | 7.17 | 4.81 | 2.03 | 45.43 | 1.30 | 0.87 | 673,424 | — |
+| NAGE | NIAGEN BIOSCIENCE, INC. | greenblatt | ✅ | 100% | 1.92 | 9.60 | 2.14 | 22.71 | 4.86 | 0.39 | 614,733 | — |
+| XPEL | XPEL, INC. | buffett | ✅ | 100% | 35.51 | 19.19 | 3.51 | 18.28 | 3.25 | 0.35 | 904,397 | — |
+| XPEL | XPEL, INC. | lynch | ✅ | 100% | 35.51 | 19.19 | 3.51 | 18.28 | 3.25 | 0.35 | 904,397 | — |
+| GMED | GLOBUS MEDICAL, INC. | piotroski | ✅ | 100% | 77.23 | 19.70 | 2.31 | 11.76 | 4.26 | 0.16 | 1M | — |
+| GMED | GLOBUS MEDICAL, INC. | lynch | ✅ | 100% | 77.23 | 19.70 | 2.31 | 11.76 | 4.26 | 0.16 | 1M | — |
+| FICO | Fair Isaac Corp | piotroski | ✅ | 89% | 633 | 17.43 | — | -21.56 | 0.99 | -1.54 | 684,256 | — |
+| FICO | Fair Isaac Corp | lynch | ✅ | 75% | 633 | 17.43 | — | -21.56 | 0.99 | -1.54 | 684,256 | — |
+| FRPT | FRESHPET, INC. | piotroski | ✅ | 89% | 62.36 | 23.62 | 2.89 | 11.51 | 5.54 | 0.47 | 1M | — |
+| SREA | SEMPRA | lynch | ✅ | 75% | 17.88 | 6.50 | 0.37 | 5.81 | 1.59 | — | 253,075 | — |
+| MEDP | Medpace Holdings, Inc. | buffett | ✅ | 83% | 631 | 41.30 | 40.59 | 98.27 | 0.74 | 3.30 | 119,673 | — |
+| MEDP | Medpace Holdings, Inc. | piotroski | ✅ | 78% | 631 | 41.30 | 40.59 | 98.27 | 0.74 | 3.30 | 119,673 | — |
+| ADUS | Addus HomeCare Corp | lynch | ✅ | 100% | 119 | 22.74 | 2.01 | 8.84 | 1.80 | 0.32 | 201,980 | — |
+| ADUS | Addus HomeCare Corp | piotroski | ✅ | 89% | 119 | 22.74 | 2.01 | 8.84 | 1.80 | 0.32 | 201,980 | — |
+| ATLC | Atlanticus Holdings Corporat | greenblatt | ✅ | 100% | 74.55 | 12.51 | 2.35 | 20.08 | — | 11.47 | 133,168 | — |
+| OPY | OPPENHEIMER HOLDINGS INC. | piotroski | ✅ | 78% | 81.61 | 6.26 | 0.94 | 15.08 | — | 2.77 | 52,724 | — |
+| LNC | LINCOLN NATIONAL CORPORATION | lynch | ✅ | 75% | 37.82 | 6.49 | 0.65 | 10.79 | — | 37.25 | 3M | — |
+| EHC | Encompass Health Corporation | piotroski | ✅ | 100% | 127 | 22.84 | 5.30 | 23.22 | 1.08 | 1.56 | 778,006 | — |
+| KLIC | KULICKE AND SOFFA INDUSTRIES | piotroski | ✅ | 78% | 62.37 | 18.24 | 3.39 | 18.59 | 3.37 | 0.47 | 724,755 | — |
+| CW | CURTISS-WRIGHT CORPORATION | piotroski | ✅ | 89% | 487 | 37.87 | 7.24 | 19.11 | 1.44 | 1.06 | 292,696 | — |
+| NBIX | NEUROCRINE BIOSCIENCES, INC. | piotroski | ✅ | 78% | 162 | 34.69 | 5.10 | 14.71 | 3.39 | 0.42 | 2M | — |
+| CRCT | Cricut, Inc. | piotroski | ✅ | 89% | 10.39 | 29.69 | 6.57 | 22.33 | 2.26 | 0.69 | 1M | — |
+| AMCR | Amcor plc | piotroski | ✅ | 89% | 40.48 | 17.01 | 1.59 | 9.38 | 1.25 | 2.15 | 6M | — |
+| TRU | TransUnion | piotroski | ✅ | 100% | 70.26 | 30.28 | 3.11 | 10.26 | 1.75 | 1.48 | 2M | — |
+| SITE | SiteOne Landscape Supply, In | piotroski | ✅ | 89% | 113 | 33.45 | 3.06 | 9.15 | 2.47 | 0.93 | 787,829 | — |
+| MKSI | MKS INC. | piotroski | ✅ | 89% | 218 | 49.80 | 5.42 | 10.85 | 2.71 | 2.24 | 1M | — |
+| PRLB | Proto Labs, Inc. | piotroski | ✅ | 89% | 74.69 | 84.88 | 2.69 | 3.15 | 3.49 | 0.13 | 228,425 | — |
+| BNED | BARNES & NOBLE EDUCATION, IN | piotroski | ✅ | 89% | 16.68 | 34.04 | 1.96 | 5.73 | 1.71 | 1.51 | 380,152 | — |
+| TRLV | TRULIEVE CANNABIS CORP. | piotroski | ✅ | 89% | 10.97 | — | 1.84 | -10.70 | 4.43 | 1.36 | 2M | — |
+| ALGM | ALLEGRO MICROSYSTEMS, INC. | piotroski | ✅ | 78% | 34.59 | — | 6.70 | -1.56 | 3.45 | 0.48 | 3M | — |
+| UVXY | PROSHARES TRUST II | lynch | ▫️ | 50% | 19.31 | 1.40 | 0.42 | 29.91 | — | 0.06 | 9M | — |
+| UVXY | PROSHARES TRUST II | graham | ▫️ | 44% | 19.31 | 1.40 | 0.42 | 29.91 | — | 0.06 | 9M | — |
+| UVXY | PROSHARES TRUST II | buffett | ▫️ | 33% | 19.31 | 1.40 | 0.42 | 29.91 | — | 0.06 | 9M | — |
+| UVXY | PROSHARES TRUST II | piotroski | ▫️ | 33% | 19.31 | 1.40 | 0.42 | 29.91 | — | 0.06 | 9M | — |
+| UVXY | PROSHARES TRUST II | netnet | ▫️ | 25% | 19.31 | 1.40 | 0.42 | 29.91 | — | 0.06 | 9M | — |
+| UVXY | PROSHARES TRUST II | custom | ▫️ | 0% | 19.31 | 1.40 | 0.42 | 29.91 | — | 0.06 | 9M | — |
+| SPIR | SPIRE GLOBAL, INC. | piotroski | ▫️ | 56% | 7.17 | 4.81 | 2.03 | 45.43 | 1.30 | 0.87 | 673,424 | — |
+| SPIR | SPIRE GLOBAL, INC. | graham | ▫️ | 44% | 7.17 | 4.81 | 2.03 | 45.43 | 1.30 | 0.87 | 673,424 | — |
+| SPIR | SPIRE GLOBAL, INC. | buffett | ▫️ | 33% | 7.17 | 4.81 | 2.03 | 45.43 | 1.30 | 0.87 | 673,424 | — |
+| SPIR | SPIRE GLOBAL, INC. | lynch | ▫️ | 25% | 7.17 | 4.81 | 2.03 | 45.43 | 1.30 | 0.87 | 673,424 | — |
+| SPIR | SPIRE GLOBAL, INC. | netnet | ▫️ | 25% | 7.17 | 4.81 | 2.03 | 45.43 | 1.30 | 0.87 | 673,424 | — |
+| SPIR | SPIRE GLOBAL, INC. | custom | ▫️ | 0% | 7.17 | 4.81 | 2.03 | 45.43 | 1.30 | 0.87 | 673,424 | — |
+| NAGE | NIAGEN BIOSCIENCE, INC. | piotroski | ▫️ | 67% | 1.92 | 9.60 | 2.14 | 22.71 | 4.86 | 0.39 | 614,733 | — |
+| NAGE | NIAGEN BIOSCIENCE, INC. | graham | ▫️ | 56% | 1.92 | 9.60 | 2.14 | 22.71 | 4.86 | 0.39 | 614,733 | — |
+| NAGE | NIAGEN BIOSCIENCE, INC. | buffett | ▫️ | 50% | 1.92 | 9.60 | 2.14 | 22.71 | 4.86 | 0.39 | 614,733 | — |
+| NAGE | NIAGEN BIOSCIENCE, INC. | lynch | ▫️ | 50% | 1.92 | 9.60 | 2.14 | 22.71 | 4.86 | 0.39 | 614,733 | — |
+| NAGE | NIAGEN BIOSCIENCE, INC. | netnet | ▫️ | 50% | 1.92 | 9.60 | 2.14 | 22.71 | 4.86 | 0.39 | 614,733 | — |
+| NAGE | NIAGEN BIOSCIENCE, INC. | custom | ▫️ | 0% | 1.92 | 9.60 | 2.14 | 22.71 | 4.86 | 0.39 | 614,733 | — |
+| LIF | Life360, Inc. | piotroski | ▫️ | 67% | 37.85 | 21.38 | 5.88 | 27.51 | 6.26 | 0.75 | 833,658 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
