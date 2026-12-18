@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-UVXY,PROSHARES TRUST II,greenblatt,True,3,3,100.0,19.31,1.40,0.42,29.91,—,0.06,120,9M,—
-SPIR,"SPIRE GLOBAL, INC.",greenblatt,True,3,3,100.0,7.17,4.81,2.03,45.43,1.30,0.87,10.89,"673,424",—
-NAGE,"NIAGEN BIOSCIENCE, INC.",greenblatt,True,3,3,100.0,1.92,9.60,2.14,22.71,4.86,0.39,2.01,"614,733",—
-XPEL,"XPEL, INC.",buffett,True,6,6,100.0,35.51,19.19,3.51,18.28,3.25,0.35,20.53,"904,397",—
-XPEL,"XPEL, INC.",lynch,True,4,4,100.0,35.51,19.19,3.51,18.28,3.25,0.35,20.53,"904,397",—
-GMED,"GLOBUS MEDICAL, INC.",piotroski,True,9,9,100.0,77.23,19.70,2.31,11.76,4.26,0.16,54.25,1M,—
-GMED,"GLOBUS MEDICAL, INC.",lynch,True,4,4,100.0,77.23,19.70,2.31,11.76,4.26,0.16,54.25,1M,—
-FICO,Fair Isaac Corp,piotroski,True,8,9,88.9,633,17.43,—,-21.56,0.99,-1.54,—,"684,256",—
-FICO,Fair Isaac Corp,lynch,True,3,4,75.0,633,17.43,—,-21.56,0.99,-1.54,—,"684,256",—
-FRPT,"FRESHPET, INC.",piotroski,True,8,9,88.9,62.36,23.62,2.89,11.51,5.54,0.47,35.79,1M,—
-SREA,SEMPRA,lynch,True,3,4,75.0,17.88,6.50,0.37,5.81,1.59,—,54.68,"253,075",—
-MEDP,"Medpace Holdings, Inc.",buffett,True,5,6,83.3,631,41.30,40.59,98.27,0.74,3.30,73.11,"119,673",—
-MEDP,"Medpace Holdings, Inc.",piotroski,True,7,9,77.8,631,41.30,40.59,98.27,0.74,3.30,73.11,"119,673",—
-ADUS,Addus HomeCare Corp,lynch,True,4,4,100.0,119,22.74,2.01,8.84,1.80,0.32,83.25,"201,980",—
-ADUS,Addus HomeCare Corp,piotroski,True,8,9,88.9,119,22.74,2.01,8.84,1.80,0.32,83.25,"201,980",—
-ATLC,Atlanticus Holdings Corporation,greenblatt,True,3,3,100.0,74.55,12.51,2.35,20.08,—,11.47,65.25,"133,168",—
-OPY,OPPENHEIMER HOLDINGS INC.,piotroski,True,7,9,77.8,81.61,6.26,0.94,15.08,—,2.77,159,"52,724",—
-LNC,LINCOLN NATIONAL CORPORATION,lynch,True,3,4,75.0,37.82,6.49,0.65,10.79,—,37.25,87.69,3M,—
-EHC,Encompass Health Corporation,piotroski,True,9,9,100.0,127,22.84,5.30,23.22,1.08,1.56,54.53,"778,006",—
-KLIC,"KULICKE AND SOFFA INDUSTRIES, INC.",piotroski,True,7,9,77.8,62.37,18.24,3.39,18.59,3.37,0.47,37.61,"724,755",—
+HLNE,HAMILTON LANE INC,buffett,True,5,6,83.3,75.23,—,—,27.23,—,0.92,—,"591,261",—
+TOL,"Toll Brothers, Inc.",lynch,True,4,4,100.0,130,9.63,1.57,16.28,—,0.75,159,2M,—
+TOL,"Toll Brothers, Inc.",buffett,True,5,6,83.3,130,9.63,1.57,16.28,—,0.75,159,2M,—
+PARR,"Par Pacific Holdings, Inc.",piotroski,True,7,9,77.8,65.28,9.12,2.23,24.44,1.61,1.51,68.70,"123,568",—
+KFY,KORN FERRY,piotroski,True,9,9,100.0,69.04,13.23,1.84,14.06,1.94,1.06,66.42,"185,550",—
+KFY,KORN FERRY,lynch,True,3,4,75.0,69.04,13.23,1.84,14.06,1.94,1.06,66.42,"185,550",—
+BANC,"BANC OF CALIFORNIA, INC.",piotroski,True,7,9,77.8,14.41,12.32,0.66,6.47,—,8.83,24.01,"772,097",—
+WMG,Warner Music Group Corp.,piotroski,True,8,9,88.9,32.51,—,—,79.51,0.74,10.33,—,"658,369",—
+LMB,"LIMBACH HOLDINGS, INC.",piotroski,True,7,9,77.8,55.95,17.32,3.45,19.97,1.44,0.95,34.31,"79,043",—
+LMB,"LIMBACH HOLDINGS, INC.",lynch,True,3,4,75.0,55.95,17.32,3.45,19.97,1.44,0.95,34.31,"79,043",—
+FTDR,"Frontdoor, Inc.",piotroski,True,8,9,88.9,90.03,26.32,27.71,105,1.55,—,15.81,"129,963",—
+FTDR,"Frontdoor, Inc.",buffett,True,5,6,83.3,90.03,26.32,27.71,105,1.55,—,15.81,"129,963",—
+HALO,"HALOZYME THERAPEUTICS, INC.",buffett,True,5,6,83.3,102,39.88,259,649,4.66,50.73,4.76,"277,671",—
+SKY,"Champion Homes, Inc.",piotroski,True,8,9,88.9,93.44,25.53,3.36,13.15,2.48,—,47.88,"387,041",—
+HRB,H&R BLOCK INC,greenblatt,True,3,3,100.0,46.86,8.28,51.40,624,1.13,26.72,10.78,2M,—
+HRB,H&R BLOCK INC,piotroski,True,8,9,88.9,46.86,8.28,51.40,624,1.13,26.72,10.78,2M,—
+OHI,"OMEGA HEALTHCARE INVESTORS, INC.",piotroski,True,7,9,77.8,48.26,24.87,2.84,11.39,—,0.89,27.23,"593,529",—
+OHI,"OMEGA HEALTHCARE INVESTORS, INC.",lynch,True,3,4,75.0,48.26,24.87,2.84,11.39,—,0.89,27.23,"593,529",—
+UMBF,UMB FINANCIAL CORP,lynch,True,3,4,75.0,115,12.34,1.10,9.13,—,8.50,148,"858,167",—
+DCI,"DONALDSON COMPANY, INC.",buffett,True,5,6,83.3,86.98,22.59,5.81,25.72,2.08,1.26,36.01,"210,478",—
+INVH,Invitation Homes Inc.,piotroski,True,7,9,77.8,27.13,28.26,1.75,6.17,—,0.96,18.32,7M,—
+AXTA,AXALTA COATING SYSTEMS LTD.,lynch,True,3,4,75.0,37.15,21.35,3.44,16.11,2.06,2.22,20.57,"345,242",—
 CW,CURTISS-WRIGHT CORPORATION,piotroski,True,8,9,88.9,487,37.87,7.24,19.11,1.44,1.06,140,"292,696",—
-NBIX,"NEUROCRINE BIOSCIENCES, INC.",piotroski,True,7,9,77.8,162,34.69,5.10,14.71,3.39,0.42,57.75,2M,—
-CRCT,"Cricut, Inc.",piotroski,True,8,9,88.9,10.39,29.69,6.57,22.33,2.26,0.69,3.53,1M,—
-AMCR,Amcor plc,piotroski,True,8,9,88.9,40.48,17.01,1.59,9.38,1.25,2.15,36.90,6M,—
-TRU,TransUnion,piotroski,True,9,9,100.0,70.26,30.28,3.11,10.26,1.75,1.48,34.33,2M,—
-SITE,"SiteOne Landscape Supply, Inc.",piotroski,True,8,9,88.9,113,33.45,3.06,9.15,2.47,0.93,52.83,"787,829",—
-MKSI,MKS INC.,piotroski,True,8,9,88.9,218,49.80,5.42,10.85,2.71,2.24,62.84,1M,—
-PRLB,"Proto Labs, Inc.",piotroski,True,8,9,88.9,74.69,84.88,2.69,3.15,3.49,0.13,23.46,"228,425",—
-BNED,"BARNES & NOBLE EDUCATION, INC.",piotroski,True,8,9,88.9,16.68,34.04,1.96,5.73,1.71,1.51,9.68,"380,152",—
-TRLV,TRULIEVE CANNABIS CORP.,piotroski,True,8,9,88.9,10.97,—,1.84,-10.70,4.43,1.36,—,2M,—
-ALGM,"ALLEGRO MICROSYSTEMS, INC.",piotroski,True,7,9,77.8,34.59,—,6.70,-1.56,3.45,0.48,—,3M,—
-UVXY,PROSHARES TRUST II,lynch,False,2,4,50.0,19.31,1.40,0.42,29.91,—,0.06,120,9M,—
-UVXY,PROSHARES TRUST II,graham,False,4,9,44.4,19.31,1.40,0.42,29.91,—,0.06,120,9M,—
-UVXY,PROSHARES TRUST II,buffett,False,2,6,33.3,19.31,1.40,0.42,29.91,—,0.06,120,9M,—
-UVXY,PROSHARES TRUST II,piotroski,False,3,9,33.3,19.31,1.40,0.42,29.91,—,0.06,120,9M,—
-UVXY,PROSHARES TRUST II,netnet,False,1,4,25.0,19.31,1.40,0.42,29.91,—,0.06,120,9M,—
-UVXY,PROSHARES TRUST II,custom,False,0,0,0.0,19.31,1.40,0.42,29.91,—,0.06,120,9M,—
-SPIR,"SPIRE GLOBAL, INC.",piotroski,False,5,9,55.6,7.17,4.81,2.03,45.43,1.30,0.87,10.89,"673,424",—
-SPIR,"SPIRE GLOBAL, INC.",graham,False,4,9,44.4,7.17,4.81,2.03,45.43,1.30,0.87,10.89,"673,424",—
-SPIR,"SPIRE GLOBAL, INC.",buffett,False,2,6,33.3,7.17,4.81,2.03,45.43,1.30,0.87,10.89,"673,424",—
-SPIR,"SPIRE GLOBAL, INC.",lynch,False,1,4,25.0,7.17,4.81,2.03,45.43,1.30,0.87,10.89,"673,424",—
-SPIR,"SPIRE GLOBAL, INC.",netnet,False,1,4,25.0,7.17,4.81,2.03,45.43,1.30,0.87,10.89,"673,424",—
-SPIR,"SPIRE GLOBAL, INC.",custom,False,0,0,0.0,7.17,4.81,2.03,45.43,1.30,0.87,10.89,"673,424",—
-NAGE,"NIAGEN BIOSCIENCE, INC.",piotroski,False,6,9,66.7,1.92,9.60,2.14,22.71,4.86,0.39,2.01,"614,733",—
-NAGE,"NIAGEN BIOSCIENCE, INC.",graham,False,5,9,55.6,1.92,9.60,2.14,22.71,4.86,0.39,2.01,"614,733",—
-NAGE,"NIAGEN BIOSCIENCE, INC.",buffett,False,3,6,50.0,1.92,9.60,2.14,22.71,4.86,0.39,2.01,"614,733",—
-NAGE,"NIAGEN BIOSCIENCE, INC.",lynch,False,2,4,50.0,1.92,9.60,2.14,22.71,4.86,0.39,2.01,"614,733",—
-NAGE,"NIAGEN BIOSCIENCE, INC.",netnet,False,2,4,50.0,1.92,9.60,2.14,22.71,4.86,0.39,2.01,"614,733",—
-NAGE,"NIAGEN BIOSCIENCE, INC.",custom,False,0,0,0.0,1.92,9.60,2.14,22.71,4.86,0.39,2.01,"614,733",—
-LIF,"Life360, Inc.",piotroski,False,6,9,66.7,37.85,21.38,5.88,27.51,6.26,0.75,16.01,"833,658",—
+SIG,SIGNET JEWELERS LIMITED,piotroski,True,8,9,88.9,98.55,13.92,2.09,14.97,1.60,2.03,86.77,"440,479",—
+SBH,"SALLY BEAUTY HOLDINGS, INC.",piotroski,True,8,9,88.9,16.99,8.41,1.89,22.51,2.37,2.27,20.22,1M,—
+TTC,THE TORO COMPANY,piotroski,True,8,9,88.9,94.60,23.65,6.82,28.84,1.42,—,35.33,"203,307",—
+FAF,FIRST AMERICAN FINANCIAL CORPORATION,piotroski,True,8,9,88.9,57.98,9.66,1.09,11.31,—,1.95,84.61,"801,988",—
+AMCX,AMC Global Media Inc.,piotroski,True,7,9,77.8,8.58,5.17,0.49,9.11,1.67,2.98,25.46,"489,810",—
+JJSF,J&J SNACK FOODS CORP.,piotroski,True,7,9,77.8,92.17,24.38,1.91,7.84,2.29,—,64.01,"27,105",—
+HCSG,"HEALTHCARE SERVICES GROUP, INC.",piotroski,True,9,9,100.0,25.28,31.21,3.62,11.58,3.38,—,11.28,"78,239",—
+SPHR,SPHERE ENTERTAINMENT CO.,piotroski,True,7,9,77.8,141,190,2.85,1.50,1.09,0.89,28.65,"87,078",—
+MMI,"MARCUS & MILLICHAP, INC.",piotroski,True,7,9,77.8,21.30,—,1.38,-0.32,2.55,0.37,—,"28,932",—
+PTON,"Peloton Interactive, Inc.",piotroski,True,8,9,88.9,5.60,40.00,—,-45.24,2.84,-15.72,—,9M,—
+CTRI,"Centuri Holdings, Inc.",piotroski,True,7,9,77.8,24.54,98.16,2.54,2.57,1.78,1.75,7.37,3M,—
+TLYS,"TILLY’S, INC.",piotroski,True,7,9,77.8,2.61,—,0.92,-20.50,1.25,2.65,—,"288,730",—
+HLNE,HAMILTON LANE INC,greenblatt,False,2,3,66.7,75.23,—,—,27.23,—,0.92,—,"591,261",—
+HLNE,HAMILTON LANE INC,piotroski,False,5,9,55.6,75.23,—,—,27.23,—,0.92,—,"591,261",—
+HLNE,HAMILTON LANE INC,lynch,False,2,4,50.0,75.23,—,—,27.23,—,0.92,—,"591,261",—
+HLNE,HAMILTON LANE INC,graham,False,4,9,44.4,75.23,—,—,27.23,—,0.92,—,"591,261",—
+HLNE,HAMILTON LANE INC,netnet,False,1,4,25.0,75.23,—,—,27.23,—,0.92,—,"591,261",—
+HLNE,HAMILTON LANE INC,custom,False,0,0,0.0,75.23,—,—,27.23,—,0.92,—,"591,261",—
+TOL,"Toll Brothers, Inc.",graham,False,6,9,66.7,130,9.63,1.57,16.28,—,0.75,159,2M,—
+TOL,"Toll Brothers, Inc.",greenblatt,False,2,3,66.7,130,9.63,1.57,16.28,—,0.75,159,2M,—
+TOL,"Toll Brothers, Inc.",piotroski,False,4,9,44.4,130,9.63,1.57,16.28,—,0.75,159,2M,—
+TOL,"Toll Brothers, Inc.",netnet,False,1,4,25.0,130,9.63,1.57,16.28,—,0.75,159,2M,—
+TOL,"Toll Brothers, Inc.",custom,False,0,0,0.0,130,9.63,1.57,16.28,—,0.75,159,2M,—
+PARR,"Par Pacific Holdings, Inc.",greenblatt,False,2,3,66.7,65.28,9.12,2.23,24.44,1.61,1.51,68.70,"123,568",—
+PARR,"Par Pacific Holdings, Inc.",graham,False,4,9,44.4,65.28,9.12,2.23,24.44,1.61,1.51,68.70,"123,568",—
+PARR,"Par Pacific Holdings, Inc.",lynch,False,1,4,25.0,65.28,9.12,2.23,24.44,1.61,1.51,68.70,"123,568",—
+PARR,"Par Pacific Holdings, Inc.",netnet,False,1,4,25.0,65.28,9.12,2.23,24.44,1.61,1.51,68.70,"123,568",—
