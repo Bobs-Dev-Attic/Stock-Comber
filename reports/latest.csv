@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-SOLV,SOLVENTUM CORPORATION,piotroski,True,8,9,88.9,88.56,9.97,3.07,30.82,1.23,1.83,75.86,3M,—
-TREE,"LendingTree, Inc.",greenblatt,True,3,3,100.0,39.79,3.69,1.95,52.76,1.67,1.98,70.33,"470,686",—
-CRS,CARPENTER TECHNOLOGY CORPORATION,piotroski,True,8,9,88.9,313,29.73,7.08,23.78,3.81,0.72,102,2M,—
-PLMR,"Palomar Holdings, Inc.",piotroski,True,7,9,77.8,169,23.55,4.92,20.91,—,2.24,74.38,"437,674",—
-KFY,KORN FERRY,piotroski,True,9,9,100.0,67.45,12.92,1.80,14.06,1.94,1.06,66.42,2M,—
-KFY,KORN FERRY,lynch,True,3,4,75.0,67.45,12.92,1.80,14.06,1.94,1.06,66.42,2M,—
+CF,"CF INDUSTRIES HOLDINGS, INC.",greenblatt,True,3,3,100.0,109,12.15,3.65,37.16,3.37,—,77.59,6M,—
+CF,"CF INDUSTRIES HOLDINGS, INC.",piotroski,True,8,9,88.9,109,12.15,3.65,37.16,3.37,—,77.59,6M,—
+CF,"CF INDUSTRIES HOLDINGS, INC.",buffett,True,5,6,83.3,109,12.15,3.65,37.16,3.37,—,77.59,6M,—
+CF,"CF INDUSTRIES HOLDINGS, INC.",lynch,True,3,4,75.0,109,12.15,3.65,37.16,3.37,—,77.59,6M,—
+BBW,BUILD-A-BEAR WORKSHOP INC,greenblatt,True,3,3,100.0,19.99,5.01,1.69,33.67,1.55,—,32.62,"850,340",—
+SON,Sonoco Products Company,piotroski,True,8,9,88.9,43.48,4.32,1.20,27.75,1.05,2.08,90.68,3M,—
+SON,Sonoco Products Company,lynch,True,3,4,75.0,43.48,4.32,1.20,27.75,1.05,2.08,90.68,3M,—
+OLED,UNIVERSAL DISPLAY CORPORATION,piotroski,True,7,9,77.8,73.63,14.49,1.99,13.75,10.06,0.12,64.99,2M,—
+WING,WINGSTOP INC.,lynch,True,4,4,100.0,157,25.33,—,-23.65,3.26,-1.94,—,1M,—
+ALSN,"ALLISON TRANSMISSION HOLDINGS, INC.",buffett,True,5,6,83.3,122,16.67,5.56,33.37,4.85,2.26,60.19,2M,—
+LII,LENNOX INTERNATIONAL INC,lynch,True,3,4,75.0,346,15.17,10.53,69.28,1.60,2.51,130,"700,109",—
 CVSA,Covista Inc.,lynch,True,3,4,75.0,119,16.89,2.94,17.40,1.09,1.08,80.09,"754,511",—
-IBP,"Installed Building Products, Inc.",piotroski,True,8,9,88.9,211,21.75,8.13,37.39,3.03,1.91,75.33,"842,887",—
-IBP,"Installed Building Products, Inc.",lynch,True,3,4,75.0,211,21.75,8.13,37.39,3.03,1.91,75.33,"842,887",—
-CSTM,Constellium SE,piotroski,True,9,9,100.0,21.15,11.02,3.15,28.68,1.29,4.60,17.02,2M,—
-EFC,Ellington Financial Inc.,lynch,True,3,4,75.0,11.23,9.44,0.62,6.47,—,9.53,22.10,7M,—
-ORI,OLD REPUBLIC INTERNATIONAL CORP,piotroski,True,7,9,77.8,37.38,10.05,1.59,15.82,—,4.05,44.38,4M,—
-DY,"DYCOM INDUSTRIES, INC.",lynch,True,3,4,75.0,183,19.17,2.90,15.12,2.74,2.22,117,"586,280",—
-FIZZ,National Beverage Corp.,buffett,True,5,6,83.3,35.12,17.92,5.17,28.89,4.39,0.34,17.30,"447,850",—
-SWX,"Southwest Gas Holdings, Inc.",piotroski,True,7,9,77.8,81.07,13.33,1.48,11.10,1.28,—,86.55,1M,—
-TOST,"Toast, Inc.",piotroski,True,7,9,77.8,33.02,58.96,9.44,16.10,2.75,0.48,6.64,16M,—
-RGA,"REINSURANCE GROUP OF AMERICA, INCORPORATED",piotroski,True,7,9,77.8,245,13.84,1.21,8.78,—,10.63,283,1M,—
-INVH,Invitation Homes Inc.,piotroski,True,7,9,77.8,27.08,28.21,1.74,6.17,—,0.96,18.32,13M,—
-RGA,"REINSURANCE GROUP OF AMERICA, INCORPORATED",lynch,True,3,4,75.0,245,13.84,1.21,8.78,—,10.63,283,1M,—
-GEO,"The GEO Group, Inc.",piotroski,True,7,9,77.8,34.41,18.91,3.19,16.89,2.01,—,21.01,3M,—
-AXTA,AXALTA COATING SYSTEMS LTD.,lynch,True,3,4,75.0,36.74,21.11,3.40,16.11,2.06,2.22,20.57,2M,—
-STRA,"Strategic Education, Inc.",graham,True,8,9,88.9,52.38,9.68,0.74,7.69,1.27,0.24,92.54,"772,322",—
-STRA,"Strategic Education, Inc.",piotroski,True,8,9,88.9,52.38,9.68,0.74,7.69,1.27,0.24,92.54,"772,322",—
-BKU,"BankUnited, Inc.",piotroski,True,8,9,88.9,37.25,10.55,0.91,8.79,—,10.47,57.13,2M,—
-WCC,"WESCO International, Inc.",lynch,True,3,4,75.0,320,24.53,3.15,12.72,2.20,2.28,173,"614,335",—
+SSD,"Simpson Manufacturing Co., Inc.",buffett,True,5,6,83.3,182,22.07,3.75,17.00,3.54,0.51,94.81,"597,944",—
+SSD,"Simpson Manufacturing Co., Inc.",piotroski,True,7,9,77.8,182,22.07,3.75,17.00,3.54,0.51,94.81,"597,944",—
+WMG,Warner Music Group Corp.,piotroski,True,8,9,88.9,32.47,—,—,79.51,0.74,10.33,—,4M,—
+BFH,"BREAD FINANCIAL HOLDINGS, INC.",lynch,True,3,4,75.0,84.83,7.79,1.21,15.57,—,5.81,131,"928,962",—
+NHC,NATIONAL HEALTHCARE CORP,piotroski,True,9,9,100.0,183,23.88,2.68,11.23,1.82,0.42,109,"252,484",—
+NHC,NATIONAL HEALTHCARE CORP,lynch,True,3,4,75.0,183,23.88,2.68,11.23,1.82,0.42,109,"252,484",—
+FIVE,"Five Below, Inc.",piotroski,True,9,9,100.0,195,30.14,4.93,16.35,2.01,1.25,75.89,2M,—
+DRVN,Driven Brands Holdings Inc.,piotroski,True,7,9,77.8,10.87,12.79,2.32,18.27,0.75,4.42,9.46,2M,—
+WLY,"JOHN WILEY & SONS, INC.",piotroski,True,9,9,100.0,45.92,11.04,2.88,26.13,0.54,2.06,38.61,"846,188",—
+DCI,"DONALDSON COMPANY, INC.",buffett,True,5,6,83.3,86.36,22.43,5.77,25.72,2.08,1.26,36.01,4M,—
+SCSC,"ScanSource, Inc.",graham,True,8,9,88.9,44.65,12.27,1.06,8.66,1.76,1.12,58.64,"758,356",—
+AM,ANTERO MIDSTREAM CORPORATION,piotroski,True,7,9,77.8,20.94,24.35,5.12,20.95,3.41,1.98,8.90,11M,—
+SCSC,"ScanSource, Inc.",piotroski,True,7,9,77.8,44.65,12.27,1.06,8.66,1.76,1.12,58.64,"758,356",—
+SCSC,"ScanSource, Inc.",lynch,True,3,4,75.0,44.65,12.27,1.06,8.66,1.76,1.12,58.64,"758,356",—
+EHC,Encompass Health Corporation,piotroski,True,9,9,100.0,128,23.11,5.37,23.22,1.08,1.56,54.53,2M,—
+SIG,SIGNET JEWELERS LIMITED,piotroski,True,8,9,88.9,99.15,14.00,2.10,14.97,1.60,2.03,86.77,2M,—
+OGE,OGE ENERGY CORP.,piotroski,True,7,9,77.8,49.40,21.29,2.01,9.46,0.78,1.89,35.82,3M,—
 SBH,"SALLY BEAUTY HOLDINGS, INC.",piotroski,True,8,9,88.9,17.20,8.51,1.91,22.51,2.37,2.27,20.22,4M,—
-R,RYDER SYSTEM INC,piotroski,True,9,9,100.0,269,22.54,3.69,16.35,0.89,4.37,140,"433,159",—
-RH,RH,greenblatt,True,3,3,100.0,60.92,9.65,19.90,206,1.19,78.80,20.85,3M,—
-RH,RH,piotroski,True,8,9,88.9,60.92,9.65,19.90,206,1.19,78.80,20.85,3M,—
-CRCT,"Cricut, Inc.",piotroski,True,8,9,88.9,10.51,30.03,6.65,22.33,2.26,0.69,3.53,2M,—
-AMCX,AMC Global Media Inc.,piotroski,True,7,9,77.8,9.04,5.45,0.52,9.11,1.67,2.98,25.46,"932,355",—
-SONO,"SONOS, INC.",piotroski,True,7,9,77.8,19.82,27.15,6.25,23.12,1.50,1.42,7.21,6M,—
-SLGN,SILGAN HOLDINGS INC,piotroski,True,7,9,77.8,37.20,13.78,1.75,12.68,1.22,—,35.97,1M,—
-INGM,Ingram Micro Holding Corp,lynch,True,3,4,75.0,28.03,20.17,1.55,7.72,1.33,4.00,23.76,7M,—
-FUL,FULLER H B CO,piotroski,True,7,9,77.8,45.57,16.57,1.26,7.59,1.70,1.59,47.32,"816,362",—
-HAYW,"Hayward Holdings, Inc.",piotroski,True,9,9,100.0,15.12,22.24,2.11,9.51,2.94,0.98,10.47,4M,—
-RRX,REGAL REXNORD CORP,piotroski,True,7,9,77.8,169,40.21,1.64,4.08,2.15,—,98.55,1M,—
-SENS,"Senseonics Holdings, Inc.",piotroski,True,7,9,77.8,11.81,—,8.07,-113,4.83,1.07,—,"898,692",—
-ADT,ADT Inc.,piotroski,True,8,9,88.9,9.94,—,—,15.77,0.93,3.19,—,15M,—
-ANF,Abercrombie & Fitch Co.,piotroski,False,6,9,66.7,179,17.11,6.18,36.11,1.49,—,82.56,2M,—
-ANF,Abercrombie & Fitch Co.,greenblatt,False,2,3,66.7,179,17.11,6.18,36.11,1.49,—,82.56,2M,—
-ANF,Abercrombie & Fitch Co.,buffett,False,3,6,50.0,179,17.11,6.18,36.11,1.49,—,82.56,2M,—
-ANF,Abercrombie & Fitch Co.,lynch,False,2,4,50.0,179,17.11,6.18,36.11,1.49,—,82.56,2M,—
-ANF,Abercrombie & Fitch Co.,graham,False,4,9,44.4,179,17.11,6.18,36.11,1.49,—,82.56,2M,—
-ANF,Abercrombie & Fitch Co.,netnet,False,1,4,25.0,179,17.11,6.18,36.11,1.49,—,82.56,2M,—
-ANF,Abercrombie & Fitch Co.,custom,False,0,0,0.0,179,17.11,6.18,36.11,1.49,—,82.56,2M,—
-SOLV,SOLVENTUM CORPORATION,greenblatt,False,2,3,66.7,88.56,9.97,3.07,30.82,1.23,1.83,75.86,3M,—
-SOLV,SOLVENTUM CORPORATION,buffett,False,3,6,50.0,88.56,9.97,3.07,30.82,1.23,1.83,75.86,3M,—
-SOLV,SOLVENTUM CORPORATION,lynch,False,2,4,50.0,88.56,9.97,3.07,30.82,1.23,1.83,75.86,3M,—
-SOLV,SOLVENTUM CORPORATION,graham,False,4,9,44.4,88.56,9.97,3.07,30.82,1.23,1.83,75.86,3M,—
+WOR,"WORTHINGTON ENTERPRISES, INC",piotroski,True,8,9,88.9,66.87,21.30,3.24,15.20,2.37,0.80,38.20,"723,522",—
+SHAK,SHAKE SHACK INC.,piotroski,True,8,9,88.9,68.88,63.19,5.49,8.70,1.76,2.56,17.55,2M,—
+AMCX,AMC Global Media Inc.,piotroski,True,7,9,77.8,9.04,5.45,0.52,9.11,1.67,2.98,25.46,"932,385",—
+PRVA,"Privia Health Group, Inc.",piotroski,True,7,9,77.8,26.65,148,4.66,3.11,1.60,0.78,4.81,5M,—
+TBCH,TURTLE BEACH CORPORATION,piotroski,True,7,9,77.8,14.70,19.09,2.34,12.24,1.98,1.09,10.43,"349,529",—
+HCSG,"HEALTHCARE SERVICES GROUP, INC.",piotroski,True,9,9,100.0,25.39,31.35,3.63,11.58,3.38,—,11.28,2M,—
+SYM,SYMBOTIC INC.,piotroski,True,7,9,77.8,34.06,162,6.12,3.76,1.30,3.63,5.13,4M,—
+PBI,PITNEY BOWES INC,piotroski,True,7,9,77.8,15.06,17.93,—,-18.03,0.71,-4.95,—,4M,—
+ORN,"ORION GROUP HOLDINGS, INC.",piotroski,True,7,9,77.8,7.29,122,1.82,1.56,1.36,1.61,2.33,"482,009",—
+CF,"CF INDUSTRIES HOLDINGS, INC.",graham,False,6,9,66.7,109,12.15,3.65,37.16,3.37,—,77.59,6M,—
+CF,"CF INDUSTRIES HOLDINGS, INC.",netnet,False,1,4,25.0,109,12.15,3.65,37.16,3.37,—,77.59,6M,—
+CF,"CF INDUSTRIES HOLDINGS, INC.",custom,False,0,0,0.0,109,12.15,3.65,37.16,3.37,—,77.59,6M,—
+BBW,BUILD-A-BEAR WORKSHOP INC,graham,False,5,9,55.6,19.99,5.01,1.69,33.67,1.55,—,32.62,"850,340",—
+BBW,BUILD-A-BEAR WORKSHOP INC,piotroski,False,5,9,55.6,19.99,5.01,1.69,33.67,1.55,—,32.62,"850,340",—
+BBW,BUILD-A-BEAR WORKSHOP INC,buffett,False,3,6,50.0,19.99,5.01,1.69,33.67,1.55,—,32.62,"850,340",—
+BBW,BUILD-A-BEAR WORKSHOP INC,lynch,False,1,4,25.0,19.99,5.01,1.69,33.67,1.55,—,32.62,"850,340",—
+BBW,BUILD-A-BEAR WORKSHOP INC,netnet,False,1,4,25.0,19.99,5.01,1.69,33.67,1.55,—,32.62,"850,340",—
+BBW,BUILD-A-BEAR WORKSHOP INC,custom,False,0,0,0.0,19.99,5.01,1.69,33.67,1.55,—,32.62,"850,340",—
+HGTY,"HAGERTY, INC.",piotroski,False,6,9,66.7,15.35,—,—,67.43,—,6.09,—,2M,—
+HGTY,"HAGERTY, INC.",greenblatt,False,2,3,66.7,15.35,—,—,67.43,—,6.09,—,2M,—
