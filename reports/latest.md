@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-19 07:48 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-19 13:46 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **37** strategy matches passed.
+Screened **75** companies · **38** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | greenblatt | ✅ | 100% | 26.61 | 8.72 | 2.10 | 24.09 | 2.39 | 0.33 | 932,663 | — |
-| SAFX | XCF Global, Inc. | greenblatt | ✅ | 100% | 0.13 | 0.26 | 0.50 | 197 | 0.11 | 10.14 | 957,859 | — |
+| RIGL | RIGEL PHARMACEUTICALS INC | greenblatt | ✅ | 100% | 38.11 | 1.96 | 1.83 | 93.75 | 2.42 | 0.31 | 352,469 | — |
 | LRN | STRIDE, INC. | lynch | ✅ | 100% | 83.20 | 11.65 | 2.41 | 20.72 | 5.94 | 0.49 | 2M | — |
 | LRN | STRIDE, INC. | piotroski | ✅ | 89% | 83.20 | 11.65 | 2.41 | 20.72 | 5.94 | 0.49 | 2M | — |
 | LRN | STRIDE, INC. | buffett | ✅ | 83% | 83.20 | 11.65 | 2.41 | 20.72 | 5.94 | 0.49 | 2M | — |
-| HNRG | HALLADOR ENERGY CO | greenblatt | ✅ | 100% | 9.63 | 10.03 | 2.62 | 26.20 | 0.81 | 1.55 | 1M | — |
-| HNRG | HALLADOR ENERGY CO | piotroski | ✅ | 89% | 9.63 | 10.03 | 2.62 | 26.20 | 0.81 | 1.55 | 1M | — |
-| CRUS | CIRRUS LOGIC, INC. | piotroski | ✅ | 89% | 111 | 14.10 | 2.75 | 19.47 | 7.37 | — | 1M | — |
-| PRI | Primerica, Inc. | greenblatt | ✅ | 100% | 260 | 11.35 | 3.48 | 30.71 | — | 5.14 | 592,663 | — |
-| PRI | Primerica, Inc. | piotroski | ✅ | 89% | 260 | 11.35 | 3.48 | 30.71 | — | 5.14 | 592,663 | — |
-| OLED | UNIVERSAL DISPLAY CORPORATIO | piotroski | ✅ | 78% | 73.63 | 14.49 | 1.99 | 13.75 | 10.06 | 0.12 | 2M | — |
-| AREC | AMERICAN RESOURCES CORPORATI | greenblatt | ✅ | 100% | 1.26 | 2.00 | 1.16 | 58.44 | 2.19 | 0.80 | 3M | — |
-| GL | GLOBE LIFE INC. | piotroski | ✅ | 78% | 138 | 9.84 | 1.91 | 19.44 | — | 4.16 | 3M | — |
-| FSS | FEDERAL SIGNAL CORPORATION | lynch | ✅ | 75% | 122 | 30.48 | 5.44 | 17.84 | 3.02 | 0.73 | 1M | — |
-| NYT | THE NEW YORK TIMES COMPANY | piotroski | ✅ | 100% | 74.28 | 35.54 | 6.00 | 16.85 | 1.54 | — | 4M | — |
-| BRC | BRADY CORP | buffett | ✅ | 100% | 78.41 | 18.23 | 2.76 | 15.13 | 1.94 | 0.36 | 1M | — |
-| BRC | BRADY CORP | piotroski | ✅ | 89% | 78.41 | 18.23 | 2.76 | 15.13 | 1.94 | 0.36 | 1M | — |
-| SIGI | SELECTIVE INSURANCE GROUP, I | piotroski | ✅ | 78% | 100 | 13.40 | 1.70 | 12.92 | — | 3.20 | 1M | — |
-| TILE | INTERFACE INC | piotroski | ✅ | 89% | 28.61 | 14.60 | 2.64 | 18.12 | 2.34 | 0.88 | 2M | — |
-| DCI | DONALDSON COMPANY, INC. | buffett | ✅ | 83% | 86.36 | 22.43 | 5.77 | 25.72 | 2.08 | 1.26 | 4M | — |
-| SSRM | SSR MINING INC. | piotroski | ✅ | 78% | 24.54 | 13.26 | 1.52 | 11.28 | 2.08 | 0.51 | 2M | — |
-| GTES | Gates Industrial Corporation | piotroski | ✅ | 89% | 22.99 | 23.95 | 1.80 | 7.54 | 3.37 | 1.04 | 5M | — |
-| GTES | Gates Industrial Corporation | lynch | ✅ | 75% | 22.99 | 23.95 | 1.80 | 7.54 | 3.37 | 1.04 | 5M | — |
-| SIRI | SIRIUS XM HOLDINGS INC. | lynch | ✅ | 75% | 31.64 | 14.19 | 0.98 | 6.96 | 0.30 | 1.36 | 5M | — |
-| OPLN | OPENLANE, Inc. | piotroski | ✅ | 89% | 34.78 | — | 3.00 | 14.32 | 1.16 | — | 2M | — |
-| BCO | BRINK’S CO | piotroski | ✅ | 78% | 129 | 27.43 | 19.69 | 71.91 | 1.51 | 24.96 | 1M | — |
+| TASK | TaskUs, Inc. | piotroski | ✅ | 100% | 9.98 | 9.07 | 1.55 | 17.05 | 3.12 | 0.75 | 446,617 | — |
+| ANNAW | AleAnna, Inc. | piotroski | ✅ | 78% | 0.20 | 4.99 | 0.14 | 4.91 | 1.93 | 0.73 | 37,189 | — |
+| IBP | Installed Building Products, | piotroski | ✅ | 89% | 211 | 21.75 | 8.13 | 37.39 | 3.03 | 1.91 | 843,335 | — |
+| IBP | Installed Building Products, | lynch | ✅ | 75% | 211 | 21.75 | 8.13 | 37.39 | 3.03 | 1.91 | 843,335 | — |
+| SSD | Simpson Manufacturing Co., I | buffett | ✅ | 83% | 182 | 22.07 | 3.75 | 17.00 | 3.54 | 0.51 | 597,944 | — |
+| SSD | Simpson Manufacturing Co., I | piotroski | ✅ | 78% | 182 | 22.07 | 3.75 | 17.00 | 3.54 | 0.51 | 597,944 | — |
+| EG | EVEREST GROUP, LTD. | piotroski | ✅ | 78% | 390 | 10.31 | 1.05 | 10.29 | — | 3.04 | 1M | — |
+| EG | EVEREST GROUP, LTD. | lynch | ✅ | 75% | 390 | 10.31 | 1.05 | 10.29 | — | 3.04 | 1M | — |
+| WNC | WABASH NATIONAL CORPORATION | greenblatt | ✅ | 100% | 10.66 | 2.10 | 1.21 | 57.56 | 1.39 | 2.18 | 1M | — |
+| VICR | VICOR CORPORATION | piotroski | ✅ | 89% | 145 | 55.56 | 9.26 | 16.66 | 8.99 | 0.10 | 633,812 | — |
+| VICR | VICOR CORPORATION | buffett | ✅ | 83% | 145 | 55.56 | 9.26 | 16.66 | 8.99 | 0.10 | 633,812 | — |
+| KTB | KONTOOR BRANDS, INC. | lynch | ✅ | 75% | 72.56 | 17.92 | 7.21 | 40.27 | 1.82 | 3.57 | 1M | — |
+| VICR | VICOR CORPORATION | lynch | ✅ | 75% | 145 | 55.56 | 9.26 | 16.66 | 8.99 | 0.10 | 633,812 | — |
+| BFAM | BRIGHT HORIZONS FAMILY SOLUT | piotroski | ✅ | 89% | 47.05 | 14.00 | 2.02 | 14.42 | 0.52 | 1.90 | 2M | — |
+| BFAM | BRIGHT HORIZONS FAMILY SOLUT | lynch | ✅ | 75% | 47.05 | 14.00 | 2.02 | 14.42 | 0.52 | 1.90 | 2M | — |
+| HOG | HARLEY-DAVIDSON, INC. | graham | ✅ | 100% | 29.22 | 10.51 | 1.13 | 10.79 | 2.10 | — | 5M | — |
+| HOG | HARLEY-DAVIDSON, INC. | piotroski | ✅ | 89% | 29.22 | 10.51 | 1.13 | 10.79 | 2.10 | — | 5M | — |
+| NHC | NATIONAL HEALTHCARE CORP | piotroski | ✅ | 100% | 183 | 23.88 | 2.68 | 11.23 | 1.82 | 0.42 | 252,484 | — |
+| NHC | NATIONAL HEALTHCARE CORP | lynch | ✅ | 75% | 183 | 23.88 | 2.68 | 11.23 | 1.82 | 0.42 | 252,484 | — |
+| LEA | LEAR CORP | lynch | ✅ | 75% | 96.50 | 11.84 | 1.03 | 8.68 | 1.35 | — | 1M | — |
+| OSW | OneSpaWorld Holdings Limited | piotroski | ✅ | 78% | 31.36 | 45.44 | 5.99 | 13.20 | 1.91 | 0.30 | 3M | — |
+| JLL | Jones Lang LaSalle Incorpora | piotroski | ✅ | 100% | 345 | 21.05 | 2.22 | 10.56 | 1.11 | 1.36 | 722,675 | — |
+| ITRI | Itron, Inc. | piotroski | ✅ | 78% | 102 | 15.66 | 2.75 | 17.54 | 1.80 | 1.15 | 1M | — |
 | GDRX | GoodRx Holdings, Inc. | piotroski | ✅ | 78% | 2.03 | 22.56 | 1.18 | 4.94 | 2.61 | 1.28 | 3M | — |
-| ARMK | Aramark | piotroski | ✅ | 100% | 59.47 | 36.71 | 4.57 | 12.42 | 1.00 | — | 4M | — |
-| CRCT | Cricut, Inc. | piotroski | ✅ | 89% | 10.51 | 30.03 | 6.65 | 22.33 | 2.26 | 0.69 | 2M | — |
-| BROS | DUTCH BROS INC. | piotroski | ✅ | 78% | 33.29 | 52.02 | 6.15 | 11.73 | 1.49 | 3.10 | 4M | — |
-| ALGN | ALIGN TECHNOLOGY, INC. | piotroski | ✅ | 78% | 144 | 25.57 | 2.59 | 10.13 | 1.36 | 0.54 | 870,459 | — |
-| SGRY | Surgery Partners, Inc. | piotroski | ✅ | 78% | 27.09 | — | 2.01 | -4.55 | 1.87 | — | 6M | — |
-| ULS | UL Solutions Inc. | piotroski | ✅ | 78% | 80.22 | 50.14 | 12.90 | 25.75 | 1.32 | 1.29 | 2M | — |
-| ZUMZ | ZUMIEZ INC | piotroski | ✅ | 89% | 11.06 | 14.18 | 0.59 | 4.13 | 2.01 | 0.99 | 351,770 | — |
-| AEIS | ADVANCED ENERGY INDUSTRIES,  | piotroski | ✅ | 78% | 232 | 60.49 | 6.58 | 10.89 | 1.59 | 0.86 | 841,215 | — |
-| NVST | Envista Holdings Corp | piotroski | ✅ | 89% | 23.29 | 83.18 | 1.27 | 1.51 | 2.38 | — | 4M | — |
-| DAR | DARLING INGREDIENTS INC. | piotroski | ✅ | 78% | 48.16 | 123 | 1.63 | 1.33 | 1.50 | 1.16 | 4M | — |
-| AAAU | GOLDMAN SACHS PHYSICAL GOLD  | greenblatt | ▫️ | 67% | 35.94 | 2.17 | — | — | — | — | 929,988 | — |
-| AAAU | GOLDMAN SACHS PHYSICAL GOLD  | lynch | ▫️ | 50% | 35.94 | 2.17 | — | — | — | — | 929,988 | — |
-| AAAU | GOLDMAN SACHS PHYSICAL GOLD  | piotroski | ▫️ | 33% | 35.94 | 2.17 | — | — | — | — | 929,988 | — |
-| AAAU | GOLDMAN SACHS PHYSICAL GOLD  | netnet | ▫️ | 25% | 35.94 | 2.17 | — | — | — | — | 929,988 | — |
-| AAAU | GOLDMAN SACHS PHYSICAL GOLD  | graham | ▫️ | 22% | 35.94 | 2.17 | — | — | — | — | 929,988 | — |
-| AAAU | GOLDMAN SACHS PHYSICAL GOLD  | buffett | ▫️ | 17% | 35.94 | 2.17 | — | — | — | — | 929,988 | — |
-| AAAU | GOLDMAN SACHS PHYSICAL GOLD  | custom | ▫️ | 0% | 35.94 | 2.17 | — | — | — | — | 929,988 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | buffett | ▫️ | 67% | 26.61 | 8.72 | 2.10 | 24.09 | 2.39 | 0.33 | 932,663 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | piotroski | ▫️ | 67% | 26.61 | 8.72 | 2.10 | 24.09 | 2.39 | 0.33 | 932,663 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | graham | ▫️ | 56% | 26.61 | 8.72 | 2.10 | 24.09 | 2.39 | 0.33 | 932,663 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | lynch | ▫️ | 50% | 26.61 | 8.72 | 2.10 | 24.09 | 2.39 | 0.33 | 932,663 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | netnet | ▫️ | 50% | 26.61 | 8.72 | 2.10 | 24.09 | 2.39 | 0.33 | 932,663 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | custom | ▫️ | 0% | 26.61 | 8.72 | 2.10 | 24.09 | 2.39 | 0.33 | 932,663 | — |
+| SPOK | SPOK HOLDINGS, INC. | piotroski | ✅ | 78% | 10.73 | 14.31 | 1.54 | 10.85 | 1.18 | 0.41 | 489,150 | — |
+| ZWS | ZURN ELKAY WATER SOLUTIONS C | piotroski | ✅ | 100% | 45.23 | 39.33 | 4.83 | 12.35 | 3.13 | 0.67 | 2M | — |
+| LB | LandBridge Corporation | piotroski | ✅ | 78% | 76.14 | 81.00 | 17.13 | 8.85 | 4.87 | 1.68 | 3M | — |
+| CHRW | C.H. Robinson Worldwide, Inc | piotroski | ✅ | 78% | 143 | 29.64 | 9.42 | 31.81 | 1.53 | 1.74 | 5M | — |
+| ARLO | ARLO TECHNOLOGIES, INC. | piotroski | ✅ | 78% | 15.02 | 107 | 12.94 | 11.68 | 1.51 | 1.43 | 5M | — |
+| CALX | Calix, Inc | piotroski | ✅ | 78% | 33.39 | 128 | 2.69 | 2.08 | 4.24 | 0.23 | 2M | — |
+| PRLB | Proto Labs, Inc. | piotroski | ✅ | 89% | 75.69 | 86.01 | 2.72 | 3.15 | 3.49 | 0.13 | 636,772 | — |
+| AVNW | AVIAT NETWORKS, INC. | piotroski | ✅ | 78% | 19.12 | 101 | 0.93 | 0.95 | 1.97 | 1.24 | 189,199 | — |
+| SWK | STANLEY BLACK & DECKER, INC. | piotroski | ✅ | 89% | 99.47 | 37.54 | 1.67 | 4.44 | 1.14 | — | 4M | — |
+| TDAY | USA TODAY CO., INC. | piotroski | ✅ | 78% | 6.16 | 616 | 5.80 | 1.13 | 0.75 | 10.85 | 3M | — |
+| RIGL | RIGEL PHARMACEUTICALS INC | piotroski | ▫️ | 67% | 38.11 | 1.96 | 1.83 | 93.75 | 2.42 | 0.31 | 352,469 | — |
+| RIGL | RIGEL PHARMACEUTICALS INC | graham | ▫️ | 56% | 38.11 | 1.96 | 1.83 | 93.75 | 2.42 | 0.31 | 352,469 | — |
+| RIGL | RIGEL PHARMACEUTICALS INC | buffett | ▫️ | 50% | 38.11 | 1.96 | 1.83 | 93.75 | 2.42 | 0.31 | 352,469 | — |
+| RIGL | RIGEL PHARMACEUTICALS INC | lynch | ▫️ | 50% | 38.11 | 1.96 | 1.83 | 93.75 | 2.42 | 0.31 | 352,469 | — |
+| RIGL | RIGEL PHARMACEUTICALS INC | netnet | ▫️ | 50% | 38.11 | 1.96 | 1.83 | 93.75 | 2.42 | 0.31 | 352,469 | — |
+| RIGL | RIGEL PHARMACEUTICALS INC | custom | ▫️ | 0% | 38.11 | 1.96 | 1.83 | 93.75 | 2.42 | 0.31 | 352,469 | — |
+| LRN | STRIDE, INC. | graham | ▫️ | 78% | 83.20 | 11.65 | 2.41 | 20.72 | 5.94 | 0.49 | 2M | — |
+| LRN | STRIDE, INC. | greenblatt | ▫️ | 67% | 83.20 | 11.65 | 2.41 | 20.72 | 5.94 | 0.49 | 2M | — |
+| LRN | STRIDE, INC. | netnet | ▫️ | 50% | 83.20 | 11.65 | 2.41 | 20.72 | 5.94 | 0.49 | 2M | — |
+| LRN | STRIDE, INC. | custom | ▫️ | 0% | 83.20 | 11.65 | 2.41 | 20.72 | 5.94 | 0.49 | 2M | — |
+| INSW | International Seaways, Inc. | buffett | ▫️ | 67% | 103 | 16.54 | 2.53 | 15.31 | 3.71 | 0.32 | 2M | — |
+| INSW | International Seaways, Inc. | piotroski | ▫️ | 67% | 103 | 16.54 | 2.53 | 15.31 | 3.71 | 0.32 | 2M | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
