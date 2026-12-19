@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-RIGL,RIGEL PHARMACEUTICALS INC,greenblatt,True,3,3,100.0,38.11,1.96,1.83,93.75,2.42,0.31,95.43,"352,469",—
-LRN,"STRIDE, INC.",lynch,True,4,4,100.0,83.20,11.65,2.41,20.72,5.94,0.49,74.43,2M,—
-LRN,"STRIDE, INC.",piotroski,True,8,9,88.9,83.20,11.65,2.41,20.72,5.94,0.49,74.43,2M,—
-LRN,"STRIDE, INC.",buffett,True,5,6,83.3,83.20,11.65,2.41,20.72,5.94,0.49,74.43,2M,—
-TASK,"TaskUs, Inc.",piotroski,True,9,9,100.0,9.98,9.07,1.55,17.05,3.12,0.75,12.63,"446,617",—
-ANNAW,"AleAnna, Inc.",piotroski,True,7,9,77.8,0.20,4.99,0.14,4.91,1.93,0.73,1.14,"37,189",—
-IBP,"Installed Building Products, Inc.",piotroski,True,8,9,88.9,211,21.75,8.13,37.39,3.03,1.91,75.33,"843,335",—
-IBP,"Installed Building Products, Inc.",lynch,True,3,4,75.0,211,21.75,8.13,37.39,3.03,1.91,75.33,"843,335",—
-SSD,"Simpson Manufacturing Co., Inc.",buffett,True,5,6,83.3,182,22.07,3.75,17.00,3.54,0.51,94.81,"597,944",—
-SSD,"Simpson Manufacturing Co., Inc.",piotroski,True,7,9,77.8,182,22.07,3.75,17.00,3.54,0.51,94.81,"597,944",—
-EG,"EVEREST GROUP, LTD.",piotroski,True,7,9,77.8,390,10.31,1.05,10.29,—,3.04,562,1M,—
-EG,"EVEREST GROUP, LTD.",lynch,True,3,4,75.0,390,10.31,1.05,10.29,—,3.04,562,1M,—
-WNC,WABASH NATIONAL CORPORATION,greenblatt,True,3,3,100.0,10.66,2.10,1.21,57.56,1.39,2.18,31.68,1M,—
-VICR,VICOR CORPORATION,piotroski,True,8,9,88.9,145,55.56,9.26,16.66,8.99,0.10,30.32,"633,812",—
-VICR,VICOR CORPORATION,buffett,True,5,6,83.3,145,55.56,9.26,16.66,8.99,0.10,30.32,"633,812",—
-KTB,"KONTOOR BRANDS, INC.",lynch,True,3,4,75.0,72.56,17.92,7.21,40.27,1.82,3.57,30.29,1M,—
-VICR,VICOR CORPORATION,lynch,True,3,4,75.0,145,55.56,9.26,16.66,8.99,0.10,30.32,"633,812",—
+GOOGN,Alphabet Inc.,graham,True,9,9,100.0,41.90,3.88,1.23,31.83,2.01,0.43,90.88,3M,—
+GOOGN,Alphabet Inc.,buffett,True,6,6,100.0,41.90,3.88,1.23,31.83,2.01,0.43,90.88,3M,—
+GOOGN,Alphabet Inc.,greenblatt,True,3,3,100.0,41.90,3.88,1.23,31.83,2.01,0.43,90.88,3M,—
+GOOGN,Alphabet Inc.,lynch,True,4,4,100.0,41.90,3.88,1.23,31.83,2.01,0.43,90.88,3M,—
+SKYW,SKYWEST INC,piotroski,True,8,9,88.9,78.40,7.57,1.18,15.60,0.65,—,124,1M,—
+BKE,"BUCKLE, INC",greenblatt,True,3,3,100.0,39.63,9.57,4.73,49.39,1.89,1.33,27.93,1M,—
+BKE,"BUCKLE, INC",buffett,True,5,6,83.3,39.63,9.57,4.73,49.39,1.89,1.33,27.93,1M,—
+MTG,MGIC Investment Corp,lynch,True,3,4,75.0,25.64,8.17,1.17,14.34,—,0.29,39.33,7M,—
+RILY,"BRC Group Holdings, Inc.",greenblatt,True,3,3,100.0,2.50,0.26,—,-179,—,-10.65,—,1M,—
+RILY,"BRC Group Holdings, Inc.",lynch,True,3,4,75.0,2.50,0.26,—,-179,—,-10.65,—,1M,—
+TREE,"LendingTree, Inc.",greenblatt,True,3,3,100.0,39.79,3.69,1.95,52.76,1.67,1.98,70.33,"470,765",—
+WTFC,WINTRUST FINANCIAL CORP,lynch,True,3,4,75.0,131,11.48,1.22,11.35,—,8.80,166,1M,—
+LII,LENNOX INTERNATIONAL INC,lynch,True,3,4,75.0,346,15.17,10.53,69.28,1.60,2.51,130,"720,682",—
+FULT,FULTON FINANCIAL CORP,lynch,True,3,4,75.0,19.89,9.56,1.04,11.22,—,8.20,29.85,7M,—
+MAT,MATTEL INC /DE/,lynch,True,3,4,75.0,14.02,11.31,2.02,17.80,2.15,—,13.91,7M,—
+CSTM,Constellium SE,piotroski,True,9,9,100.0,21.15,11.02,3.15,28.68,1.29,4.60,17.02,2M,—
 BFAM,BRIGHT HORIZONS FAMILY SOLUTIONS INC.,piotroski,True,8,9,88.9,47.05,14.00,2.02,14.42,0.52,1.90,41.99,2M,—
 BFAM,BRIGHT HORIZONS FAMILY SOLUTIONS INC.,lynch,True,3,4,75.0,47.05,14.00,2.02,14.42,0.52,1.90,41.99,2M,—
-HOG,"HARLEY-DAVIDSON, INC.",graham,True,9,9,100.0,29.22,10.51,1.13,10.79,2.10,—,40.25,5M,—
-HOG,"HARLEY-DAVIDSON, INC.",piotroski,True,8,9,88.9,29.22,10.51,1.13,10.79,2.10,—,40.25,5M,—
-NHC,NATIONAL HEALTHCARE CORP,piotroski,True,9,9,100.0,183,23.88,2.68,11.23,1.82,0.42,109,"252,484",—
-NHC,NATIONAL HEALTHCARE CORP,lynch,True,3,4,75.0,183,23.88,2.68,11.23,1.82,0.42,109,"252,484",—
-LEA,LEAR CORP,lynch,True,3,4,75.0,96.50,11.84,1.03,8.68,1.35,—,131,1M,—
-OSW,OneSpaWorld Holdings Limited,piotroski,True,7,9,77.8,31.36,45.44,5.99,13.20,1.91,0.30,9.01,3M,—
-JLL,Jones Lang LaSalle Incorporated,piotroski,True,9,9,100.0,345,21.05,2.22,10.56,1.11,1.36,239,"722,675",—
-ITRI,"Itron, Inc.",piotroski,True,7,9,77.8,102,15.66,2.75,17.54,1.80,1.15,73.62,1M,—
-GDRX,"GoodRx Holdings, Inc.",piotroski,True,7,9,77.8,2.03,22.56,1.18,4.94,2.61,1.28,1.87,3M,—
-SPOK,"SPOK HOLDINGS, INC.",piotroski,True,7,9,77.8,10.73,14.31,1.54,10.85,1.18,0.41,10.83,"489,150",—
-ZWS,ZURN ELKAY WATER SOLUTIONS CORPORATION,piotroski,True,9,9,100.0,45.23,39.33,4.83,12.35,3.13,0.67,15.56,2M,—
-LB,LandBridge Corporation,piotroski,True,7,9,77.8,76.14,81.00,17.13,8.85,4.87,1.68,9.70,3M,—
-CHRW,"C.H. Robinson Worldwide, Inc.",piotroski,True,7,9,77.8,143,29.64,9.42,31.81,1.53,1.74,40.63,5M,—
-ARLO,"ARLO TECHNOLOGIES, INC.",piotroski,True,7,9,77.8,15.02,107,12.94,11.68,1.51,1.43,1.91,5M,—
-CALX,"Calix, Inc",piotroski,True,7,9,77.8,33.39,128,2.69,2.08,4.24,0.23,8.52,2M,—
-PRLB,"Proto Labs, Inc.",piotroski,True,8,9,88.9,75.69,86.01,2.72,3.15,3.49,0.13,23.46,"636,772",—
-AVNW,"AVIAT NETWORKS, INC.",piotroski,True,7,9,77.8,19.12,101,0.93,0.95,1.97,1.24,9.37,"189,199",—
-SWK,"STANLEY BLACK & DECKER, INC.",piotroski,True,8,9,88.9,99.47,37.54,1.67,4.44,1.14,—,59.62,4M,—
-TDAY,"USA TODAY CO., INC.",piotroski,True,7,9,77.8,6.16,616,5.80,1.13,0.75,10.85,0.49,3M,—
-RIGL,RIGEL PHARMACEUTICALS INC,piotroski,False,6,9,66.7,38.11,1.96,1.83,93.75,2.42,0.31,95.43,"352,469",—
-RIGL,RIGEL PHARMACEUTICALS INC,graham,False,5,9,55.6,38.11,1.96,1.83,93.75,2.42,0.31,95.43,"352,469",—
-RIGL,RIGEL PHARMACEUTICALS INC,buffett,False,3,6,50.0,38.11,1.96,1.83,93.75,2.42,0.31,95.43,"352,469",—
-RIGL,RIGEL PHARMACEUTICALS INC,lynch,False,2,4,50.0,38.11,1.96,1.83,93.75,2.42,0.31,95.43,"352,469",—
-RIGL,RIGEL PHARMACEUTICALS INC,netnet,False,2,4,50.0,38.11,1.96,1.83,93.75,2.42,0.31,95.43,"352,469",—
-RIGL,RIGEL PHARMACEUTICALS INC,custom,False,0,0,0.0,38.11,1.96,1.83,93.75,2.42,0.31,95.43,"352,469",—
-LRN,"STRIDE, INC.",graham,False,7,9,77.8,83.20,11.65,2.41,20.72,5.94,0.49,74.43,2M,—
-LRN,"STRIDE, INC.",greenblatt,False,2,3,66.7,83.20,11.65,2.41,20.72,5.94,0.49,74.43,2M,—
-LRN,"STRIDE, INC.",netnet,False,2,4,50.0,83.20,11.65,2.41,20.72,5.94,0.49,74.43,2M,—
-LRN,"STRIDE, INC.",custom,False,0,0,0.0,83.20,11.65,2.41,20.72,5.94,0.49,74.43,2M,—
-INSW,"International Seaways, Inc.",buffett,False,4,6,66.7,103,16.54,2.53,15.31,3.71,0.32,75.56,2M,—
-INSW,"International Seaways, Inc.",piotroski,False,6,9,66.7,103,16.54,2.53,15.31,3.71,0.32,75.56,2M,—
+EFC,Ellington Financial Inc.,lynch,True,3,4,75.0,11.23,9.44,0.62,6.47,—,9.53,22.10,7M,—
+WSFS,WSFS FINANCIAL CORPORATION,lynch,True,3,4,75.0,68.10,13.38,1.40,10.49,—,6.79,74.52,1M,—
+ATLC,Atlanticus Holdings Corporation,greenblatt,True,3,3,100.0,73.61,12.35,2.32,20.08,—,11.47,65.25,"114,886",—
+SIRI,SIRIUS XM HOLDINGS INC.,lynch,True,3,4,75.0,31.64,14.19,0.98,6.96,0.30,1.36,40.31,5M,—
+TRIP,"TRIPADVISOR, INC.",piotroski,True,8,9,88.9,7.65,24.68,1.55,6.20,1.29,3.07,5.86,8M,—
+BBY,"BEST BUY CO., INC.",piotroski,True,8,9,88.9,95.92,19.03,6.86,36.07,1.11,—,39.81,7M,—
+GCO,Genesco Inc,piotroski,True,8,9,88.9,26.44,21.15,0.50,2.34,1.64,1.46,38.74,"280,924",—
+INGM,Ingram Micro Holding Corp,lynch,True,3,4,75.0,28.03,20.17,1.55,7.72,1.33,4.00,23.76,7M,—
+NVST,Envista Holdings Corp,piotroski,True,8,9,88.9,23.29,83.18,1.27,1.51,2.38,—,10.75,4M,—
+TRLV,TRULIEVE CANNABIS CORP.,piotroski,True,8,9,88.9,8.85,—,1.48,-10.70,4.43,1.36,—,14M,—
+CTRI,"Centuri Holdings, Inc.",piotroski,True,7,9,77.8,25.01,100,2.59,2.57,1.78,1.75,7.37,4M,—
+VREX,VAREX IMAGING CORPORATION,piotroski,True,7,9,77.8,18.32,204,1.55,0.73,3.37,1.15,4.89,"887,165",—
+TLYS,"TILLY’S, INC.",piotroski,True,7,9,77.8,2.75,—,0.97,-20.50,1.25,2.65,—,"164,477",—
+GOOGN,Alphabet Inc.,piotroski,False,6,9,66.7,41.90,3.88,1.23,31.83,2.01,0.43,90.88,3M,—
+GOOGN,Alphabet Inc.,netnet,False,2,4,50.0,41.90,3.88,1.23,31.83,2.01,0.43,90.88,3M,—
+GOOGN,Alphabet Inc.,custom,False,0,0,0.0,41.90,3.88,1.23,31.83,2.01,0.43,90.88,3M,—
+SKYW,SKYWEST INC,graham,False,6,9,66.7,78.40,7.57,1.18,15.60,0.65,—,124,1M,—
+SKYW,SKYWEST INC,greenblatt,False,2,3,66.7,78.40,7.57,1.18,15.60,0.65,—,124,1M,—
+SKYW,SKYWEST INC,buffett,False,3,6,50.0,78.40,7.57,1.18,15.60,0.65,—,124,1M,—
+SKYW,SKYWEST INC,lynch,False,1,4,25.0,78.40,7.57,1.18,15.60,0.65,—,124,1M,—
+SKYW,SKYWEST INC,netnet,False,1,4,25.0,78.40,7.57,1.18,15.60,0.65,—,124,1M,—
+SKYW,SKYWEST INC,custom,False,0,0,0.0,78.40,7.57,1.18,15.60,0.65,—,124,1M,—
+MTG,MGIC Investment Corp,graham,False,7,9,77.8,25.64,8.17,1.17,14.34,—,0.29,39.33,7M,—
+MTG,MGIC Investment Corp,buffett,False,4,6,66.7,25.64,8.17,1.17,14.34,—,0.29,39.33,7M,—
+MTG,MGIC Investment Corp,greenblatt,False,2,3,66.7,25.64,8.17,1.17,14.34,—,0.29,39.33,7M,—
+BKE,"BUCKLE, INC",graham,False,6,9,66.7,39.63,9.57,4.73,49.39,1.89,1.33,27.93,1M,—
+BKE,"BUCKLE, INC",piotroski,False,6,9,66.7,39.63,9.57,4.73,49.39,1.89,1.33,27.93,1M,—
+MTG,MGIC Investment Corp,piotroski,False,5,9,55.6,25.64,8.17,1.17,14.34,—,0.29,39.33,7M,—
+BKE,"BUCKLE, INC",lynch,False,2,4,50.0,39.63,9.57,4.73,49.39,1.89,1.33,27.93,1M,—
+MTG,MGIC Investment Corp,netnet,False,1,4,25.0,25.64,8.17,1.17,14.34,—,0.29,39.33,7M,—
+BKE,"BUCKLE, INC",netnet,False,1,4,25.0,39.63,9.57,4.73,49.39,1.89,1.33,27.93,1M,—
+MTG,MGIC Investment Corp,custom,False,0,0,0.0,25.64,8.17,1.17,14.34,—,0.29,39.33,7M,—
