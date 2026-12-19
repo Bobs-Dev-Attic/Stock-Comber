@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-19 18:02 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-19 20:50 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **31** strategy matches passed.
+Screened **75** companies · **36** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| GOOGN | Alphabet Inc. | graham | ✅ | 100% | 41.90 | 3.88 | 1.23 | 31.83 | 2.01 | 0.43 | 3M | — |
-| GOOGN | Alphabet Inc. | buffett | ✅ | 100% | 41.90 | 3.88 | 1.23 | 31.83 | 2.01 | 0.43 | 3M | — |
-| GOOGN | Alphabet Inc. | greenblatt | ✅ | 100% | 41.90 | 3.88 | 1.23 | 31.83 | 2.01 | 0.43 | 3M | — |
-| GOOGN | Alphabet Inc. | lynch | ✅ | 100% | 41.90 | 3.88 | 1.23 | 31.83 | 2.01 | 0.43 | 3M | — |
-| SKYW | SKYWEST INC | piotroski | ✅ | 89% | 78.40 | 7.57 | 1.18 | 15.60 | 0.65 | — | 1M | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | greenblatt | ✅ | 100% | 26.61 | 8.72 | 2.10 | 24.09 | 2.39 | 0.33 | 932,432 | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | greenblatt | ✅ | 100% | 109 | 12.15 | 3.65 | 37.16 | 3.37 | — | 6M | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | piotroski | ✅ | 89% | 109 | 12.15 | 3.65 | 37.16 | 3.37 | — | 6M | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | buffett | ✅ | 83% | 109 | 12.15 | 3.65 | 37.16 | 3.37 | — | 6M | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | lynch | ✅ | 75% | 109 | 12.15 | 3.65 | 37.16 | 3.37 | — | 6M | — |
+| PEGA | PEGASYSTEMS INC. | piotroski | ✅ | 89% | 27.01 | 12.68 | 6.34 | 49.97 | 1.33 | 1.07 | 3M | — |
+| ERIE | ERIE INDEMNITY COMPANY | buffett | ✅ | 100% | 255 | — | — | 24.50 | 1.27 | 0.47 | 422,209 | — |
+| AX | AXOS FINANCIAL, INC. | lynch | ✅ | 75% | 80.82 | 9.53 | 1.45 | 15.49 | — | 8.46 | 1M | — |
 | BKE | BUCKLE, INC | greenblatt | ✅ | 100% | 39.63 | 9.57 | 4.73 | 49.39 | 1.89 | 1.33 | 1M | — |
 | BKE | BUCKLE, INC | buffett | ✅ | 83% | 39.63 | 9.57 | 4.73 | 49.39 | 1.89 | 1.33 | 1M | — |
-| MTG | MGIC Investment Corp | lynch | ✅ | 75% | 25.64 | 8.17 | 1.17 | 14.34 | — | 0.29 | 7M | — |
-| RILY | BRC Group Holdings, Inc. | greenblatt | ✅ | 100% | 2.50 | 0.26 | — | -179 | — | -10.65 | 1M | — |
-| RILY | BRC Group Holdings, Inc. | lynch | ✅ | 75% | 2.50 | 0.26 | — | -179 | — | -10.65 | 1M | — |
-| TREE | LendingTree, Inc. | greenblatt | ✅ | 100% | 39.79 | 3.69 | 1.95 | 52.76 | 1.67 | 1.98 | 470,765 | — |
-| WTFC | WINTRUST FINANCIAL CORP | lynch | ✅ | 75% | 131 | 11.48 | 1.22 | 11.35 | — | 8.80 | 1M | — |
-| LII | LENNOX INTERNATIONAL INC | lynch | ✅ | 75% | 346 | 15.17 | 10.53 | 69.28 | 1.60 | 2.51 | 720,682 | — |
-| FULT | FULTON FINANCIAL CORP | lynch | ✅ | 75% | 19.89 | 9.56 | 1.04 | 11.22 | — | 8.20 | 7M | — |
-| MAT | MATTEL INC /DE/ | lynch | ✅ | 75% | 14.02 | 11.31 | 2.02 | 17.80 | 2.15 | — | 7M | — |
-| CSTM | Constellium SE | piotroski | ✅ | 100% | 21.15 | 11.02 | 3.15 | 28.68 | 1.29 | 4.60 | 2M | — |
-| BFAM | BRIGHT HORIZONS FAMILY SOLUT | piotroski | ✅ | 89% | 47.05 | 14.00 | 2.02 | 14.42 | 0.52 | 1.90 | 2M | — |
-| BFAM | BRIGHT HORIZONS FAMILY SOLUT | lynch | ✅ | 75% | 47.05 | 14.00 | 2.02 | 14.42 | 0.52 | 1.90 | 2M | — |
-| EFC | Ellington Financial Inc. | lynch | ✅ | 75% | 11.23 | 9.44 | 0.62 | 6.47 | — | 9.53 | 7M | — |
-| WSFS | WSFS FINANCIAL CORPORATION | lynch | ✅ | 75% | 68.10 | 13.38 | 1.40 | 10.49 | — | 6.79 | 1M | — |
-| ATLC | Atlanticus Holdings Corporat | greenblatt | ✅ | 100% | 73.61 | 12.35 | 2.32 | 20.08 | — | 11.47 | 114,886 | — |
-| SIRI | SIRIUS XM HOLDINGS INC. | lynch | ✅ | 75% | 31.64 | 14.19 | 0.98 | 6.96 | 0.30 | 1.36 | 5M | — |
-| TRIP | TRIPADVISOR, INC. | piotroski | ✅ | 89% | 7.65 | 24.68 | 1.55 | 6.20 | 1.29 | 3.07 | 8M | — |
-| BBY | BEST BUY CO., INC. | piotroski | ✅ | 89% | 95.92 | 19.03 | 6.86 | 36.07 | 1.11 | — | 7M | — |
-| GCO | Genesco Inc | piotroski | ✅ | 89% | 26.44 | 21.15 | 0.50 | 2.34 | 1.64 | 1.46 | 280,924 | — |
-| INGM | Ingram Micro Holding Corp | lynch | ✅ | 75% | 28.03 | 20.17 | 1.55 | 7.72 | 1.33 | 4.00 | 7M | — |
-| NVST | Envista Holdings Corp | piotroski | ✅ | 89% | 23.29 | 83.18 | 1.27 | 1.51 | 2.38 | — | 4M | — |
-| TRLV | TRULIEVE CANNABIS CORP. | piotroski | ✅ | 89% | 8.85 | — | 1.48 | -10.70 | 4.43 | 1.36 | 14M | — |
-| CTRI | Centuri Holdings, Inc. | piotroski | ✅ | 78% | 25.01 | 100 | 2.59 | 2.57 | 1.78 | 1.75 | 4M | — |
-| VREX | VAREX IMAGING CORPORATION | piotroski | ✅ | 78% | 18.32 | 204 | 1.55 | 0.73 | 3.37 | 1.15 | 887,165 | — |
-| TLYS | TILLY’S, INC. | piotroski | ✅ | 78% | 2.75 | — | 0.97 | -20.50 | 1.25 | 2.65 | 164,477 | — |
-| GOOGN | Alphabet Inc. | piotroski | ▫️ | 67% | 41.90 | 3.88 | 1.23 | 31.83 | 2.01 | 0.43 | 3M | — |
-| GOOGN | Alphabet Inc. | netnet | ▫️ | 50% | 41.90 | 3.88 | 1.23 | 31.83 | 2.01 | 0.43 | 3M | — |
-| GOOGN | Alphabet Inc. | custom | ▫️ | 0% | 41.90 | 3.88 | 1.23 | 31.83 | 2.01 | 0.43 | 3M | — |
-| SKYW | SKYWEST INC | graham | ▫️ | 67% | 78.40 | 7.57 | 1.18 | 15.60 | 0.65 | — | 1M | — |
-| SKYW | SKYWEST INC | greenblatt | ▫️ | 67% | 78.40 | 7.57 | 1.18 | 15.60 | 0.65 | — | 1M | — |
-| SKYW | SKYWEST INC | buffett | ▫️ | 50% | 78.40 | 7.57 | 1.18 | 15.60 | 0.65 | — | 1M | — |
-| SKYW | SKYWEST INC | lynch | ▫️ | 25% | 78.40 | 7.57 | 1.18 | 15.60 | 0.65 | — | 1M | — |
-| SKYW | SKYWEST INC | netnet | ▫️ | 25% | 78.40 | 7.57 | 1.18 | 15.60 | 0.65 | — | 1M | — |
-| SKYW | SKYWEST INC | custom | ▫️ | 0% | 78.40 | 7.57 | 1.18 | 15.60 | 0.65 | — | 1M | — |
-| MTG | MGIC Investment Corp | graham | ▫️ | 78% | 25.64 | 8.17 | 1.17 | 14.34 | — | 0.29 | 7M | — |
-| MTG | MGIC Investment Corp | buffett | ▫️ | 67% | 25.64 | 8.17 | 1.17 | 14.34 | — | 0.29 | 7M | — |
-| MTG | MGIC Investment Corp | greenblatt | ▫️ | 67% | 25.64 | 8.17 | 1.17 | 14.34 | — | 0.29 | 7M | — |
-| BKE | BUCKLE, INC | graham | ▫️ | 67% | 39.63 | 9.57 | 4.73 | 49.39 | 1.89 | 1.33 | 1M | — |
-| BKE | BUCKLE, INC | piotroski | ▫️ | 67% | 39.63 | 9.57 | 4.73 | 49.39 | 1.89 | 1.33 | 1M | — |
-| MTG | MGIC Investment Corp | piotroski | ▫️ | 56% | 25.64 | 8.17 | 1.17 | 14.34 | — | 0.29 | 7M | — |
-| BKE | BUCKLE, INC | lynch | ▫️ | 50% | 39.63 | 9.57 | 4.73 | 49.39 | 1.89 | 1.33 | 1M | — |
-| MTG | MGIC Investment Corp | netnet | ▫️ | 25% | 25.64 | 8.17 | 1.17 | 14.34 | — | 0.29 | 7M | — |
-| BKE | BUCKLE, INC | netnet | ▫️ | 25% | 39.63 | 9.57 | 4.73 | 49.39 | 1.89 | 1.33 | 1M | — |
-| MTG | MGIC Investment Corp | custom | ▫️ | 0% | 25.64 | 8.17 | 1.17 | 14.34 | — | 0.29 | 7M | — |
+| CRS | CARPENTER TECHNOLOGY CORPORA | piotroski | ✅ | 89% | 313 | 29.73 | 7.08 | 23.78 | 3.81 | 0.72 | 2M | — |
+| HBANP | Huntington Bancshares Incorp | lynch | ✅ | 75% | 15.03 | 10.81 | 0.93 | 9.08 | — | 8.25 | 93,826 | — |
+| KRYS | Krystal Biotech, Inc. | piotroski | ✅ | 89% | 346 | 50.66 | 8.51 | 16.80 | 9.95 | 0.09 | 444,715 | — |
+| CVCO | CAVCO INDUSTRIES, INC. | piotroski | ✅ | 89% | 653 | 27.23 | 4.70 | 17.27 | 2.46 | 0.35 | 215,300 | — |
+| CVCO | CAVCO INDUSTRIES, INC. | buffett | ✅ | 83% | 653 | 27.23 | 4.70 | 17.27 | 2.46 | 0.35 | 215,300 | — |
+| CVCO | CAVCO INDUSTRIES, INC. | lynch | ✅ | 75% | 653 | 27.23 | 4.70 | 17.27 | 2.46 | 0.35 | 215,300 | — |
+| EVR | EVERCORE INC. | buffett | ✅ | 83% | 279 | 19.85 | 5.78 | 29.14 | 2.16 | 1.50 | 916,669 | — |
+| EVR | EVERCORE INC. | piotroski | ✅ | 78% | 279 | 19.85 | 5.78 | 29.14 | 2.16 | 1.50 | 916,669 | — |
+| ORI | OLD REPUBLIC INTERNATIONAL C | piotroski | ✅ | 78% | 37.38 | 10.05 | 1.59 | 15.82 | — | 4.05 | 4M | — |
+| FIZZ | National Beverage Corp. | buffett | ✅ | 83% | 35.12 | 17.92 | 5.17 | 28.89 | 4.39 | 0.34 | 447,850 | — |
+| ESE | ESCO TECHNOLOGIES INC. | piotroski | ✅ | 78% | 226 | 39.83 | 3.50 | 8.78 | 1.39 | 0.44 | 686,469 | — |
+| ESE | ESCO TECHNOLOGIES INC. | lynch | ✅ | 75% | 226 | 39.83 | 3.50 | 8.78 | 1.39 | 0.44 | 686,469 | — |
+| CENTA | CENTRAL GARDEN & PET CO | graham | ✅ | 89% | 31.33 | 10.34 | 1.10 | 10.64 | 4.18 | — | 1M | — |
+| CENTA | CENTRAL GARDEN & PET CO | piotroski | ✅ | 89% | 31.33 | 10.34 | 1.10 | 10.64 | 4.18 | — | 1M | — |
+| BCO | BRINK’S CO | piotroski | ✅ | 78% | 129 | 27.43 | 19.69 | 71.91 | 1.51 | 24.96 | 1M | — |
+| ARMK | Aramark | piotroski | ✅ | 100% | 59.47 | 36.71 | 4.57 | 12.42 | 1.00 | — | 4M | — |
+| FIGS | FIGS, Inc. | piotroski | ✅ | 89% | 22.86 | 120 | 9.38 | 7.83 | 4.94 | 0.33 | 3M | — |
+| VMD | Viemed Healthcare, Inc. | piotroski | ✅ | 78% | 9.28 | 25.08 | 2.68 | 10.55 | 1.18 | 0.39 | 335,508 | — |
+| LUV | SOUTHWEST AIRLINES CO | piotroski | ✅ | 78% | 42.18 | 53.39 | 2.95 | 5.53 | 0.52 | — | 7M | — |
+| SMP | Standard Motor Products, Inc | piotroski | ✅ | 89% | 40.53 | 22.03 | 1.33 | 6.05 | 2.13 | 1.90 | 471,077 | — |
+| SPHR | SPHERE ENTERTAINMENT CO. | piotroski | ✅ | 78% | 135 | 182 | 2.74 | 1.50 | 1.09 | 0.89 | 1M | — |
+| AVNW | AVIAT NETWORKS, INC. | piotroski | ✅ | 78% | 19.12 | 101 | 0.93 | 0.95 | 1.97 | 1.24 | 189,199 | — |
+| SHC | SOTERA HEALTH COMPANY | piotroski | ✅ | 78% | 16.92 | 62.67 | 8.00 | 12.86 | 2.46 | 4.38 | 4M | — |
+| SWK | STANLEY BLACK & DECKER, INC. | piotroski | ✅ | 89% | 99.47 | 37.54 | 1.67 | 4.44 | 1.14 | — | 4M | — |
+| EYE | National Vision Holdings, In | piotroski | ✅ | 89% | 18.50 | 50.00 | 1.71 | 3.40 | 0.55 | — | 4M | — |
+| TPC | Tutor Perini Corporation | piotroski | ✅ | 78% | 99.50 | 65.89 | 4.36 | 6.60 | 1.27 | 3.20 | 2M | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | buffett | ▫️ | 67% | 26.61 | 8.72 | 2.10 | 24.09 | 2.39 | 0.33 | 932,432 | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | piotroski | ▫️ | 67% | 26.61 | 8.72 | 2.10 | 24.09 | 2.39 | 0.33 | 932,432 | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | graham | ▫️ | 56% | 26.61 | 8.72 | 2.10 | 24.09 | 2.39 | 0.33 | 932,432 | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | lynch | ▫️ | 50% | 26.61 | 8.72 | 2.10 | 24.09 | 2.39 | 0.33 | 932,432 | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | netnet | ▫️ | 50% | 26.61 | 8.72 | 2.10 | 24.09 | 2.39 | 0.33 | 932,432 | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | custom | ▫️ | 0% | 26.61 | 8.72 | 2.10 | 24.09 | 2.39 | 0.33 | 932,432 | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | graham | ▫️ | 67% | 109 | 12.15 | 3.65 | 37.16 | 3.37 | — | 6M | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | netnet | ▫️ | 25% | 109 | 12.15 | 3.65 | 37.16 | 3.37 | — | 6M | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | custom | ▫️ | 0% | 109 | 12.15 | 3.65 | 37.16 | 3.37 | — | 6M | — |
+| PEGA | PEGASYSTEMS INC. | greenblatt | ▫️ | 67% | 27.01 | 12.68 | 6.34 | 49.97 | 1.33 | 1.07 | 3M | — |
+| PEGA | PEGASYSTEMS INC. | buffett | ▫️ | 50% | 27.01 | 12.68 | 6.34 | 49.97 | 1.33 | 1.07 | 3M | — |
+| PEGA | PEGASYSTEMS INC. | netnet | ▫️ | 50% | 27.01 | 12.68 | 6.34 | 49.97 | 1.33 | 1.07 | 3M | — |
+| PEGA | PEGASYSTEMS INC. | graham | ▫️ | 44% | 27.01 | 12.68 | 6.34 | 49.97 | 1.33 | 1.07 | 3M | — |
+| PEGA | PEGASYSTEMS INC. | lynch | ▫️ | 25% | 27.01 | 12.68 | 6.34 | 49.97 | 1.33 | 1.07 | 3M | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
