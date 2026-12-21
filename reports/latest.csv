@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-SPIR,"SPIRE GLOBAL, INC.",greenblatt,True,3,3,100.0,8.31,5.58,2.35,45.43,1.30,0.87,10.89,1M,—
-GRBK,"Green Brick Partners, Inc.",buffett,True,6,6,100.0,48.78,6.90,1.15,16.85,—,0.32,82.05,1M,—
-GRBK,"Green Brick Partners, Inc.",lynch,True,4,4,100.0,48.78,6.90,1.15,16.85,—,0.32,82.05,1M,—
-REX,REX AMERICAN RESOURCES CORPORATION,lynch,True,3,4,75.0,33.81,13.52,1.84,15.57,5.94,—,32.16,1M,—
-HESM,Hess Midstream LP,piotroski,True,7,9,77.8,29.70,—,—,—,0.85,—,—,5M,—
-AROC,"Archrock, Inc.",piotroski,True,8,9,88.9,27.53,15.04,3.23,21.61,1.54,1.92,18.75,2M,—
-AREC,AMERICAN RESOURCES CORPORATION,greenblatt,True,3,3,100.0,1.26,2.00,1.16,58.44,2.19,0.80,3.92,3M,—
-DAKT,"Daktronics, Inc.",piotroski,True,8,9,88.9,14.33,15.58,2.35,15.09,2.31,—,11.23,"822,704",—
-DAKT,"Daktronics, Inc.",lynch,True,3,4,75.0,14.33,15.58,2.35,15.09,2.31,—,11.23,"822,704",—
+TDW,TIDEWATER INC,piotroski,True,8,9,88.9,71.01,10.69,2.62,24.51,2.90,—,63.60,1M,—
+CDE,"COEUR MINING, INC.",piotroski,True,7,9,77.8,12.60,13.26,2.34,17.68,2.47,—,10.73,75M,—
+INGR,INGREDION INCORPORATED,graham,True,9,9,100.0,84.70,7.58,1.29,17.06,2.66,0.83,128,1M,—
+INGR,INGREDION INCORPORATED,piotroski,True,8,9,88.9,84.70,7.58,1.29,17.06,2.66,0.83,128,1M,—
+INGR,INGREDION INCORPORATED,lynch,True,3,4,75.0,84.70,7.58,1.29,17.06,2.66,0.83,128,1M,—
+BMI,"BADGER METER, INC.",buffett,True,5,6,83.3,158,32.99,6.55,19.86,3.36,—,50.99,"805,390",—
+KFY,KORN FERRY,piotroski,True,9,9,100.0,67.45,12.92,1.80,14.06,1.94,1.06,66.42,2M,—
+KFY,KORN FERRY,lynch,True,3,4,75.0,67.45,12.92,1.80,14.06,1.94,1.06,66.42,2M,—
 FN,FABRINET,buffett,True,5,6,83.3,387,29.69,5.72,19.27,2.25,0.59,141,1M,—
 FN,FABRINET,lynch,True,3,4,75.0,387,29.69,5.72,19.27,2.25,0.59,141,1M,—
-CSL,CARLISLE COMPANIES INCORPORATED,buffett,True,5,6,83.3,401,23.41,9.64,41.26,3.09,—,127,1M,—
-SREA,SEMPRA,lynch,True,3,4,75.0,17.80,6.47,0.37,5.81,1.59,—,54.68,"124,725",—
-BURL,"BURLINGTON STORES, INC.",piotroski,True,7,9,77.8,226,23.72,8.00,33.76,1.23,—,77.66,2M,—
-HOG,"HARLEY-DAVIDSON, INC.",graham,True,9,9,100.0,29.22,10.51,1.13,10.79,2.10,—,40.25,5M,—
-HOG,"HARLEY-DAVIDSON, INC.",piotroski,True,8,9,88.9,29.22,10.51,1.13,10.79,2.10,—,40.25,5M,—
-EFC,Ellington Financial Inc.,lynch,True,3,4,75.0,11.23,9.44,0.62,6.47,—,9.53,22.10,7M,—
+KTB,"KONTOOR BRANDS, INC.",lynch,True,3,4,75.0,72.56,17.92,7.21,40.27,1.82,3.57,30.29,1M,—
+CSTM,Constellium SE,piotroski,True,9,9,100.0,21.15,11.02,3.15,28.68,1.29,4.60,17.02,2M,—
+DY,"DYCOM INDUSTRIES, INC.",lynch,True,3,4,75.0,183,19.17,2.90,15.12,2.74,2.22,117,"586,280",—
+FIVE,"Five Below, Inc.",piotroski,True,9,9,100.0,195,30.14,4.93,16.35,2.01,1.25,75.89,2M,—
 ATLC,Atlanticus Holdings Corporation,greenblatt,True,3,3,100.0,73.61,12.35,2.32,20.08,—,11.47,65.25,"114,889",—
-DCI,"DONALDSON COMPANY, INC.",buffett,True,5,6,83.3,86.36,22.43,5.77,25.72,2.08,1.26,36.01,4M,—
-KRT,Karat Packaging Inc.,piotroski,True,7,9,77.8,36.04,23.10,4.87,21.07,2.30,0.88,16.12,"307,424",—
-FMNB,FARMERS NATIONAL BANC CORP /OH/,piotroski,True,8,9,88.9,12.62,8.70,0.98,11.24,—,9.80,20.52,1M,—
-BROS,DUTCH BROS INC.,piotroski,True,7,9,77.8,33.29,52.02,6.15,11.73,1.49,3.10,8.83,4M,—
-DRS,"Leonardo DRS, Inc.",piotroski,True,8,9,88.9,38.00,36.89,3.74,10.18,1.89,—,15.34,3M,—
+DRVN,Driven Brands Holdings Inc.,piotroski,True,7,9,77.8,10.87,12.79,2.32,18.27,0.75,4.42,9.46,2M,—
+UMBF,UMB FINANCIAL CORP,lynch,True,3,4,75.0,115,12.33,1.10,9.13,—,8.50,148,2M,—
+OPY,OPPENHEIMER HOLDINGS INC.,piotroski,True,7,9,77.8,82.12,6.30,0.95,15.08,—,2.77,159,"70,020",—
+AGCO,AGCO CORP /DE,piotroski,True,8,9,88.9,95.46,9.79,1.66,17.00,1.39,1.72,112,1M,—
+GRC,The Gorman-Rupp Company,piotroski,True,8,9,88.9,67.91,33.62,4.31,12.78,2.37,1.07,26.77,"168,567",—
+R,RYDER SYSTEM INC,piotroski,True,9,9,100.0,269,22.54,3.69,16.35,0.89,4.37,140,"473,926",—
+RH,RH,greenblatt,True,3,3,100.0,60.92,9.65,19.90,206,1.19,78.80,20.85,3M,—
+RH,RH,piotroski,True,8,9,88.9,60.92,9.65,19.90,206,1.19,78.80,20.85,3M,—
+TRIP,"TRIPADVISOR, INC.",piotroski,True,8,9,88.9,7.65,24.68,1.55,6.20,1.29,3.07,5.86,8M,—
+DTM,"DT Midstream, Inc.",piotroski,True,7,9,77.8,122,28.28,2.63,9.31,1.07,1.10,66.86,2M,—
+TTC,THE TORO COMPANY,piotroski,True,8,9,88.9,95.19,23.80,6.87,28.84,1.42,—,35.33,3M,—
+PACS,"PACS Group, Inc.",piotroski,True,8,9,88.9,50.30,41.23,8.33,20.23,1.07,4.89,12.88,"794,143",—
 COO,"THE COOPER COMPANIES, INC.",piotroski,True,8,9,88.9,58.03,18.84,1.36,7.20,1.40,0.52,54.42,4M,—
-RGEN,REPLIGEN CORP,netnet,True,4,4,100.0,178,207,0.00,2.32,8.37,0.40,849,1M,—
-GSHD,"GOOSEHEAD INSURANCE, INC.",lynch,True,3,4,75.0,40.56,39.00,—,-29.14,1.60,-6.05,—,"546,695",—
-RRX,REGAL REXNORD CORP,piotroski,True,7,9,77.8,169,40.21,1.64,4.08,2.15,—,98.55,1M,—
-NVST,Envista Holdings Corp,piotroski,True,8,9,88.9,23.29,83.18,1.27,1.51,2.38,—,10.75,4M,—
-SWK,"STANLEY BLACK & DECKER, INC.",piotroski,True,8,9,88.9,99.47,37.54,1.67,4.44,1.14,—,59.62,4M,—
-SPIR,"SPIRE GLOBAL, INC.",piotroski,False,5,9,55.6,8.31,5.58,2.35,45.43,1.30,0.87,10.89,1M,—
-SPIR,"SPIRE GLOBAL, INC.",graham,False,4,9,44.4,8.31,5.58,2.35,45.43,1.30,0.87,10.89,1M,—
-SPIR,"SPIRE GLOBAL, INC.",buffett,False,2,6,33.3,8.31,5.58,2.35,45.43,1.30,0.87,10.89,1M,—
-SPIR,"SPIRE GLOBAL, INC.",lynch,False,1,4,25.0,8.31,5.58,2.35,45.43,1.30,0.87,10.89,1M,—
-SPIR,"SPIRE GLOBAL, INC.",netnet,False,1,4,25.0,8.31,5.58,2.35,45.43,1.30,0.87,10.89,1M,—
-SPIR,"SPIRE GLOBAL, INC.",custom,False,0,0,0.0,8.31,5.58,2.35,45.43,1.30,0.87,10.89,1M,—
-GRBK,"Green Brick Partners, Inc.",graham,False,7,9,77.8,48.78,6.90,1.15,16.85,—,0.32,82.05,1M,—
-GRBK,"Green Brick Partners, Inc.",greenblatt,False,2,3,66.7,48.78,6.90,1.15,16.85,—,0.32,82.05,1M,—
-GRBK,"Green Brick Partners, Inc.",piotroski,False,4,9,44.4,48.78,6.90,1.15,16.85,—,0.32,82.05,1M,—
-GRBK,"Green Brick Partners, Inc.",netnet,False,1,4,25.0,48.78,6.90,1.15,16.85,—,0.32,82.05,1M,—
-GRBK,"Green Brick Partners, Inc.",custom,False,0,0,0.0,48.78,6.90,1.15,16.85,—,0.32,82.05,1M,—
-LIF,"Life360, Inc.",piotroski,False,6,9,66.7,38.87,21.96,6.04,27.51,6.26,0.75,16.01,1M,—
-LIF,"Life360, Inc.",greenblatt,False,2,3,66.7,38.87,21.96,6.04,27.51,6.26,0.75,16.01,1M,—
-LIF,"Life360, Inc.",buffett,False,3,6,50.0,38.87,21.96,6.04,27.51,6.26,0.75,16.01,1M,—
-LIF,"Life360, Inc.",lynch,False,2,4,50.0,38.87,21.96,6.04,27.51,6.26,0.75,16.01,1M,—
-LIF,"Life360, Inc.",netnet,False,2,4,50.0,38.87,21.96,6.04,27.51,6.26,0.75,16.01,1M,—
-LIF,"Life360, Inc.",graham,False,3,9,33.3,38.87,21.96,6.04,27.51,6.26,0.75,16.01,1M,—
-LIF,"Life360, Inc.",custom,False,0,0,0.0,38.87,21.96,6.04,27.51,6.26,0.75,16.01,1M,—
-REX,REX AMERICAN RESOURCES CORPORATION,graham,False,6,9,66.7,33.81,13.52,1.84,15.57,5.94,—,32.16,1M,—
-REX,REX AMERICAN RESOURCES CORPORATION,piotroski,False,6,9,66.7,33.81,13.52,1.84,15.57,5.94,—,32.16,1M,—
-REX,REX AMERICAN RESOURCES CORPORATION,greenblatt,False,2,3,66.7,33.81,13.52,1.84,15.57,5.94,—,32.16,1M,—
+TDOC,"TELADOC HEALTH, INC.",piotroski,True,7,9,77.8,8.40,—,1.07,-14.46,2.77,1.06,—,9M,—
+RBBN,Ribbon Communications Inc.,piotroski,True,7,9,77.8,1.36,6.18,0.54,8.83,1.44,1.70,3.52,1M,—
+SHAK,SHAKE SHACK INC.,piotroski,True,8,9,88.9,68.88,63.19,5.49,8.70,1.76,2.56,17.55,2M,—
+ASYS,"AMTECH SYSTEMS, INC.",piotroski,True,7,9,77.8,15.75,63.00,2.14,3.45,5.31,0.35,6.43,"495,042",—
+ASYS,"AMTECH SYSTEMS, INC.",lynch,True,3,4,75.0,15.75,63.00,2.14,3.45,5.31,0.35,6.43,"495,042",—
+MPAA,"Motorcar Parts of America, Inc.",piotroski,True,7,9,77.8,6.70,10.81,0.50,4.66,1.46,2.83,13.63,"189,546",—
+ALNT,ALLIENT INC,piotroski,True,8,9,88.9,83.29,63.10,4.62,7.31,3.66,0.92,23.13,"250,445",—
+MYE,"Myers Industries, Inc.",piotroski,True,7,9,77.8,27.53,29.60,3.51,11.87,1.67,1.89,12.80,"526,561",—
+BNED,"BARNES & NOBLE EDUCATION, INC.",piotroski,True,8,9,88.9,16.67,34.02,1.96,5.73,1.71,1.51,9.68,"478,783",—
+TDW,TIDEWATER INC,greenblatt,False,2,3,66.7,71.01,10.69,2.62,24.51,2.90,—,63.60,1M,—
+TDW,TIDEWATER INC,buffett,False,3,6,50.0,71.01,10.69,2.62,24.51,2.90,—,63.60,1M,—
+TDW,TIDEWATER INC,graham,False,4,9,44.4,71.01,10.69,2.62,24.51,2.90,—,63.60,1M,—
+TDW,TIDEWATER INC,lynch,False,1,4,25.0,71.01,10.69,2.62,24.51,2.90,—,63.60,1M,—
+TDW,TIDEWATER INC,netnet,False,1,4,25.0,71.01,10.69,2.62,24.51,2.90,—,63.60,1M,—
+TDW,TIDEWATER INC,custom,False,0,0,0.0,71.01,10.69,2.62,24.51,2.90,—,63.60,1M,—
+CDE,"COEUR MINING, INC.",graham,False,6,9,66.7,12.60,13.26,2.34,17.68,2.47,—,10.73,75M,—
+CDE,"COEUR MINING, INC.",buffett,False,3,6,50.0,12.60,13.26,2.34,17.68,2.47,—,10.73,75M,—
+CDE,"COEUR MINING, INC.",lynch,False,2,4,50.0,12.60,13.26,2.34,17.68,2.47,—,10.73,75M,—
+CDE,"COEUR MINING, INC.",greenblatt,False,1,3,33.3,12.60,13.26,2.34,17.68,2.47,—,10.73,75M,—
+CDE,"COEUR MINING, INC.",netnet,False,1,4,25.0,12.60,13.26,2.34,17.68,2.47,—,10.73,75M,—
+CDE,"COEUR MINING, INC.",custom,False,0,0,0.0,12.60,13.26,2.34,17.68,2.47,—,10.73,75M,—
+JCAP,"Jefferson Capital, Inc. / DE",greenblatt,False,2,3,66.7,19.06,3.38,1.20,39.48,—,3.38,44.87,"292,483",—
