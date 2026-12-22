@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-22 02:23 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-22 08:59 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **35** strategy matches passed.
+Screened **75** companies · **34** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| NSLR | Neostellar Capital Corp. | greenblatt | ✅ | 100% | 5.10 | 2.87 | 0.72 | 23.77 | — | 0.34 | 302,257 | — |
-| BKE | BUCKLE, INC | greenblatt | ✅ | 100% | 38.60 | 9.32 | 4.61 | 49.39 | 1.89 | 1.33 | 572,807 | — |
-| BKE | BUCKLE, INC | buffett | ✅ | 83% | 38.60 | 9.32 | 4.61 | 49.39 | 1.89 | 1.33 | 572,807 | — |
-| BRBR | BellRing Brands, Inc. | lynch | ✅ | 100% | 17.24 | 13.79 | — | -34.64 | 3.20 | -2.99 | 4M | — |
-| VTOL | Bristow Group Inc. | piotroski | ✅ | 78% | 40.08 | 9.28 | 1.13 | 12.18 | 1.90 | 1.18 | 253,007 | — |
-| AROC | Archrock, Inc. | piotroski | ✅ | 89% | 27.93 | 15.26 | 3.27 | 21.61 | 1.54 | 1.92 | 2M | — |
-| FN | FABRINET | buffett | ✅ | 83% | 375 | 28.74 | 5.54 | 19.27 | 2.25 | 0.59 | 609,988 | — |
-| FN | FABRINET | lynch | ✅ | 75% | 375 | 28.74 | 5.54 | 19.27 | 2.25 | 0.59 | 609,988 | — |
-| CSL | CARLISLE COMPANIES INCORPORA | buffett | ✅ | 83% | 396 | 23.11 | 9.52 | 41.26 | 3.09 | — | 413,368 | — |
-| CNA | CNA FINANCIAL CORPORATION | piotroski | ✅ | 78% | 45.60 | 9.72 | 1.07 | 11.00 | — | 4.98 | 363,260 | — |
-| BFAM | BRIGHT HORIZONS FAMILY SOLUT | piotroski | ✅ | 89% | 48.08 | 14.31 | 2.06 | 14.42 | 0.52 | 1.90 | 1M | — |
-| BFAM | BRIGHT HORIZONS FAMILY SOLUT | lynch | ✅ | 75% | 48.08 | 14.31 | 2.06 | 14.42 | 0.52 | 1.90 | 1M | — |
-| BURL | BURLINGTON STORES, INC. | piotroski | ✅ | 78% | 222 | 23.30 | 7.86 | 33.76 | 1.23 | — | 1M | — |
-| EFC | Ellington Financial Inc. | lynch | ✅ | 75% | 11.54 | 9.70 | 0.63 | 6.47 | — | 9.53 | 2M | — |
-| FIVE | Five Below, Inc. | piotroski | ✅ | 100% | 183 | 28.27 | 4.62 | 16.35 | 2.01 | 1.25 | 2M | — |
-| PEN | Penumbra, Inc | piotroski | ✅ | 89% | 326 | 72.04 | 8.96 | 12.45 | 6.64 | 0.28 | 134,846 | — |
-| GEO | The GEO Group, Inc. | piotroski | ✅ | 78% | 33.93 | 18.64 | 3.15 | 16.89 | 2.01 | — | 2M | — |
-| LTH | Life Time Group Holdings, In | piotroski | ✅ | 89% | 43.48 | 26.19 | 3.14 | 11.95 | 0.63 | 1.56 | 4M | — |
-| OSW | OneSpaWorld Holdings Limited | piotroski | ✅ | 78% | 30.99 | 44.91 | 5.92 | 13.20 | 1.91 | 0.30 | 1M | — |
-| CDRE | CADRE HOLDINGS, INC. | lynch | ✅ | 75% | 32.26 | 31.63 | 4.41 | 13.89 | 3.50 | 1.42 | 284,632 | — |
-| SIG | SIGNET JEWELERS LIMITED | piotroski | ✅ | 89% | 99.25 | 14.02 | 2.10 | 14.97 | 1.60 | 2.03 | 827,510 | — |
-| BBWI | BATH & BODY WORKS, INC. | greenblatt | ✅ | 100% | 13.92 | 4.48 | — | -50.66 | 1.27 | — | 12M | — |
-| JLL | Jones Lang LaSalle Incorpora | piotroski | ✅ | 100% | 347 | 21.19 | 2.24 | 10.56 | 1.11 | 1.36 | 369,590 | — |
-| CENTA | CENTRAL GARDEN & PET CO | graham | ✅ | 89% | 31.47 | 10.39 | 1.11 | 10.64 | 4.18 | — | 573,443 | — |
-| CENTA | CENTRAL GARDEN & PET CO | piotroski | ✅ | 89% | 31.47 | 10.39 | 1.11 | 10.64 | 4.18 | — | 573,443 | — |
-| IRDM | Iridium Communications Inc. | piotroski | ✅ | 78% | 48.46 | 45.72 | 11.30 | 24.72 | 2.48 | 4.47 | 12M | — |
-| MYRG | MYR GROUP INC. | piotroski | ✅ | 89% | 315 | 41.84 | 7.50 | 17.93 | 1.33 | 1.49 | 271,833 | — |
-| DRS | Leonardo DRS, Inc. | piotroski | ✅ | 89% | 38.41 | 37.29 | 3.78 | 10.18 | 1.89 | — | 931,093 | — |
-| NPKI | NPK International Inc. | piotroski | ✅ | 78% | 8.93 | 19.84 | 2.18 | 11.09 | 1.43 | 0.26 | 539,169 | — |
-| SLGN | SILGAN HOLDINGS INC | piotroski | ✅ | 78% | 37.42 | 13.86 | 1.76 | 12.68 | 1.22 | — | 816,627 | — |
-| UE | URBAN EDGE PROPERTIES | piotroski | ✅ | 78% | 19.60 | 26.49 | 1.79 | 6.80 | — | 1.41 | 1M | — |
-| CRI | CARTER’S, INC. | graham | ✅ | 89% | 33.49 | 13.24 | 1.28 | 9.92 | 2.51 | 1.77 | 1M | — |
-| SNDR | Schneider National, Inc. | piotroski | ✅ | 78% | 27.67 | 46.90 | 1.61 | 3.43 | 2.13 | 0.60 | 722,354 | — |
+| GPOR | Gulfport Energy Corp | piotroski | ✅ | 78% | 142 | 6.60 | 1.42 | 23.32 | 0.68 | 0.65 | 214,272 | — |
+| MTG | MGIC Investment Corp | lynch | ✅ | 75% | 25.91 | 8.25 | 1.18 | 14.34 | — | 0.29 | 2M | — |
+| GMED | GLOBUS MEDICAL, INC. | piotroski | ✅ | 100% | 79.20 | 20.20 | 2.37 | 11.76 | 4.26 | 0.16 | 1M | — |
+| GMED | GLOBUS MEDICAL, INC. | lynch | ✅ | 100% | 79.20 | 20.20 | 2.37 | 11.76 | 4.26 | 0.16 | 1M | — |
+| HL | HECLA MINING CO/DE/ | piotroski | ✅ | 89% | 11.54 | 23.55 | 2.92 | 12.41 | 2.72 | 0.37 | 27M | — |
+| IRMD | IRADIMED CORPORATION | piotroski | ✅ | 89% | 90.66 | 51.81 | 12.32 | 23.76 | 7.98 | 0.15 | 66,309 | — |
+| IRMD | IRADIMED CORPORATION | buffett | ✅ | 83% | 90.66 | 51.81 | 12.32 | 23.76 | 7.98 | 0.15 | 66,309 | — |
+| IRMD | IRADIMED CORPORATION | lynch | ✅ | 75% | 90.66 | 51.81 | 12.32 | 23.76 | 7.98 | 0.15 | 66,309 | — |
+| GGG | GRACO INC. | piotroski | ✅ | 89% | 69.95 | 22.71 | 4.46 | 19.66 | 3.15 | — | 2M | — |
+| GGG | GRACO INC. | buffett | ✅ | 83% | 69.95 | 22.71 | 4.46 | 19.66 | 3.15 | — | 2M | — |
+| RMBS | RAMBUS INC | piotroski | ✅ | 89% | 96.78 | 45.87 | 7.75 | 16.89 | 8.20 | 0.12 | 2M | — |
+| COLB | COLUMBIA BANKING SYSTEM, INC | lynch | ✅ | 75% | 25.51 | 11.09 | 0.78 | 7.02 | — | 7.52 | 3M | — |
+| FSS | FEDERAL SIGNAL CORPORATION | lynch | ✅ | 75% | 122 | 30.53 | 5.45 | 17.84 | 3.02 | 0.73 | 389,740 | — |
+| EWBC | EAST WEST BANCORP, INC. | lynch | ✅ | 75% | 114 | 11.97 | 1.78 | 14.89 | — | 8.04 | 1M | — |
+| OPY | OPPENHEIMER HOLDINGS INC. | piotroski | ✅ | 78% | 80.67 | 6.19 | 0.93 | 15.08 | — | 2.77 | 98,032 | — |
+| SWX | Southwest Gas Holdings, Inc. | piotroski | ✅ | 78% | 81.73 | 13.44 | 1.49 | 11.10 | 1.28 | — | 646,386 | — |
+| RGA | REINSURANCE GROUP OF AMERICA | piotroski | ✅ | 78% | 246 | 13.93 | 1.22 | 8.78 | — | 10.63 | 405,706 | — |
+| RGA | REINSURANCE GROUP OF AMERICA | lynch | ✅ | 75% | 246 | 13.93 | 1.22 | 8.78 | — | 10.63 | 405,706 | — |
+| RBC | RBC BEARINGS INCORPORATED | piotroski | ✅ | 78% | 529 | 58.24 | 4.98 | 8.56 | 2.18 | 0.52 | 254,104 | — |
+| RBC | RBC BEARINGS INCORPORATED | lynch | ✅ | 75% | 529 | 58.24 | 4.98 | 8.56 | 2.18 | 0.52 | 254,104 | — |
+| DGII | DIGI INTERNATIONAL INC. | piotroski | ✅ | 78% | 62.31 | 45.15 | 3.43 | 7.61 | 1.09 | 0.36 | 225,673 | — |
+| DGII | DIGI INTERNATIONAL INC. | lynch | ✅ | 75% | 62.31 | 45.15 | 3.43 | 7.61 | 1.09 | 0.36 | 225,673 | — |
+| LB | LandBridge Corporation | piotroski | ✅ | 78% | 81.25 | 86.44 | 18.28 | 8.85 | 4.87 | 1.68 | 826,609 | — |
+| PGC | PEAPACK-GLADSTONE FINANCIAL  | piotroski | ✅ | 78% | 37.33 | 17.78 | 1.01 | 5.67 | — | 10.43 | 115,333 | — |
+| CCK | CROWN HOLDINGS, INC. | piotroski | ✅ | 89% | 118 | 18.56 | 4.57 | 24.61 | 1.03 | — | 700,804 | — |
+| FIGS | FIGS, Inc. | piotroski | ✅ | 89% | 22.67 | 119 | 9.30 | 7.83 | 4.94 | 0.33 | 2M | — |
+| SONO | SONOS, INC. | piotroski | ✅ | 78% | 20.88 | 28.60 | 6.59 | 23.12 | 1.50 | 1.42 | 3M | — |
+| MPAA | Motorcar Parts of America, I | piotroski | ✅ | 78% | 7.01 | 11.31 | 0.53 | 4.66 | 1.46 | 2.83 | 125,922 | — |
+| LW | LAMB WESTON HOLDINGS, INC. | piotroski | ✅ | 78% | 50.07 | 24.07 | 3.82 | 15.89 | 1.42 | — | 2M | — |
+| MSGE | MADISON SQUARE GARDEN ENTERT | piotroski | ✅ | 100% | 80.00 | 57.97 | 83.88 | 145 | 0.70 | 41.27 | 448,271 | — |
+| THO | THOR Industries, Inc. | piotroski | ✅ | 78% | 65.06 | 19.25 | 0.80 | 4.17 | 1.77 | — | 2M | — |
+| IPGP | IPG PHOTONICS CORP | piotroski | ✅ | 78% | 68.20 | 93.42 | 1.37 | 1.46 | 6.08 | 0.14 | 345,380 | — |
 | AMRX | Amneal Pharmaceuticals, Inc. | piotroski | ✅ | 78% | 21.84 | 99.27 | — | -102 | 2.17 | — | 2M | — |
 | MNRO | MONRO, INC. | piotroski | ✅ | 78% | 7.28 | 243 | 0.37 | 0.37 | 0.46 | 1.65 | 2M | — |
-| NSLR | Neostellar Capital Corp. | lynch | ▫️ | 50% | 5.10 | 2.87 | 0.72 | 23.77 | — | 0.34 | 302,257 | — |
-| NSLR | Neostellar Capital Corp. | graham | ▫️ | 44% | 5.10 | 2.87 | 0.72 | 23.77 | — | 0.34 | 302,257 | — |
-| NSLR | Neostellar Capital Corp. | piotroski | ▫️ | 44% | 5.10 | 2.87 | 0.72 | 23.77 | — | 0.34 | 302,257 | — |
-| NSLR | Neostellar Capital Corp. | buffett | ▫️ | 33% | 5.10 | 2.87 | 0.72 | 23.77 | — | 0.34 | 302,257 | — |
-| NSLR | Neostellar Capital Corp. | netnet | ▫️ | 25% | 5.10 | 2.87 | 0.72 | 23.77 | — | 0.34 | 302,257 | — |
-| NSLR | Neostellar Capital Corp. | custom | ▫️ | 0% | 5.10 | 2.87 | 0.72 | 23.77 | — | 0.34 | 302,257 | — |
-| BKE | BUCKLE, INC | graham | ▫️ | 67% | 38.60 | 9.32 | 4.61 | 49.39 | 1.89 | 1.33 | 572,807 | — |
-| BKE | BUCKLE, INC | piotroski | ▫️ | 67% | 38.60 | 9.32 | 4.61 | 49.39 | 1.89 | 1.33 | 572,807 | — |
-| BKE | BUCKLE, INC | lynch | ▫️ | 50% | 38.60 | 9.32 | 4.61 | 49.39 | 1.89 | 1.33 | 572,807 | — |
-| BKE | BUCKLE, INC | netnet | ▫️ | 25% | 38.60 | 9.32 | 4.61 | 49.39 | 1.89 | 1.33 | 572,807 | — |
-| BKE | BUCKLE, INC | custom | ▫️ | 0% | 38.60 | 9.32 | 4.61 | 49.39 | 1.89 | 1.33 | 572,807 | — |
-| BRBR | BellRing Brands, Inc. | greenblatt | ▫️ | 67% | 17.24 | 13.79 | — | -34.64 | 3.20 | -2.99 | 4M | — |
-| BRBR | BellRing Brands, Inc. | graham | ▫️ | 56% | 17.24 | 13.79 | — | -34.64 | 3.20 | -2.99 | 4M | — |
-| BRBR | BellRing Brands, Inc. | piotroski | ▫️ | 56% | 17.24 | 13.79 | — | -34.64 | 3.20 | -2.99 | 4M | — |
-| BRBR | BellRing Brands, Inc. | buffett | ▫️ | 50% | 17.24 | 13.79 | — | -34.64 | 3.20 | -2.99 | 4M | — |
+| GPOR | Gulfport Energy Corp | greenblatt | ▫️ | 67% | 142 | 6.60 | 1.42 | 23.32 | 0.68 | 0.65 | 214,272 | — |
+| GPOR | Gulfport Energy Corp | graham | ▫️ | 56% | 142 | 6.60 | 1.42 | 23.32 | 0.68 | 0.65 | 214,272 | — |
+| GPOR | Gulfport Energy Corp | lynch | ▫️ | 50% | 142 | 6.60 | 1.42 | 23.32 | 0.68 | 0.65 | 214,272 | — |
+| GPOR | Gulfport Energy Corp | buffett | ▫️ | 33% | 142 | 6.60 | 1.42 | 23.32 | 0.68 | 0.65 | 214,272 | — |
+| GPOR | Gulfport Energy Corp | netnet | ▫️ | 25% | 142 | 6.60 | 1.42 | 23.32 | 0.68 | 0.65 | 214,272 | — |
+| GPOR | Gulfport Energy Corp | custom | ▫️ | 0% | 142 | 6.60 | 1.42 | 23.32 | 0.68 | 0.65 | 214,272 | — |
+| ARLP | ALLIANCE RESOURCE PARTNERS L | piotroski | ▫️ | 44% | 22.26 | — | — | — | 2.10 | — | 306,217 | — |
+| ARLP | ALLIANCE RESOURCE PARTNERS L | graham | ▫️ | 33% | 22.26 | — | — | — | 2.10 | — | 306,217 | — |
+| ARLP | ALLIANCE RESOURCE PARTNERS L | buffett | ▫️ | 33% | 22.26 | — | — | — | 2.10 | — | 306,217 | — |
+| ARLP | ALLIANCE RESOURCE PARTNERS L | greenblatt | ▫️ | 33% | 22.26 | — | — | — | 2.10 | — | 306,217 | — |
+| ARLP | ALLIANCE RESOURCE PARTNERS L | lynch | ▫️ | 25% | 22.26 | — | — | — | 2.10 | — | 306,217 | — |
+| ARLP | ALLIANCE RESOURCE PARTNERS L | netnet | ▫️ | 25% | 22.26 | — | — | — | 2.10 | — | 306,217 | — |
+| ARLP | ALLIANCE RESOURCE PARTNERS L | custom | ▫️ | 0% | 22.26 | — | — | — | 2.10 | — | 306,217 | — |
+| IESC | IES Holdings, Inc. | graham | ▫️ | 67% | 183 | 13.81 | 5.25 | 38.07 | 1.61 | 0.93 | 351,142 | — |
+| IESC | IES Holdings, Inc. | buffett | ▫️ | 67% | 183 | 13.81 | 5.25 | 38.07 | 1.61 | 0.93 | 351,142 | — |
+| IESC | IES Holdings, Inc. | greenblatt | ▫️ | 67% | 183 | 13.81 | 5.25 | 38.07 | 1.61 | 0.93 | 351,142 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.

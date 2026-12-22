@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-NSLR,Neostellar Capital Corp.,greenblatt,True,3,3,100.0,5.10,2.87,0.72,23.77,—,0.34,16.90,"302,257",—
-BKE,"BUCKLE, INC",greenblatt,True,3,3,100.0,38.60,9.32,4.61,49.39,1.89,1.33,27.93,"572,807",—
-BKE,"BUCKLE, INC",buffett,True,5,6,83.3,38.60,9.32,4.61,49.39,1.89,1.33,27.93,"572,807",—
-BRBR,"BellRing Brands, Inc.",lynch,True,4,4,100.0,17.24,13.79,—,-34.64,3.20,-2.99,—,4M,—
-VTOL,Bristow Group Inc.,piotroski,True,7,9,77.8,40.08,9.28,1.13,12.18,1.90,1.18,58.71,"253,007",—
-AROC,"Archrock, Inc.",piotroski,True,8,9,88.9,27.93,15.26,3.27,21.61,1.54,1.92,18.75,2M,—
-FN,FABRINET,buffett,True,5,6,83.3,375,28.74,5.54,19.27,2.25,0.59,141,"609,988",—
-FN,FABRINET,lynch,True,3,4,75.0,375,28.74,5.54,19.27,2.25,0.59,141,"609,988",—
-CSL,CARLISLE COMPANIES INCORPORATED,buffett,True,5,6,83.3,396,23.11,9.52,41.26,3.09,—,127,"413,368",—
-CNA,CNA FINANCIAL CORPORATION,piotroski,True,7,9,77.8,45.60,9.72,1.07,11.00,—,4.98,67.10,"363,260",—
-BFAM,BRIGHT HORIZONS FAMILY SOLUTIONS INC.,piotroski,True,8,9,88.9,48.08,14.31,2.06,14.42,0.52,1.90,41.99,1M,—
-BFAM,BRIGHT HORIZONS FAMILY SOLUTIONS INC.,lynch,True,3,4,75.0,48.08,14.31,2.06,14.42,0.52,1.90,41.99,1M,—
-BURL,"BURLINGTON STORES, INC.",piotroski,True,7,9,77.8,222,23.30,7.86,33.76,1.23,—,77.66,1M,—
-EFC,Ellington Financial Inc.,lynch,True,3,4,75.0,11.54,9.70,0.63,6.47,—,9.53,22.10,2M,—
-FIVE,"Five Below, Inc.",piotroski,True,9,9,100.0,183,28.27,4.62,16.35,2.01,1.25,75.89,2M,—
-PEN,"Penumbra, Inc",piotroski,True,8,9,88.9,326,72.04,8.96,12.45,6.64,0.28,60.79,"134,846",—
-GEO,"The GEO Group, Inc.",piotroski,True,7,9,77.8,33.93,18.64,3.15,16.89,2.01,—,21.01,2M,—
-LTH,"Life Time Group Holdings, Inc.",piotroski,True,8,9,88.9,43.48,26.19,3.14,11.95,0.63,1.56,22.76,4M,—
-OSW,OneSpaWorld Holdings Limited,piotroski,True,7,9,77.8,30.99,44.91,5.92,13.20,1.91,0.30,9.01,1M,—
-CDRE,"CADRE HOLDINGS, INC.",lynch,True,3,4,75.0,32.26,31.63,4.41,13.89,3.50,1.42,12.96,"284,632",—
-SIG,SIGNET JEWELERS LIMITED,piotroski,True,8,9,88.9,99.25,14.02,2.10,14.97,1.60,2.03,86.77,"827,510",—
-BBWI,"BATH & BODY WORKS, INC.",greenblatt,True,3,3,100.0,13.92,4.48,—,-50.66,1.27,—,—,12M,—
-JLL,Jones Lang LaSalle Incorporated,piotroski,True,9,9,100.0,347,21.19,2.24,10.56,1.11,1.36,239,"369,590",—
-CENTA,CENTRAL GARDEN & PET CO,graham,True,8,9,88.9,31.47,10.39,1.11,10.64,4.18,—,44.05,"573,443",—
-CENTA,CENTRAL GARDEN & PET CO,piotroski,True,8,9,88.9,31.47,10.39,1.11,10.64,4.18,—,44.05,"573,443",—
-IRDM,Iridium Communications Inc.,piotroski,True,7,9,77.8,48.46,45.72,11.30,24.72,2.48,4.47,10.11,12M,—
-MYRG,MYR GROUP INC.,piotroski,True,8,9,88.9,315,41.84,7.50,17.93,1.33,1.49,84.34,"271,833",—
-DRS,"Leonardo DRS, Inc.",piotroski,True,8,9,88.9,38.41,37.29,3.78,10.18,1.89,—,15.34,"931,093",—
-NPKI,NPK International Inc.,piotroski,True,7,9,77.8,8.93,19.84,2.18,11.09,1.43,0.26,6.44,"539,169",—
-SLGN,SILGAN HOLDINGS INC,piotroski,True,7,9,77.8,37.42,13.86,1.76,12.68,1.22,—,35.97,"816,627",—
-UE,URBAN EDGE PROPERTIES,piotroski,True,7,9,77.8,19.60,26.49,1.79,6.80,—,1.41,13.49,1M,—
-CRI,"CARTER’S, INC.",graham,True,8,9,88.9,33.49,13.24,1.28,9.92,2.51,1.77,38.57,1M,—
-SNDR,"Schneider National, Inc.",piotroski,True,7,9,77.8,27.67,46.90,1.61,3.43,2.13,0.60,15.11,"722,354",—
+GPOR,Gulfport Energy Corp,piotroski,True,7,9,77.8,142,6.60,1.42,23.32,0.68,0.65,219,"214,272",—
+MTG,MGIC Investment Corp,lynch,True,3,4,75.0,25.91,8.25,1.18,14.34,—,0.29,39.33,2M,—
+GMED,"GLOBUS MEDICAL, INC.",piotroski,True,9,9,100.0,79.20,20.20,2.37,11.76,4.26,0.16,54.25,1M,—
+GMED,"GLOBUS MEDICAL, INC.",lynch,True,4,4,100.0,79.20,20.20,2.37,11.76,4.26,0.16,54.25,1M,—
+HL,HECLA MINING CO/DE/,piotroski,True,8,9,88.9,11.54,23.55,2.92,12.41,2.72,0.37,6.60,27M,—
+IRMD,IRADIMED CORPORATION,piotroski,True,8,9,88.9,90.66,51.81,12.32,23.76,7.98,0.15,17.02,"66,309",—
+IRMD,IRADIMED CORPORATION,buffett,True,5,6,83.3,90.66,51.81,12.32,23.76,7.98,0.15,17.02,"66,309",—
+IRMD,IRADIMED CORPORATION,lynch,True,3,4,75.0,90.66,51.81,12.32,23.76,7.98,0.15,17.02,"66,309",—
+GGG,GRACO INC.,piotroski,True,8,9,88.9,69.95,22.71,4.46,19.66,3.15,—,32.97,2M,—
+GGG,GRACO INC.,buffett,True,5,6,83.3,69.95,22.71,4.46,19.66,3.15,—,32.97,2M,—
+RMBS,RAMBUS INC,piotroski,True,8,9,88.9,96.78,45.87,7.75,16.89,8.20,0.12,24.35,2M,—
+COLB,"COLUMBIA BANKING SYSTEM, INC.",lynch,True,3,4,75.0,25.51,11.09,0.78,7.02,—,7.52,41.19,3M,—
+FSS,FEDERAL SIGNAL CORPORATION,lynch,True,3,4,75.0,122,30.53,5.45,17.84,3.02,0.73,45.03,"389,740",—
+EWBC,"EAST WEST BANCORP, INC.",lynch,True,3,4,75.0,114,11.97,1.78,14.89,—,8.04,117,1M,—
+OPY,OPPENHEIMER HOLDINGS INC.,piotroski,True,7,9,77.8,80.67,6.19,0.93,15.08,—,2.77,159,"98,032",—
+SWX,"Southwest Gas Holdings, Inc.",piotroski,True,7,9,77.8,81.73,13.44,1.49,11.10,1.28,—,86.55,"646,386",—
+RGA,"REINSURANCE GROUP OF AMERICA, INCORPORATED",piotroski,True,7,9,77.8,246,13.93,1.22,8.78,—,10.63,283,"405,706",—
+RGA,"REINSURANCE GROUP OF AMERICA, INCORPORATED",lynch,True,3,4,75.0,246,13.93,1.22,8.78,—,10.63,283,"405,706",—
+RBC,RBC BEARINGS INCORPORATED,piotroski,True,7,9,77.8,529,58.24,4.98,8.56,2.18,0.52,147,"254,104",—
+RBC,RBC BEARINGS INCORPORATED,lynch,True,3,4,75.0,529,58.24,4.98,8.56,2.18,0.52,147,"254,104",—
+DGII,DIGI INTERNATIONAL INC.,piotroski,True,7,9,77.8,62.31,45.15,3.43,7.61,1.09,0.36,23.75,"225,673",—
+DGII,DIGI INTERNATIONAL INC.,lynch,True,3,4,75.0,62.31,45.15,3.43,7.61,1.09,0.36,23.75,"225,673",—
+LB,LandBridge Corporation,piotroski,True,7,9,77.8,81.25,86.44,18.28,8.85,4.87,1.68,9.70,"826,609",—
+PGC,PEAPACK-GLADSTONE FINANCIAL CORPORATION,piotroski,True,7,9,77.8,37.33,17.78,1.01,5.67,—,10.43,41.86,"115,333",—
+CCK,"CROWN HOLDINGS, INC.",piotroski,True,8,9,88.9,118,18.56,4.57,24.61,1.03,—,60.99,"700,804",—
+FIGS,"FIGS, Inc.",piotroski,True,8,9,88.9,22.67,119,9.30,7.83,4.94,0.33,3.23,2M,—
+SONO,"SONOS, INC.",piotroski,True,7,9,77.8,20.88,28.60,6.59,23.12,1.50,1.42,7.21,3M,—
+MPAA,"Motorcar Parts of America, Inc.",piotroski,True,7,9,77.8,7.01,11.31,0.53,4.66,1.46,2.83,13.63,"125,922",—
+LW,"LAMB WESTON HOLDINGS, INC.",piotroski,True,7,9,77.8,50.07,24.07,3.82,15.89,1.42,—,24.78,2M,—
+MSGE,MADISON SQUARE GARDEN ENTERTAINMENT CORP.,piotroski,True,9,9,100.0,80.00,57.97,83.88,145,0.70,41.27,5.44,"448,271",—
+THO,"THOR Industries, Inc.",piotroski,True,7,9,77.8,65.06,19.25,0.80,4.17,1.77,—,78.52,2M,—
+IPGP,IPG PHOTONICS CORP,piotroski,True,7,9,77.8,68.20,93.42,1.37,1.46,6.08,0.14,28.63,"345,380",—
 AMRX,"Amneal Pharmaceuticals, Inc.",piotroski,True,7,9,77.8,21.84,99.27,—,-102,2.17,—,—,2M,—
 MNRO,"MONRO, INC.",piotroski,True,7,9,77.8,7.28,243,0.37,0.37,0.46,1.65,3.65,2M,—
-NSLR,Neostellar Capital Corp.,lynch,False,2,4,50.0,5.10,2.87,0.72,23.77,—,0.34,16.90,"302,257",—
-NSLR,Neostellar Capital Corp.,graham,False,4,9,44.4,5.10,2.87,0.72,23.77,—,0.34,16.90,"302,257",—
-NSLR,Neostellar Capital Corp.,piotroski,False,4,9,44.4,5.10,2.87,0.72,23.77,—,0.34,16.90,"302,257",—
-NSLR,Neostellar Capital Corp.,buffett,False,2,6,33.3,5.10,2.87,0.72,23.77,—,0.34,16.90,"302,257",—
-NSLR,Neostellar Capital Corp.,netnet,False,1,4,25.0,5.10,2.87,0.72,23.77,—,0.34,16.90,"302,257",—
-NSLR,Neostellar Capital Corp.,custom,False,0,0,0.0,5.10,2.87,0.72,23.77,—,0.34,16.90,"302,257",—
-BKE,"BUCKLE, INC",graham,False,6,9,66.7,38.60,9.32,4.61,49.39,1.89,1.33,27.93,"572,807",—
-BKE,"BUCKLE, INC",piotroski,False,6,9,66.7,38.60,9.32,4.61,49.39,1.89,1.33,27.93,"572,807",—
-BKE,"BUCKLE, INC",lynch,False,2,4,50.0,38.60,9.32,4.61,49.39,1.89,1.33,27.93,"572,807",—
-BKE,"BUCKLE, INC",netnet,False,1,4,25.0,38.60,9.32,4.61,49.39,1.89,1.33,27.93,"572,807",—
-BKE,"BUCKLE, INC",custom,False,0,0,0.0,38.60,9.32,4.61,49.39,1.89,1.33,27.93,"572,807",—
-BRBR,"BellRing Brands, Inc.",greenblatt,False,2,3,66.7,17.24,13.79,—,-34.64,3.20,-2.99,—,4M,—
-BRBR,"BellRing Brands, Inc.",graham,False,5,9,55.6,17.24,13.79,—,-34.64,3.20,-2.99,—,4M,—
-BRBR,"BellRing Brands, Inc.",piotroski,False,5,9,55.6,17.24,13.79,—,-34.64,3.20,-2.99,—,4M,—
-BRBR,"BellRing Brands, Inc.",buffett,False,3,6,50.0,17.24,13.79,—,-34.64,3.20,-2.99,—,4M,—
+GPOR,Gulfport Energy Corp,greenblatt,False,2,3,66.7,142,6.60,1.42,23.32,0.68,0.65,219,"214,272",—
+GPOR,Gulfport Energy Corp,graham,False,5,9,55.6,142,6.60,1.42,23.32,0.68,0.65,219,"214,272",—
+GPOR,Gulfport Energy Corp,lynch,False,2,4,50.0,142,6.60,1.42,23.32,0.68,0.65,219,"214,272",—
+GPOR,Gulfport Energy Corp,buffett,False,2,6,33.3,142,6.60,1.42,23.32,0.68,0.65,219,"214,272",—
+GPOR,Gulfport Energy Corp,netnet,False,1,4,25.0,142,6.60,1.42,23.32,0.68,0.65,219,"214,272",—
+GPOR,Gulfport Energy Corp,custom,False,0,0,0.0,142,6.60,1.42,23.32,0.68,0.65,219,"214,272",—
+ARLP,ALLIANCE RESOURCE PARTNERS LP,piotroski,False,4,9,44.4,22.26,—,—,—,2.10,—,—,"306,217",—
+ARLP,ALLIANCE RESOURCE PARTNERS LP,graham,False,3,9,33.3,22.26,—,—,—,2.10,—,—,"306,217",—
+ARLP,ALLIANCE RESOURCE PARTNERS LP,buffett,False,2,6,33.3,22.26,—,—,—,2.10,—,—,"306,217",—
+ARLP,ALLIANCE RESOURCE PARTNERS LP,greenblatt,False,1,3,33.3,22.26,—,—,—,2.10,—,—,"306,217",—
+ARLP,ALLIANCE RESOURCE PARTNERS LP,lynch,False,1,4,25.0,22.26,—,—,—,2.10,—,—,"306,217",—
+ARLP,ALLIANCE RESOURCE PARTNERS LP,netnet,False,1,4,25.0,22.26,—,—,—,2.10,—,—,"306,217",—
+ARLP,ALLIANCE RESOURCE PARTNERS LP,custom,False,0,0,0.0,22.26,—,—,—,2.10,—,—,"306,217",—
+IESC,"IES Holdings, Inc.",graham,False,6,9,66.7,183,13.81,5.25,38.07,1.61,0.93,102,"351,142",—
+IESC,"IES Holdings, Inc.",buffett,False,4,6,66.7,183,13.81,5.25,38.07,1.61,0.93,102,"351,142",—
+IESC,"IES Holdings, Inc.",greenblatt,False,2,3,66.7,183,13.81,5.25,38.07,1.61,0.93,102,"351,142",—
