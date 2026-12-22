@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-22 16:27 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-22 21:41 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **37** strategy matches passed.
+Screened **75** companies · **35** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| GOOGM | Alphabet Inc. | graham | ✅ | 100% | 43.39 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 2M | — |
-| GOOGM | Alphabet Inc. | buffett | ✅ | 100% | 43.39 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 2M | — |
-| GOOGM | Alphabet Inc. | greenblatt | ✅ | 100% | 43.39 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 2M | — |
-| GOOGM | Alphabet Inc. | lynch | ✅ | 100% | 43.39 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 2M | — |
-| SAFX | XCF Global, Inc. | greenblatt | ✅ | 100% | 0.15 | 0.28 | 0.56 | 197 | 0.11 | 10.14 | 1M | — |
-| NMIH | NMI Holdings, Inc. | lynch | ✅ | 100% | 37.54 | 7.63 | 1.14 | 15.00 | — | 0.48 | 55,778 | — |
-| NMIH | NMI Holdings, Inc. | buffett | ✅ | 83% | 37.54 | 7.63 | 1.14 | 15.00 | — | 0.48 | 55,778 | — |
-| SD | SANDRIDGE ENERGY, INC. | piotroski | ✅ | 89% | 11.16 | 5.87 | 0.81 | 13.74 | 2.17 | 0.26 | 74,706 | — |
-| FBP | FIRST BANCORP | piotroski | ✅ | 89% | 21.18 | 9.85 | 1.73 | 17.53 | — | 8.73 | 264,760 | — |
-| FBP | FIRST BANCORP | lynch | ✅ | 75% | 21.18 | 9.85 | 1.73 | 17.53 | — | 8.73 | 264,760 | — |
-| HL | HECLA MINING CO/DE/ | piotroski | ✅ | 89% | 11.44 | 23.34 | 2.89 | 12.41 | 2.72 | 0.37 | 7M | — |
-| FHI | Federated Hermes, Inc. | greenblatt | ✅ | 100% | 58.36 | 11.38 | 3.66 | 33.69 | 2.75 | 0.81 | 196,066 | — |
-| FHI | Federated Hermes, Inc. | piotroski | ✅ | 89% | 58.36 | 11.38 | 3.66 | 33.69 | 2.75 | 0.81 | 196,066 | — |
-| BELFA | BEL FUSE INC /NJ | piotroski | ✅ | 89% | 164 | — | — | 14.46 | 3.02 | 0.98 | 9,629 | — |
-| DFH | DREAM FINDERS HOMES, INC. | lynch | ✅ | 75% | 6.16 | 2.88 | 0.44 | 15.25 | — | 1.49 | 1M | — |
-| MAT | MATTEL INC /DE/ | lynch | ✅ | 75% | 13.90 | 11.21 | 2.00 | 17.80 | 2.15 | — | 1M | — |
-| IT | Gartner, Inc. | lynch | ✅ | 75% | 171 | 17.74 | 40.46 | 228 | 1.00 | 24.27 | 99,020 | — |
-| ACLS | AXCELIS TECHNOLOGIES INC | lynch | ✅ | 75% | 105 | 27.67 | 3.22 | 11.62 | 4.77 | 0.32 | 224,171 | — |
-| GPK | Graphic Packaging Holding Co | lynch | ✅ | 75% | 10.04 | 6.78 | 0.90 | 13.31 | 1.30 | — | 9M | — |
-| HRB | H&R BLOCK INC | greenblatt | ✅ | 100% | 48.37 | 8.55 | 53.05 | 624 | 1.13 | 26.72 | 2M | — |
-| HRB | H&R BLOCK INC | piotroski | ✅ | 89% | 48.37 | 8.55 | 53.05 | 624 | 1.13 | 26.72 | 2M | — |
-| TILE | INTERFACE INC | piotroski | ✅ | 89% | 28.20 | 14.39 | 2.60 | 18.12 | 2.34 | 0.88 | 79,511 | — |
-| KEX | KIRBY CORPORATION | piotroski | ✅ | 89% | 124 | 19.65 | 2.06 | 10.49 | 1.53 | — | 126,526 | — |
-| SXI | STANDEX INTERNATIONAL CORP/D | piotroski | ✅ | 78% | 212 | 24.41 | 3.38 | 13.85 | 2.40 | — | 22,864 | — |
-| TRN | TRINITY INDUSTRIES INC | greenblatt | ✅ | 100% | 27.40 | 8.98 | 2.11 | 23.50 | — | 6.76 | 632,137 | — |
-| TRN | TRINITY INDUSTRIES INC | piotroski | ✅ | 78% | 27.40 | 8.98 | 2.11 | 23.50 | — | 6.76 | 632,137 | — |
-| AM | ANTERO MIDSTREAM CORPORATION | piotroski | ✅ | 78% | 21.29 | 24.76 | 5.21 | 20.95 | 3.41 | 1.98 | 317,140 | — |
-| DGII | DIGI INTERNATIONAL INC. | piotroski | ✅ | 78% | 60.68 | 43.97 | 3.34 | 7.61 | 1.09 | 0.36 | 25,929 | — |
-| DGII | DIGI INTERNATIONAL INC. | lynch | ✅ | 75% | 60.68 | 43.97 | 3.34 | 7.61 | 1.09 | 0.36 | 25,929 | — |
-| R | RYDER SYSTEM INC | piotroski | ✅ | 100% | 271 | 22.67 | 3.71 | 16.35 | 0.89 | 4.37 | 204,764 | — |
-| IMAX | IMAX Corporation | piotroski | ✅ | 78% | 49.55 | 78.65 | 8.15 | 10.32 | — | 1.38 | 123,241 | — |
+| GOOGM | Alphabet Inc. | graham | ✅ | 100% | 43.40 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 626,371 | — |
+| GOOGM | Alphabet Inc. | buffett | ✅ | 100% | 43.40 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 626,371 | — |
+| GOOGM | Alphabet Inc. | greenblatt | ✅ | 100% | 43.40 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 626,371 | — |
+| GOOGM | Alphabet Inc. | lynch | ✅ | 100% | 43.40 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 626,371 | — |
+| SON | Sonoco Products Company | piotroski | ✅ | 89% | 43.80 | 4.35 | 1.21 | 27.75 | 1.05 | 2.08 | 855,581 | — |
+| SON | Sonoco Products Company | lynch | ✅ | 75% | 43.80 | 4.35 | 1.21 | 27.75 | 1.05 | 2.08 | 855,581 | — |
+| MTG | MGIC Investment Corp | lynch | ✅ | 75% | 26.29 | 8.37 | 1.20 | 14.34 | — | 0.29 | 2M | — |
+| EAT | BRINKER INTERNATIONAL, INC. | piotroski | ✅ | 100% | 213 | 19.60 | 21.51 | 110 | 0.45 | — | 782,748 | — |
+| EAT | BRINKER INTERNATIONAL, INC. | lynch | ✅ | 75% | 213 | 19.60 | 21.51 | 110 | 0.45 | — | 782,748 | — |
+| KFY | KORN FERRY | piotroski | ✅ | 100% | 68.12 | 13.05 | 1.81 | 14.06 | 1.94 | 1.06 | 552,120 | — |
+| KFY | KORN FERRY | lynch | ✅ | 75% | 68.12 | 13.05 | 1.81 | 14.06 | 1.94 | 1.06 | 552,120 | — |
+| EBF | ENNIS, INC. | piotroski | ✅ | 78% | 18.47 | 11.13 | 1.54 | 13.81 | 3.72 | 0.16 | 328,465 | — |
+| EBF | ENNIS, INC. | lynch | ✅ | 75% | 18.47 | 11.13 | 1.54 | 13.81 | 3.72 | 0.16 | 328,465 | — |
+| GGG | GRACO INC. | piotroski | ✅ | 89% | 69.95 | 22.71 | 4.46 | 19.66 | 3.15 | — | 2M | — |
+| GGG | GRACO INC. | buffett | ✅ | 83% | 69.95 | 22.71 | 4.46 | 19.66 | 3.15 | — | 2M | — |
+| CVCO | CAVCO INDUSTRIES, INC. | piotroski | ✅ | 89% | 650 | 27.11 | 4.68 | 17.27 | 2.46 | 0.35 | 101,636 | — |
+| CVCO | CAVCO INDUSTRIES, INC. | buffett | ✅ | 83% | 650 | 27.11 | 4.68 | 17.27 | 2.46 | 0.35 | 101,636 | — |
+| CVCO | CAVCO INDUSTRIES, INC. | lynch | ✅ | 75% | 650 | 27.11 | 4.68 | 17.27 | 2.46 | 0.35 | 101,636 | — |
+| AYI | ACUITY INC. | piotroski | ✅ | 89% | 313 | 18.37 | 3.28 | 17.86 | 1.69 | 0.64 | 238,011 | — |
+| BDC | BELDEN INC. | piotroski | ✅ | 89% | 106 | 17.86 | 3.36 | 18.78 | 1.93 | — | 535,234 | — |
+| ADUS | Addus HomeCare Corp | lynch | ✅ | 100% | 116 | 22.16 | 1.96 | 8.84 | 1.80 | 0.32 | 328,682 | — |
+| ADUS | Addus HomeCare Corp | piotroski | ✅ | 89% | 116 | 22.16 | 1.96 | 8.84 | 1.80 | 0.32 | 328,682 | — |
+| VIRT | Virtu Financial, Inc. | piotroski | ✅ | 78% | 51.11 | 9.96 | 2.76 | 29.60 | — | 11.49 | 1M | — |
+| AM | ANTERO MIDSTREAM CORPORATION | piotroski | ✅ | 78% | 21.17 | 24.62 | 5.18 | 20.95 | 3.41 | 1.98 | 2M | — |
+| ALLY | Ally Financial Inc. | piotroski | ✅ | 78% | 37.22 | 15.70 | 0.75 | 5.50 | — | 11.65 | 3M | — |
 | IEX | IDEX CORP | piotroski | ✅ | 78% | 232 | 36.22 | 4.34 | 12.00 | 2.86 | 0.72 | 519,822 | — |
-| DRS | Leonardo DRS, Inc. | piotroski | ✅ | 89% | 37.83 | 36.73 | 3.72 | 10.18 | 1.89 | — | 107,863 | — |
-| ALGN | ALIGN TECHNOLOGY, INC. | piotroski | ✅ | 78% | 145 | 25.75 | 2.61 | 10.13 | 1.36 | 0.54 | 67,325 | — |
-| NPKI | NPK International Inc. | piotroski | ✅ | 78% | 8.93 | 19.84 | 2.18 | 11.09 | 1.43 | 0.26 | 539,169 | — |
-| LNT | ALLIANT ENERGY CORPORATION | piotroski | ✅ | 78% | 70.15 | 22.34 | 2.47 | 11.04 | 0.80 | — | 375,106 | — |
-| WRBY | Warby Parker Inc. | piotroski | ✅ | 78% | 19.20 | 1,920 | 6.53 | 0.45 | 2.35 | 0.96 | 4M | — |
-| GOOGM | Alphabet Inc. | piotroski | ▫️ | 67% | 43.39 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 2M | — |
-| GOOGM | Alphabet Inc. | netnet | ▫️ | 50% | 43.39 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 2M | — |
-| GOOGM | Alphabet Inc. | custom | ▫️ | 0% | 43.39 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 2M | — |
-| SAFX | XCF Global, Inc. | graham | ▫️ | 44% | 0.15 | 0.28 | 0.56 | 197 | 0.11 | 10.14 | 1M | — |
-| SAFX | XCF Global, Inc. | buffett | ▫️ | 33% | 0.15 | 0.28 | 0.56 | 197 | 0.11 | 10.14 | 1M | — |
-| SAFX | XCF Global, Inc. | lynch | ▫️ | 25% | 0.15 | 0.28 | 0.56 | 197 | 0.11 | 10.14 | 1M | — |
-| SAFX | XCF Global, Inc. | netnet | ▫️ | 25% | 0.15 | 0.28 | 0.56 | 197 | 0.11 | 10.14 | 1M | — |
-| SAFX | XCF Global, Inc. | piotroski | ▫️ | 11% | 0.15 | 0.28 | 0.56 | 197 | 0.11 | 10.14 | 1M | — |
-| SAFX | XCF Global, Inc. | custom | ▫️ | 0% | 0.15 | 0.28 | 0.56 | 197 | 0.11 | 10.14 | 1M | — |
-| NMIH | NMI Holdings, Inc. | graham | ▫️ | 78% | 37.54 | 7.63 | 1.14 | 15.00 | — | 0.48 | 55,778 | — |
-| NMIH | NMI Holdings, Inc. | greenblatt | ▫️ | 67% | 37.54 | 7.63 | 1.14 | 15.00 | — | 0.48 | 55,778 | — |
-| NMIH | NMI Holdings, Inc. | piotroski | ▫️ | 56% | 37.54 | 7.63 | 1.14 | 15.00 | — | 0.48 | 55,778 | — |
-| NMIH | NMI Holdings, Inc. | netnet | ▫️ | 25% | 37.54 | 7.63 | 1.14 | 15.00 | — | 0.48 | 55,778 | — |
+| DRS | Leonardo DRS, Inc. | piotroski | ✅ | 89% | 37.57 | 36.48 | 3.70 | 10.18 | 1.89 | — | 706,693 | — |
+| FUL | FULLER H B CO | piotroski | ✅ | 78% | 46.79 | 17.01 | 1.29 | 7.59 | 1.70 | 1.59 | 580,964 | — |
+| LW | LAMB WESTON HOLDINGS, INC. | piotroski | ✅ | 78% | 49.68 | 23.88 | 3.79 | 15.89 | 1.42 | — | 1M | — |
+| ZUMZ | ZUMIEZ INC | piotroski | ✅ | 89% | 11.11 | 14.24 | 0.59 | 4.13 | 2.01 | 0.99 | 224,366 | — |
+| MKSI | MKS INC. | piotroski | ✅ | 89% | 195 | 44.65 | 4.86 | 10.85 | 2.71 | 2.24 | 964,510 | — |
+| BNED | BARNES & NOBLE EDUCATION, IN | piotroski | ✅ | 89% | 16.78 | 34.24 | 1.97 | 5.73 | 1.71 | 1.51 | 379,977 | — |
+| APTV | APTIV PLC | piotroski | ✅ | 78% | 36.81 | 49.08 | 0.88 | 1.79 | 1.74 | 1.51 | 3M | — |
+| SWK | STANLEY BLACK & DECKER, INC. | piotroski | ✅ | 89% | 99.77 | 37.65 | 1.67 | 4.44 | 1.14 | — | 2M | — |
+| WOLF | WOLFSPEED, INC. | piotroski | ✅ | 78% | 26.96 | — | 1.13 | -44.70 | 6.86 | 2.23 | 2M | — |
+| GOOGM | Alphabet Inc. | piotroski | ▫️ | 67% | 43.40 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 626,371 | — |
+| GOOGM | Alphabet Inc. | netnet | ▫️ | 50% | 43.40 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 626,371 | — |
+| GOOGM | Alphabet Inc. | custom | ▫️ | 0% | 43.40 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 626,371 | — |
+| SON | Sonoco Products Company | graham | ▫️ | 67% | 43.80 | 4.35 | 1.21 | 27.75 | 1.05 | 2.08 | 855,581 | — |
+| SON | Sonoco Products Company | buffett | ▫️ | 67% | 43.80 | 4.35 | 1.21 | 27.75 | 1.05 | 2.08 | 855,581 | — |
+| SON | Sonoco Products Company | greenblatt | ▫️ | 67% | 43.80 | 4.35 | 1.21 | 27.75 | 1.05 | 2.08 | 855,581 | — |
+| SON | Sonoco Products Company | netnet | ▫️ | 25% | 43.80 | 4.35 | 1.21 | 27.75 | 1.05 | 2.08 | 855,581 | — |
+| SON | Sonoco Products Company | custom | ▫️ | 0% | 43.80 | 4.35 | 1.21 | 27.75 | 1.05 | 2.08 | 855,581 | — |
+| UNIT | Uniti Group Inc. | greenblatt | ▫️ | 67% | 4.43 | 0.91 | 3.10 | 343 | 0.74 | 30.65 | 3M | — |
+| UNIT | Uniti Group Inc. | graham | ▫️ | 44% | 4.43 | 0.91 | 3.10 | 343 | 0.74 | 30.65 | 3M | — |
+| UNIT | Uniti Group Inc. | buffett | ▫️ | 33% | 4.43 | 0.91 | 3.10 | 343 | 0.74 | 30.65 | 3M | — |
+| UNIT | Uniti Group Inc. | lynch | ▫️ | 25% | 4.43 | 0.91 | 3.10 | 343 | 0.74 | 30.65 | 3M | — |
+| UNIT | Uniti Group Inc. | netnet | ▫️ | 25% | 4.43 | 0.91 | 3.10 | 343 | 0.74 | 30.65 | 3M | — |
+| UNIT | Uniti Group Inc. | piotroski | ▫️ | 22% | 4.43 | 0.91 | 3.10 | 343 | 0.74 | 30.65 | 3M | — |
+| UNIT | Uniti Group Inc. | custom | ▫️ | 0% | 4.43 | 0.91 | 3.10 | 343 | 0.74 | 30.65 | 3M | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
