@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,greenblatt,True,3,3,100.0,25.74,8.44,2.03,24.09,2.39,0.33,29.47,"573,975",—
-BSM,"Black Stone Minerals, L.P.",piotroski,True,7,9,77.8,13.05,—,—,—,3.88,—,—,"133,737",—
-DECK,DECKERS OUTDOOR CORP,greenblatt,True,3,3,100.0,75.24,10.72,4.39,40.97,3.54,—,52.04,3M,—
-DECK,DECKERS OUTDOOR CORP,buffett,True,5,6,83.3,75.24,10.72,4.39,40.97,3.54,—,52.04,3M,—
-DECK,DECKERS OUTDOOR CORP,piotroski,True,7,9,77.8,75.24,10.72,4.39,40.97,3.54,—,52.04,3M,—
-DECK,DECKERS OUTDOOR CORP,lynch,True,3,4,75.0,75.24,10.72,4.39,40.97,3.54,—,52.04,3M,—
-KMT,KENNAMETAL INC.,graham,True,9,9,100.0,24.91,5.64,1.23,21.81,2.62,0.99,44.90,"112,831",—
-KMT,KENNAMETAL INC.,lynch,True,3,4,75.0,24.91,5.64,1.23,21.81,2.62,0.99,44.90,"112,831",—
-URBN,"Urban Outfitters, Inc.",piotroski,True,9,9,100.0,67.55,13.35,2.20,16.51,1.51,0.78,59.09,"187,059",—
-URBN,"Urban Outfitters, Inc.",lynch,True,3,4,75.0,67.55,13.35,2.20,16.51,1.51,0.78,59.09,"187,059",—
-MTG,MGIC Investment Corp,lynch,True,3,4,75.0,26.59,8.47,1.21,14.34,—,0.29,39.33,"152,744",—
-CRS,CARPENTER TECHNOLOGY CORPORATION,piotroski,True,8,9,88.9,316,30.04,7.15,23.78,3.81,0.72,102,"46,873",—
-BMI,"BADGER METER, INC.",buffett,True,5,6,83.3,158,32.91,6.53,19.86,3.36,—,50.99,"21,349",—
-SFD,"SMITHFIELD FOODS, INC.",graham,True,9,9,100.0,18.40,7.33,1.06,14.51,2.97,—,31.27,1M,—
-WLDN,"WILLDAN GROUP, INC.",piotroski,True,7,9,77.8,75.55,21.65,3.73,17.24,1.56,0.79,39.85,"6,962",—
-MAT,MATTEL INC /DE/,lynch,True,3,4,75.0,13.79,11.12,1.99,17.80,2.15,—,13.91,"167,783",—
-WMG,Warner Music Group Corp.,piotroski,True,8,9,88.9,34.01,—,—,79.51,0.74,10.33,—,"122,767",—
-UVSP,UNIVEST FINANCIAL CORPORATION,piotroski,True,8,9,88.9,34.65,11.07,1.06,9.62,—,7.94,47.88,"14,910",—
-SREA,SEMPRA,lynch,True,3,4,75.0,17.80,6.47,0.37,5.81,1.59,—,54.68,"39,135",—
-CSTM,Constellium SE,piotroski,True,9,9,100.0,21.52,11.21,3.21,28.68,1.29,4.60,17.02,"117,787",—
-NHC,NATIONAL HEALTHCARE CORP,piotroski,True,9,9,100.0,186,24.28,2.73,11.23,1.82,0.42,109,"12,770",—
-NHC,NATIONAL HEALTHCARE CORP,lynch,True,3,4,75.0,186,24.28,2.73,11.23,1.82,0.42,109,"12,770",—
-TILE,INTERFACE INC,piotroski,True,8,9,88.9,28.32,14.45,2.61,18.12,2.34,0.88,21.85,"15,977",—
-FIZZ,National Beverage Corp.,buffett,True,5,6,83.3,34.20,17.45,5.04,28.89,4.39,0.34,17.30,"10,502",—
-SWX,"Southwest Gas Holdings, Inc.",piotroski,True,7,9,77.8,82.02,13.49,1.50,11.10,1.28,—,86.55,"58,939",—
-SCSC,"ScanSource, Inc.",graham,True,8,9,88.9,45.64,12.54,1.09,8.66,1.76,1.12,58.64,"245,049",—
-SCSC,"ScanSource, Inc.",piotroski,True,7,9,77.8,45.64,12.54,1.09,8.66,1.76,1.12,58.64,"245,049",—
-SCSC,"ScanSource, Inc.",lynch,True,3,4,75.0,45.64,12.54,1.09,8.66,1.76,1.12,58.64,"245,049",—
-LTH,"Life Time Group Holdings, Inc.",piotroski,True,8,9,88.9,43.72,26.33,3.15,11.95,0.63,1.56,22.76,"211,536",—
-SBH,"SALLY BEAUTY HOLDINGS, INC.",piotroski,True,8,9,88.9,16.87,8.35,1.88,22.51,2.37,2.27,20.22,"932,811",—
-BJ,"BJ’S WHOLESALE CLUB HOLDINGS, INC.",piotroski,True,8,9,88.9,96.17,21.96,5.78,26.32,0.75,2.42,40.50,2M,—
-RBA,"RB Global, Inc",piotroski,True,7,9,77.8,90.67,44.45,3.04,7.69,1.10,1.09,36.99,"53,812",—
-FIGS,"FIGS, Inc.",piotroski,True,8,9,88.9,22.94,121,9.41,7.83,4.94,0.33,3.23,"272,861",—
-LNT,ALLIANT ENERGY CORPORATION,piotroski,True,7,9,77.8,70.56,22.47,2.48,11.04,0.80,—,44.83,"174,202",—
-TYL,"TYLER TECHNOLOGIES, INC.",piotroski,True,8,9,88.9,406,56.41,4.81,8.52,1.05,0.52,117,"30,086",—
-JJSF,J&J SNACK FOODS CORP.,piotroski,True,7,9,77.8,91.10,24.10,1.89,7.84,2.29,—,64.01,"8,928",—
-DIOD,DIODES INC /DEL/,piotroski,True,8,9,88.9,79.40,55.52,1.96,3.52,3.32,0.27,36.08,"43,709",—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,buffett,False,4,6,66.7,25.74,8.44,2.03,24.09,2.39,0.33,29.47,"573,975",—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,piotroski,False,6,9,66.7,25.74,8.44,2.03,24.09,2.39,0.33,29.47,"573,975",—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,graham,False,5,9,55.6,25.74,8.44,2.03,24.09,2.39,0.33,29.47,"573,975",—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,lynch,False,2,4,50.0,25.74,8.44,2.03,24.09,2.39,0.33,29.47,"573,975",—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,netnet,False,2,4,50.0,25.74,8.44,2.03,24.09,2.39,0.33,29.47,"573,975",—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,custom,False,0,0,0.0,25.74,8.44,2.03,24.09,2.39,0.33,29.47,"573,975",—
-BSM,"Black Stone Minerals, L.P.",lynch,False,2,4,50.0,13.05,—,—,—,3.88,—,—,"133,737",—
-BSM,"Black Stone Minerals, L.P.",graham,False,4,9,44.4,13.05,—,—,—,3.88,—,—,"133,737",—
-BSM,"Black Stone Minerals, L.P.",buffett,False,2,6,33.3,13.05,—,—,—,3.88,—,—,"133,737",—
-BSM,"Black Stone Minerals, L.P.",greenblatt,False,1,3,33.3,13.05,—,—,—,3.88,—,—,"133,737",—
-BSM,"Black Stone Minerals, L.P.",netnet,False,1,4,25.0,13.05,—,—,—,3.88,—,—,"133,737",—
-BSM,"Black Stone Minerals, L.P.",custom,False,0,0,0.0,13.05,—,—,—,3.88,—,—,"133,737",—
-DECK,DECKERS OUTDOOR CORP,graham,False,7,9,77.8,75.24,10.72,4.39,40.97,3.54,—,52.04,3M,—
+GRBK,"Green Brick Partners, Inc.",buffett,True,6,6,100.0,48.43,6.85,1.14,16.85,—,0.32,82.05,"379,140",—
+GRBK,"Green Brick Partners, Inc.",lynch,True,4,4,100.0,48.43,6.85,1.14,16.85,—,0.32,82.05,"379,140",—
+TMDX,"TransMedics Group, Inc.",piotroski,True,7,9,77.8,98.40,20.21,8.43,40.22,7.14,1.26,35.76,"243,336",—
+FBP,FIRST BANCORP,piotroski,True,8,9,88.9,21.34,9.93,1.74,17.53,—,8.73,24.33,"631,079",—
+FBP,FIRST BANCORP,lynch,True,3,4,75.0,21.34,9.93,1.74,17.53,—,8.73,24.33,"631,079",—
+ABEO,ABEONA THERAPEUTICS INC.,greenblatt,True,3,3,100.0,2.59,2.56,1.08,44.71,6.93,0.38,7.40,"814,083",—
+URBN,"Urban Outfitters, Inc.",piotroski,True,9,9,100.0,68.33,13.50,2.23,16.51,1.51,0.78,59.09,1M,—
+URBN,"Urban Outfitters, Inc.",lynch,True,3,4,75.0,68.33,13.50,2.23,16.51,1.51,0.78,59.09,1M,—
+TRNO,Terreno Realty Corp,lynch,True,4,4,100.0,64.21,16.42,1.59,9.72,—,0.30,59.59,"584,953",—
+FN,FABRINET,buffett,True,5,6,83.3,351,26.89,5.18,19.27,2.25,0.59,141,"547,528",—
+FN,FABRINET,lynch,True,3,4,75.0,351,26.89,5.18,19.27,2.25,0.59,141,"547,528",—
+IT,"Gartner, Inc.",lynch,True,3,4,75.0,171,17.73,40.44,228,1.00,24.27,30.31,"251,195",—
+CSL,CARLISLE COMPANIES INCORPORATED,buffett,True,5,6,83.3,402,23.46,9.66,41.26,3.09,—,127,"155,008",—
+SBAC,SBA COMMUNICATIONS CORPORATION,piotroski,True,7,9,77.8,190,19.35,—,-21.71,0.29,—,—,"361,062",—
+HALO,"HALOZYME THERAPEUTICS, INC.",buffett,True,5,6,83.3,102,39.86,259,649,4.66,50.73,4.76,"450,053",—
+GTX,Garrett Motion Inc.,lynch,True,4,4,100.0,22.50,14.80,—,-38.65,0.97,-3.95,—,2M,—
+GTX,Garrett Motion Inc.,piotroski,True,8,9,88.9,22.50,14.80,—,-38.65,0.97,-3.95,—,2M,—
+CSTM,Constellium SE,piotroski,True,9,9,100.0,21.41,11.15,3.19,28.68,1.29,4.60,17.02,1M,—
+DOCN,"DigitalOcean Holdings, Inc.",piotroski,True,7,9,77.8,82.06,32.56,—,-904,0.69,-65.05,—,"805,639",—
+KALU,KAISER ALUMINUM CORPORATION,piotroski,True,7,9,77.8,108,15.97,2.18,13.62,2.95,2.10,87.01,"46,771",—
+KALU,KAISER ALUMINUM CORPORATION,lynch,True,3,4,75.0,108,15.97,2.18,13.62,2.95,2.10,87.01,"46,771",—
+DCI,"DONALDSON COMPANY, INC.",buffett,True,5,6,83.3,87.73,22.79,5.86,25.72,2.08,1.26,36.01,"225,418",—
+CW,CURTISS-WRIGHT CORPORATION,piotroski,True,8,9,88.9,505,39.22,7.50,19.11,1.44,1.06,140,"309,934",—
+GRC,The Gorman-Rupp Company,piotroski,True,8,9,88.9,69.36,34.34,4.40,12.78,2.37,1.07,26.77,"38,540",—
+PFH,PRUDENTIAL FINANCIAL INC,piotroski,True,7,9,77.8,14.38,1.44,0.16,11.02,—,22.76,144,"57,279",—
+ALLY,Ally Financial Inc.,piotroski,True,7,9,77.8,37.80,15.95,0.76,5.50,—,11.65,51.38,2M,—
+ZWS,ZURN ELKAY WATER SOLUTIONS CORPORATION,piotroski,True,9,9,100.0,45.87,39.88,4.90,12.35,3.13,0.67,15.56,"444,749",—
+BROS,DUTCH BROS INC.,piotroski,True,7,9,77.8,32.63,50.98,6.03,11.73,1.49,3.10,8.83,2M,—
+TTMI,"TTM TECHNOLOGIES, INC.",piotroski,True,7,9,77.8,69.22,41.20,4.14,10.07,1.93,—,25.13,"776,775",—
+NX,QUANEX BUILDING PRODUCTS CORPORATION,piotroski,True,9,9,100.0,15.33,14.19,0.92,6.51,2.19,1.57,20.12,"268,063",—
+JJSF,J&J SNACK FOODS CORP.,piotroski,True,7,9,77.8,91.00,24.08,1.89,7.84,2.29,—,64.01,"67,454",—
+FLS,FLOWSERVE CORP,piotroski,True,7,9,77.8,84.47,32.00,5.05,15.80,2.03,—,31.52,"431,930",—
+ZUMZ,ZUMIEZ INC,piotroski,True,8,9,88.9,11.39,14.60,0.61,4.13,2.01,0.99,18.16,"136,512",—
+THO,"THOR Industries, Inc.",piotroski,True,7,9,77.8,64.87,19.19,0.80,4.17,1.77,—,78.52,1M,—
+VSAT,"VIASAT, INC.",piotroski,True,7,9,77.8,63.65,—,1.84,-0.73,2.41,2.25,—,"692,531",—
+SWK,"STANLEY BLACK & DECKER, INC.",piotroski,True,8,9,88.9,100,37.87,1.68,4.44,1.14,—,59.62,2M,—
+TLYS,"TILLY’S, INC.",piotroski,True,7,9,77.8,2.75,—,0.97,-20.50,1.25,2.65,—,"108,466",—
+GRBK,"Green Brick Partners, Inc.",graham,False,7,9,77.8,48.43,6.85,1.14,16.85,—,0.32,82.05,"379,140",—
+GRBK,"Green Brick Partners, Inc.",greenblatt,False,2,3,66.7,48.43,6.85,1.14,16.85,—,0.32,82.05,"379,140",—
+GRBK,"Green Brick Partners, Inc.",piotroski,False,4,9,44.4,48.43,6.85,1.14,16.85,—,0.32,82.05,"379,140",—
+GRBK,"Green Brick Partners, Inc.",netnet,False,1,4,25.0,48.43,6.85,1.14,16.85,—,0.32,82.05,"379,140",—
+GRBK,"Green Brick Partners, Inc.",custom,False,0,0,0.0,48.43,6.85,1.14,16.85,—,0.32,82.05,"379,140",—
+INSW,"International Seaways, Inc.",buffett,False,4,6,66.7,108,17.42,2.66,15.31,3.71,0.32,75.56,"290,357",—
+INSW,"International Seaways, Inc.",piotroski,False,6,9,66.7,108,17.42,2.66,15.31,3.71,0.32,75.56,"290,357",—
+INSW,"International Seaways, Inc.",lynch,False,2,4,50.0,108,17.42,2.66,15.31,3.71,0.32,75.56,"290,357",—
+INSW,"International Seaways, Inc.",graham,False,3,9,33.3,108,17.42,2.66,15.31,3.71,0.32,75.56,"290,357",—
+INSW,"International Seaways, Inc.",greenblatt,False,1,3,33.3,108,17.42,2.66,15.31,3.71,0.32,75.56,"290,357",—
+INSW,"International Seaways, Inc.",netnet,False,1,4,25.0,108,17.42,2.66,15.31,3.71,0.32,75.56,"290,357",—
+INSW,"International Seaways, Inc.",custom,False,0,0,0.0,108,17.42,2.66,15.31,3.71,0.32,75.56,"290,357",—
+TMDX,"TransMedics Group, Inc.",greenblatt,False,2,3,66.7,98.40,20.21,8.43,40.22,7.14,1.26,35.76,"243,336",—
