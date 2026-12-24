@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-24 01:00 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-24 07:00 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **28** strategy matches passed.
+Screened **75** companies · **31** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| GOOGM | Alphabet Inc. | graham | ✅ | 100% | 43.29 | 4.00 | 1.27 | 31.83 | 2.01 | 0.43 | 244,716 | — |
-| GOOGM | Alphabet Inc. | buffett | ✅ | 100% | 43.29 | 4.00 | 1.27 | 31.83 | 2.01 | 0.43 | 244,716 | — |
-| GOOGM | Alphabet Inc. | greenblatt | ✅ | 100% | 43.29 | 4.00 | 1.27 | 31.83 | 2.01 | 0.43 | 244,716 | — |
-| GOOGM | Alphabet Inc. | lynch | ✅ | 100% | 43.29 | 4.00 | 1.27 | 31.83 | 2.01 | 0.43 | 244,716 | — |
-| BELFA | BEL FUSE INC /NJ | piotroski | ✅ | 89% | 169 | — | — | 14.46 | 3.02 | 0.98 | 34,067 | — |
-| UHS | UNIVERSAL HEALTH SERVICES, I | piotroski | ✅ | 89% | 195 | 8.46 | 1.73 | 20.46 | 1.05 | — | 717,481 | — |
-| OVV | Ovintiv Inc. | piotroski | ✅ | 89% | 57.67 | 12.06 | 1.34 | 11.09 | 0.54 | 0.82 | 2M | — |
-| WMG | Warner Music Group Corp. | piotroski | ✅ | 89% | 33.93 | — | — | 79.51 | 0.74 | 10.33 | 1M | — |
-| IT | Gartner, Inc. | lynch | ✅ | 75% | 171 | 17.75 | 40.47 | 228 | 1.00 | 24.27 | 715,795 | — |
-| ACLS | AXCELIS TECHNOLOGIES INC | lynch | ✅ | 75% | 98.85 | 26.01 | 3.03 | 11.62 | 4.77 | 0.32 | 322,976 | — |
-| WMS | ADVANCED DRAINAGE SYSTEMS, I | buffett | ✅ | 83% | 115 | 21.08 | 4.84 | 22.94 | 2.42 | 1.37 | 402,017 | — |
-| PLNT | PLANET FITNESS, INC. | piotroski | ✅ | 78% | 55.31 | — | — | -45.38 | 2.11 | — | 940,035 | — |
-| AGX | ARGAN INC | lynch | ✅ | 75% | 380 | 39.06 | 11.64 | 29.80 | 1.59 | 1.57 | 225,405 | — |
-| EPRT | ESSENTIAL PROPERTIES REALTY  | lynch | ✅ | 100% | 28.68 | 22.41 | 1.35 | 6.02 | — | 0.63 | 2M | — |
-| CRVL | CORVEL CORPORATION | buffett | ✅ | 83% | 84.65 | 39.56 | 11.09 | 27.99 | 2.03 | 0.63 | 71,123 | — |
-| CRVL | CORVEL CORPORATION | piotroski | ✅ | 78% | 84.65 | 39.56 | 11.09 | 27.99 | 2.03 | 0.63 | 71,123 | — |
-| CRVL | CORVEL CORPORATION | lynch | ✅ | 75% | 84.65 | 39.56 | 11.09 | 27.99 | 2.03 | 0.63 | 71,123 | — |
-| PKE | PARK AEROSPACE CORP. | piotroski | ✅ | 100% | 24.78 | 44.25 | 3.84 | 8.67 | 18.24 | 0.09 | 81,687 | — |
-| PKE | PARK AEROSPACE CORP. | lynch | ✅ | 75% | 24.78 | 44.25 | 3.84 | 8.67 | 18.24 | 0.09 | 81,687 | — |
-| CDRE | CADRE HOLDINGS, INC. | lynch | ✅ | 75% | 32.54 | 31.90 | 4.45 | 13.89 | 3.50 | 1.42 | 403,725 | — |
-| SSRM | SSR MINING INC. | piotroski | ✅ | 78% | 24.33 | 13.15 | 1.51 | 11.28 | 2.08 | 0.51 | 1M | — |
-| RSI | Rush Street Interactive, Inc | piotroski | ✅ | 78% | 12.89 | 41.58 | 20.67 | 22.62 | 1.93 | 2.41 | 4M | — |
-| GBX | GREENBRIER COMPANIES INC | lynch | ✅ | 75% | 32.95 | 13.23 | 0.67 | 5.02 | — | — | 357,383 | — |
-| IEX | IDEX CORP | piotroski | ✅ | 78% | 230 | 35.90 | 4.30 | 12.00 | 2.86 | 0.72 | 622,365 | — |
-| SYM | SYMBOTIC INC. | piotroski | ✅ | 78% | 33.62 | 160 | 6.04 | 3.76 | 1.30 | 3.63 | 2M | — |
-| ADT | ADT Inc. | piotroski | ✅ | 89% | 9.98 | — | — | 15.77 | 0.93 | 3.19 | 3M | — |
-| J | Jacobs Solutions Inc. | piotroski | ✅ | 78% | 146 | 43.75 | 5.17 | 11.41 | 1.28 | — | 672,308 | — |
-| TLYS | TILLY’S, INC. | piotroski | ✅ | 78% | 2.72 | — | 0.96 | -20.50 | 1.25 | 2.65 | 135,549 | — |
-| GOOGM | Alphabet Inc. | piotroski | ▫️ | 67% | 43.29 | 4.00 | 1.27 | 31.83 | 2.01 | 0.43 | 244,716 | — |
-| GOOGM | Alphabet Inc. | netnet | ▫️ | 50% | 43.29 | 4.00 | 1.27 | 31.83 | 2.01 | 0.43 | 244,716 | — |
-| GOOGM | Alphabet Inc. | custom | ▫️ | 0% | 43.29 | 4.00 | 1.27 | 31.83 | 2.01 | 0.43 | 244,716 | — |
-| NKLR | TERRA INNOVATUM GLOBAL N.V. | greenblatt | ▫️ | 67% | 2.04 | 0.21 | — | -576 | 33.57 | -2.13 | 827,476 | — |
-| NKLR | TERRA INNOVATUM GLOBAL N.V. | lynch | ▫️ | 50% | 2.04 | 0.21 | — | -576 | 33.57 | -2.13 | 827,476 | — |
-| NKLR | TERRA INNOVATUM GLOBAL N.V. | graham | ▫️ | 33% | 2.04 | 0.21 | — | -576 | 33.57 | -2.13 | 827,476 | — |
-| NKLR | TERRA INNOVATUM GLOBAL N.V. | netnet | ▫️ | 25% | 2.04 | 0.21 | — | -576 | 33.57 | -2.13 | 827,476 | — |
-| NKLR | TERRA INNOVATUM GLOBAL N.V. | buffett | ▫️ | 17% | 2.04 | 0.21 | — | -576 | 33.57 | -2.13 | 827,476 | — |
-| NKLR | TERRA INNOVATUM GLOBAL N.V. | piotroski | ▫️ | 11% | 2.04 | 0.21 | — | -576 | 33.57 | -2.13 | 827,476 | — |
-| NKLR | TERRA INNOVATUM GLOBAL N.V. | custom | ▫️ | 0% | 2.04 | 0.21 | — | -576 | 33.57 | -2.13 | 827,476 | — |
-| UHS | UNIVERSAL HEALTH SERVICES, I | graham | ▫️ | 67% | 195 | 8.46 | 1.73 | 20.46 | 1.05 | — | 717,481 | — |
-| UHS | UNIVERSAL HEALTH SERVICES, I | greenblatt | ▫️ | 67% | 195 | 8.46 | 1.73 | 20.46 | 1.05 | — | 717,481 | — |
-| BELFA | BEL FUSE INC /NJ | graham | ▫️ | 56% | 169 | — | — | 14.46 | 3.02 | 0.98 | 34,067 | — |
-| BELFA | BEL FUSE INC /NJ | lynch | ▫️ | 50% | 169 | — | — | 14.46 | 3.02 | 0.98 | 34,067 | — |
-| UHS | UNIVERSAL HEALTH SERVICES, I | buffett | ▫️ | 50% | 195 | 8.46 | 1.73 | 20.46 | 1.05 | — | 717,481 | — |
-| UHS | UNIVERSAL HEALTH SERVICES, I | lynch | ▫️ | 50% | 195 | 8.46 | 1.73 | 20.46 | 1.05 | — | 717,481 | — |
-| BELFA | BEL FUSE INC /NJ | buffett | ▫️ | 33% | 169 | — | — | 14.46 | 3.02 | 0.98 | 34,067 | — |
-| BELFA | BEL FUSE INC /NJ | greenblatt | ▫️ | 33% | 169 | — | — | 14.46 | 3.02 | 0.98 | 34,067 | — |
-| BELFA | BEL FUSE INC /NJ | netnet | ▫️ | 25% | 169 | — | — | 14.46 | 3.02 | 0.98 | 34,067 | — |
-| UHS | UNIVERSAL HEALTH SERVICES, I | netnet | ▫️ | 25% | 195 | 8.46 | 1.73 | 20.46 | 1.05 | — | 717,481 | — |
-| BELFA | BEL FUSE INC /NJ | custom | ▫️ | 0% | 169 | — | — | 14.46 | 3.02 | 0.98 | 34,067 | — |
-| UHS | UNIVERSAL HEALTH SERVICES, I | custom | ▫️ | 0% | 195 | 8.46 | 1.73 | 20.46 | 1.05 | — | 717,481 | — |
+| LFMD | LIFEMD, INC. | greenblatt | ✅ | 100% | 2.17 | 8.68 | 4.23 | 61.99 | 1.25 | 2.04 | 1M | — |
+| BKE | BUCKLE, INC | greenblatt | ✅ | 100% | 39.16 | 9.46 | 4.68 | 49.39 | 1.89 | 1.33 | 315,052 | — |
+| BKE | BUCKLE, INC | buffett | ✅ | 83% | 39.16 | 9.46 | 4.68 | 49.39 | 1.89 | 1.33 | 315,052 | — |
+| INGR | INGREDION INCORPORATED | graham | ✅ | 100% | 86.20 | 7.71 | 1.31 | 17.06 | 2.66 | 0.83 | 640,515 | — |
+| INGR | INGREDION INCORPORATED | piotroski | ✅ | 89% | 86.20 | 7.71 | 1.31 | 17.06 | 2.66 | 0.83 | 640,515 | — |
+| INGR | INGREDION INCORPORATED | lynch | ✅ | 75% | 86.20 | 7.71 | 1.31 | 17.06 | 2.66 | 0.83 | 640,515 | — |
+| SEIC | SEI INVESTMENTS COMPANY | buffett | ✅ | 83% | 100 | 17.79 | 5.20 | 29.22 | 3.29 | — | 767,361 | — |
+| PRDO | PERDOCEO EDUCATION CORP | piotroski | ✅ | 89% | 27.95 | 11.55 | 1.90 | 16.45 | 5.06 | — | 402,434 | — |
+| LECO | LINCOLN ELECTRIC HOLDINGS IN | buffett | ✅ | 83% | 262 | 28.10 | 9.96 | 35.42 | 1.82 | 1.57 | 181,881 | — |
+| LECO | LINCOLN ELECTRIC HOLDINGS IN | piotroski | ✅ | 78% | 262 | 28.10 | 9.96 | 35.42 | 1.82 | 1.57 | 181,881 | — |
+| FTDR | Frontdoor, Inc. | piotroski | ✅ | 89% | 88.71 | 25.94 | 27.31 | 105 | 1.55 | — | 501,103 | — |
+| FTDR | Frontdoor, Inc. | buffett | ✅ | 83% | 88.71 | 25.94 | 27.31 | 105 | 1.55 | — | 501,103 | — |
+| ACEL | Accel Entertainment, Inc. | piotroski | ✅ | 78% | 13.08 | 21.80 | 4.19 | 19.09 | 2.61 | — | 258,958 | — |
+| TRN | TRINITY INDUSTRIES INC | greenblatt | ✅ | 100% | 28.03 | 9.19 | 2.16 | 23.50 | — | 6.76 | 508,638 | — |
+| TRN | TRINITY INDUSTRIES INC | piotroski | ✅ | 78% | 28.03 | 9.19 | 2.16 | 23.50 | — | 6.76 | 508,638 | — |
+| UMBF | UMB FINANCIAL CORP | lynch | ✅ | 75% | 115 | 12.40 | 1.10 | 9.13 | — | 8.50 | 545,126 | — |
+| PCTY | Paylocity Holding Corporatio | piotroski | ✅ | 89% | 177 | 35.98 | 7.94 | 22.08 | 1.09 | 3.00 | 437,527 | — |
+| GEO | The GEO Group, Inc. | piotroski | ✅ | 78% | 34.34 | 18.87 | 3.19 | 16.89 | 2.01 | — | 2M | — |
+| CW | CURTISS-WRIGHT CORPORATION | piotroski | ✅ | 89% | 507 | 39.39 | 7.53 | 19.11 | 1.44 | 1.06 | 294,855 | — |
+| BCO | BRINK’S CO | piotroski | ✅ | 78% | 129 | 27.60 | 19.81 | 71.91 | 1.51 | 24.96 | 520,517 | — |
+| IMAX | IMAX Corporation | piotroski | ✅ | 78% | 49.87 | 79.16 | 8.20 | 10.32 | — | 1.38 | 643,395 | — |
+| NPKI | NPK International Inc. | piotroski | ✅ | 78% | 8.91 | 19.80 | 2.17 | 11.09 | 1.43 | 0.26 | 490,504 | — |
+| MAS | Masco Corporation | piotroski | ✅ | 78% | 77.17 | 19.99 | — | -438 | 1.81 | -27.70 | 2M | — |
+| MLKN | MillerKnoll, Inc. | piotroski | ✅ | 100% | 13.60 | 10.30 | 0.70 | 6.82 | 1.58 | 1.93 | 1M | — |
+| MIR | Mirion Technologies, Inc. | piotroski | ✅ | 78% | 20.35 | 185 | 2.85 | 1.54 | 2.83 | 0.90 | 2M | — |
+| HGV | Hilton Grand Vacations Inc. | piotroski | ✅ | 89% | 38.05 | 42.75 | 2.70 | 6.28 | — | 7.83 | 975,212 | — |
+| QUAD | Quad/Graphics, Inc. | piotroski | ✅ | 78% | 6.76 | 12.52 | — | -45.38 | 0.86 | -18.90 | 229,378 | — |
+| DAR | DARLING INGREDIENTS INC. | piotroski | ✅ | 78% | 48.14 | 123 | 1.63 | 1.33 | 1.50 | 1.16 | 1M | — |
+| EYE | National Vision Holdings, In | piotroski | ✅ | 89% | 18.97 | 51.27 | 1.76 | 3.40 | 0.55 | — | 2M | — |
+| MNRO | MONRO, INC. | piotroski | ✅ | 78% | 7.12 | 237 | 0.36 | 0.37 | 0.46 | 1.65 | 1M | — |
+| TDAY | USA TODAY CO., INC. | piotroski | ✅ | 78% | 6.29 | 629 | 5.92 | 1.13 | 0.75 | 10.85 | 1M | — |
+| LFMD | LIFEMD, INC. | piotroski | ▫️ | 67% | 2.17 | 8.68 | 4.23 | 61.99 | 1.25 | 2.04 | 1M | — |
+| LFMD | LIFEMD, INC. | netnet | ▫️ | 50% | 2.17 | 8.68 | 4.23 | 61.99 | 1.25 | 2.04 | 1M | — |
+| LFMD | LIFEMD, INC. | graham | ▫️ | 33% | 2.17 | 8.68 | 4.23 | 61.99 | 1.25 | 2.04 | 1M | — |
+| LFMD | LIFEMD, INC. | buffett | ▫️ | 33% | 2.17 | 8.68 | 4.23 | 61.99 | 1.25 | 2.04 | 1M | — |
+| LFMD | LIFEMD, INC. | lynch | ▫️ | 25% | 2.17 | 8.68 | 4.23 | 61.99 | 1.25 | 2.04 | 1M | — |
+| LFMD | LIFEMD, INC. | custom | ▫️ | 0% | 2.17 | 8.68 | 4.23 | 61.99 | 1.25 | 2.04 | 1M | — |
+| BKE | BUCKLE, INC | graham | ▫️ | 67% | 39.16 | 9.46 | 4.68 | 49.39 | 1.89 | 1.33 | 315,052 | — |
+| BKE | BUCKLE, INC | piotroski | ▫️ | 67% | 39.16 | 9.46 | 4.68 | 49.39 | 1.89 | 1.33 | 315,052 | — |
+| BKE | BUCKLE, INC | lynch | ▫️ | 50% | 39.16 | 9.46 | 4.68 | 49.39 | 1.89 | 1.33 | 315,052 | — |
+| BKE | BUCKLE, INC | netnet | ▫️ | 25% | 39.16 | 9.46 | 4.68 | 49.39 | 1.89 | 1.33 | 315,052 | — |
+| BKE | BUCKLE, INC | custom | ▫️ | 0% | 39.16 | 9.46 | 4.68 | 49.39 | 1.89 | 1.33 | 315,052 | — |
+| INGR | INGREDION INCORPORATED | buffett | ▫️ | 67% | 86.20 | 7.71 | 1.31 | 17.06 | 2.66 | 0.83 | 640,515 | — |
+| INGR | INGREDION INCORPORATED | greenblatt | ▫️ | 67% | 86.20 | 7.71 | 1.31 | 17.06 | 2.66 | 0.83 | 640,515 | — |
+| INGR | INGREDION INCORPORATED | netnet | ▫️ | 25% | 86.20 | 7.71 | 1.31 | 17.06 | 2.66 | 0.83 | 640,515 | — |
+| INGR | INGREDION INCORPORATED | custom | ▫️ | 0% | 86.20 | 7.71 | 1.31 | 17.06 | 2.66 | 0.83 | 640,515 | — |
+| SEIC | SEI INVESTMENTS COMPANY | graham | ▫️ | 67% | 100 | 17.79 | 5.20 | 29.22 | 3.29 | — | 767,361 | — |
+| SEIC | SEI INVESTMENTS COMPANY | greenblatt | ▫️ | 67% | 100 | 17.79 | 5.20 | 29.22 | 3.29 | — | 767,361 | — |
+| SEIC | SEI INVESTMENTS COMPANY | piotroski | ▫️ | 33% | 100 | 17.79 | 5.20 | 29.22 | 3.29 | — | 767,361 | — |
+| SEIC | SEI INVESTMENTS COMPANY | lynch | ▫️ | 25% | 100 | 17.79 | 5.20 | 29.22 | 3.29 | — | 767,361 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
