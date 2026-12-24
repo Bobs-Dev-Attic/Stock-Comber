@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-KRP,"Kimbell Royalty Partners, LP",piotroski,True,7,9,77.8,13.46,—,—,—,8.64,—,—,"10,370",—
-SLDE,"Slide Insurance Holdings, Inc.",greenblatt,True,3,3,100.0,26.61,7.92,3.15,39.88,—,1.62,25.25,"24,517",—
-CDE,"COEUR MINING, INC.",piotroski,True,7,9,77.8,12.45,13.11,2.31,17.68,2.47,—,10.73,"429,976",—
-BOOT,"Boot Barn Holdings, Inc.",piotroski,True,8,9,88.9,131,17.83,3.05,17.13,2.65,0.86,84.23,"20,508",—
-BOOT,"Boot Barn Holdings, Inc.",lynch,True,3,4,75.0,131,17.83,3.05,17.13,2.65,0.86,84.23,"20,508",—
-VISN,"Vistance Networks, Inc.",greenblatt,True,3,3,100.0,4.58,0.48,—,-227,3.88,-9.06,—,"58,182",—
-JOE,The St. Joe Company,piotroski,True,8,9,88.9,62.72,31.52,4.74,15.09,—,0.97,24.33,"108,098",—
-SREA,SEMPRA,lynch,True,3,4,75.0,17.81,6.48,0.37,5.81,1.59,—,54.68,"2,907",—
-PNR,Pentair plc,buffett,True,5,6,83.3,65.78,16.61,2.81,16.90,1.61,0.78,45.64,1M,—
-PNR,Pentair plc,piotroski,True,7,9,77.8,65.78,16.61,2.81,16.90,1.61,0.78,45.64,1M,—
-ADUS,Addus HomeCare Corp,lynch,True,4,4,100.0,117,22.50,1.99,8.84,1.80,0.32,83.25,"2,016",—
-ADUS,Addus HomeCare Corp,piotroski,True,8,9,88.9,117,22.50,1.99,8.84,1.80,0.32,83.25,"2,016",—
-FIZZ,National Beverage Corp.,buffett,True,5,6,83.3,33.99,17.34,5.01,28.89,4.39,0.34,17.30,"1,368",—
-GTES,Gates Industrial Corporation Ltd.,piotroski,True,8,9,88.9,23.30,24.27,1.82,7.54,3.37,1.04,16.63,"16,675",—
-GTES,Gates Industrial Corporation Ltd.,lynch,True,3,4,75.0,23.30,24.27,1.82,7.54,3.37,1.04,16.63,"16,675",—
-DLB,"DOLBY LABORATORIES, INC.",piotroski,True,8,9,88.9,51.45,19.06,1.89,9.90,3.18,0.21,40.68,"3,757",—
-SPOK,"SPOK HOLDINGS, INC.",piotroski,True,7,9,77.8,10.84,14.45,1.56,10.85,1.18,0.41,10.83,"83,009",—
-ACTG,ACACIA RESEARCH CORP,piotroski,True,8,9,88.9,4.03,18.32,0.72,3.99,9.18,0.34,5.26,585,—
-WOR,"WORTHINGTON ENTERPRISES, INC",piotroski,True,8,9,88.9,67.58,21.52,3.27,15.20,2.37,0.80,38.20,"2,496",—
-ASYS,"AMTECH SYSTEMS, INC.",piotroski,True,7,9,77.8,13.47,53.88,1.83,3.45,5.31,0.35,6.43,"72,810",—
-ASYS,"AMTECH SYSTEMS, INC.",lynch,True,3,4,75.0,13.47,53.88,1.83,3.45,5.31,0.35,6.43,"72,810",—
-FLS,FLOWSERVE CORP,piotroski,True,7,9,77.8,84.08,31.85,5.03,15.80,2.03,—,31.52,"5,358",—
-TBCH,TURTLE BEACH CORPORATION,piotroski,True,7,9,77.8,15.24,19.79,2.43,12.24,1.98,1.09,10.43,"3,598",—
-HII,"HUNTINGTON INGALLS INDUSTRIES, INC.",piotroski,True,9,9,100.0,319,20.73,2.47,11.93,1.13,1.51,211,"7,754",—
-SYM,SYMBOTIC INC.,piotroski,True,7,9,77.8,33.62,160,6.04,3.76,1.30,3.63,5.13,2M,—
-ZUMZ,ZUMIEZ INC,piotroski,True,8,9,88.9,11.47,14.71,0.61,4.13,2.01,0.99,18.16,"2,993",—
-VSAT,"VIASAT, INC.",piotroski,True,7,9,77.8,62.59,—,1.81,-0.73,2.41,2.25,—,"32,686",—
-KRP,"Kimbell Royalty Partners, LP",graham,False,3,9,33.3,13.46,—,—,—,8.64,—,—,"10,370",—
-KRP,"Kimbell Royalty Partners, LP",greenblatt,False,1,3,33.3,13.46,—,—,—,8.64,—,—,"10,370",—
-KRP,"Kimbell Royalty Partners, LP",lynch,False,1,4,25.0,13.46,—,—,—,8.64,—,—,"10,370",—
-KRP,"Kimbell Royalty Partners, LP",netnet,False,1,4,25.0,13.46,—,—,—,8.64,—,—,"10,370",—
-KRP,"Kimbell Royalty Partners, LP",buffett,False,1,6,16.7,13.46,—,—,—,8.64,—,—,"10,370",—
-KRP,"Kimbell Royalty Partners, LP",custom,False,0,0,0.0,13.46,—,—,—,8.64,—,—,"10,370",—
-SLDE,"Slide Insurance Holdings, Inc.",graham,False,3,9,33.3,26.61,7.92,3.15,39.88,—,1.62,25.25,"24,517",—
-SLDE,"Slide Insurance Holdings, Inc.",buffett,False,2,6,33.3,26.61,7.92,3.15,39.88,—,1.62,25.25,"24,517",—
-SLDE,"Slide Insurance Holdings, Inc.",piotroski,False,3,9,33.3,26.61,7.92,3.15,39.88,—,1.62,25.25,"24,517",—
-SLDE,"Slide Insurance Holdings, Inc.",lynch,False,1,4,25.0,26.61,7.92,3.15,39.88,—,1.62,25.25,"24,517",—
-SLDE,"Slide Insurance Holdings, Inc.",netnet,False,1,4,25.0,26.61,7.92,3.15,39.88,—,1.62,25.25,"24,517",—
-SLDE,"Slide Insurance Holdings, Inc.",custom,False,0,0,0.0,26.61,7.92,3.15,39.88,—,1.62,25.25,"24,517",—
-CDE,"COEUR MINING, INC.",graham,False,6,9,66.7,12.45,13.11,2.31,17.68,2.47,—,10.73,"429,976",—
-CDE,"COEUR MINING, INC.",buffett,False,3,6,50.0,12.45,13.11,2.31,17.68,2.47,—,10.73,"429,976",—
-CDE,"COEUR MINING, INC.",lynch,False,2,4,50.0,12.45,13.11,2.31,17.68,2.47,—,10.73,"429,976",—
-CDE,"COEUR MINING, INC.",greenblatt,False,1,3,33.3,12.45,13.11,2.31,17.68,2.47,—,10.73,"429,976",—
-CDE,"COEUR MINING, INC.",netnet,False,1,4,25.0,12.45,13.11,2.31,17.68,2.47,—,10.73,"429,976",—
-CDE,"COEUR MINING, INC.",custom,False,0,0,0.0,12.45,13.11,2.31,17.68,2.47,—,10.73,"429,976",—
-UNIT,Uniti Group Inc.,greenblatt,False,2,3,66.7,4.08,0.84,2.86,343,0.74,30.65,12.50,"62,652",—
-UNIT,Uniti Group Inc.,graham,False,4,9,44.4,4.08,0.84,2.86,343,0.74,30.65,12.50,"62,652",—
-UNIT,Uniti Group Inc.,buffett,False,2,6,33.3,4.08,0.84,2.86,343,0.74,30.65,12.50,"62,652",—
-UNIT,Uniti Group Inc.,lynch,False,1,4,25.0,4.08,0.84,2.86,343,0.74,30.65,12.50,"62,652",—
-UNIT,Uniti Group Inc.,netnet,False,1,4,25.0,4.08,0.84,2.86,343,0.74,30.65,12.50,"62,652",—
+GPOR,Gulfport Energy Corp,piotroski,True,7,9,77.8,151,7.05,1.52,23.32,0.68,0.65,219,"101,646",—
+BBW,BUILD-A-BEAR WORKSHOP INC,greenblatt,True,3,3,100.0,19.67,4.93,1.66,33.67,1.55,—,32.62,"409,230",—
+VITL,"Vital Farms, Inc.",graham,True,9,9,100.0,9.34,6.49,1.22,18.87,2.16,0.48,15.73,"611,843",—
+VITL,"Vital Farms, Inc.",lynch,True,4,4,100.0,9.34,6.49,1.22,18.87,2.16,0.48,15.73,"611,843",—
+CDE,"COEUR MINING, INC.",piotroski,True,7,9,77.8,12.45,13.11,2.31,17.68,2.47,—,10.73,9M,—
+VRRM,VERRA MOBILITY CORPORATION,piotroski,True,9,9,100.0,1.66,1.95,0.91,46.64,2.09,4.62,5.89,2M,—
+AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",piotroski,True,7,9,77.8,294,26.86,5.98,22.27,2.58,0.62,110,"70,391",—
+AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",lynch,True,3,4,75.0,294,26.86,5.98,22.27,2.58,0.62,110,"70,391",—
+SNA,Snap-on Inc,buffett,True,5,6,83.3,352,18.36,3.15,17.14,4.79,0.41,220,"108,642",—
+ALLE,Allegion plc,buffett,True,5,6,83.3,183,24.56,7.65,31.14,1.84,1.53,63.22,"150,795",—
+ZION,"ZIONS BANCORPORATION, NATIONAL ASSOCIATION",piotroski,True,7,9,77.8,56.46,9.39,1.16,12.52,—,11.39,81.23,"601,266",—
+BFAM,BRIGHT HORIZONS FAMILY SOLUTIONS INC.,piotroski,True,8,9,88.9,46.58,13.86,2.00,14.42,0.52,1.90,41.99,1M,—
+BFAM,BRIGHT HORIZONS FAMILY SOLUTIONS INC.,lynch,True,3,4,75.0,46.58,13.86,2.00,14.42,0.52,1.90,41.99,1M,—
+AYI,ACUITY INC.,piotroski,True,8,9,88.9,311,18.27,3.26,17.86,1.69,0.64,191,"136,881",—
+MEDP,"Medpace Holdings, Inc.",buffett,True,5,6,83.3,651,42.60,41.87,98.27,0.74,3.30,73.11,"64,496",—
+MEDP,"Medpace Holdings, Inc.",piotroski,True,7,9,77.8,651,42.60,41.87,98.27,0.74,3.30,73.11,"64,496",—
+AR,ANTERO RESOURCES CORPORATION,piotroski,True,9,9,100.0,34.22,16.86,1.42,8.93,0.55,0.73,33.23,1M,—
+TRN,TRINITY INDUSTRIES INC,greenblatt,True,3,3,100.0,28.03,9.19,2.16,23.50,—,6.76,29.86,"508,638",—
+TRN,TRINITY INDUSTRIES INC,piotroski,True,7,9,77.8,28.03,9.19,2.16,23.50,—,6.76,29.86,"508,638",—
+PKE,PARK AEROSPACE CORP.,piotroski,True,9,9,100.0,24.80,44.29,3.84,8.67,18.24,0.09,9.02,"37,873",—
+STRA,"Strategic Education, Inc.",graham,True,8,9,88.9,50.85,9.40,0.72,7.69,1.27,0.24,92.54,"57,692",—
+STRA,"Strategic Education, Inc.",piotroski,True,8,9,88.9,50.85,9.40,0.72,7.69,1.27,0.24,92.54,"57,692",—
+PKE,PARK AEROSPACE CORP.,lynch,True,3,4,75.0,24.80,44.29,3.84,8.67,18.24,0.09,9.02,"37,873",—
+AXTA,AXALTA COATING SYSTEMS LTD.,lynch,True,3,4,75.0,37.69,21.66,3.49,16.11,2.06,2.22,20.57,1M,—
+ESE,ESCO TECHNOLOGIES INC.,piotroski,True,7,9,77.8,228,40.15,3.52,8.78,1.39,0.44,90.77,"223,360",—
+ESE,ESCO TECHNOLOGIES INC.,lynch,True,3,4,75.0,228,40.15,3.52,8.78,1.39,0.44,90.77,"223,360",—
+BCO,BRINK’S CO,piotroski,True,7,9,77.8,131,27.90,20.03,71.91,1.51,24.96,26.26,"194,820",—
+CFFN,"CAPITOL FEDERAL FINANCIAL, INC.",piotroski,True,7,9,77.8,7.00,10.14,0.87,8.59,—,8.62,11.15,"568,308",—
+GWRE,"Guidewire Software, Inc.",piotroski,True,8,9,88.9,133,81.61,9.52,11.67,1.79,1.16,22.64,"339,898",—
+IRDM,Iridium Communications Inc.,piotroski,True,7,9,77.8,48.46,45.72,11.30,24.72,2.48,4.47,10.11,12M,—
+ACTG,ACACIA RESEARCH CORP,piotroski,True,8,9,88.9,4.04,18.36,0.72,3.99,9.18,0.34,5.26,"36,945",—
+MAS,Masco Corporation,piotroski,True,7,9,77.8,77.62,20.11,—,-438,1.81,-27.70,—,"644,030",—
+VMD,"Viemed Healthcare, Inc.",piotroski,True,7,9,77.8,9.27,25.05,2.67,10.55,1.18,0.39,5.37,"49,072",—
+FUL,FULLER H B CO,piotroski,True,7,9,77.8,45.62,16.59,1.26,7.59,1.70,1.59,47.32,"417,546",—
+MCS,MARCUS CORP,piotroski,True,7,9,77.8,25.01,61.64,1.71,2.77,0.40,—,11.55,"73,208",—
+WGO,WINNEBAGO INDUSTRIES INC,piotroski,True,7,9,77.8,22.62,18.69,0.52,2.79,2.17,0.70,34.43,1M,—
+ARKO,ARKO Corp.,piotroski,True,7,9,77.8,3.34,22.27,1.44,8.51,1.66,11.85,2.80,"251,257",—
+SNDR,"Schneider National, Inc.",piotroski,True,7,9,77.8,27.74,47.02,1.61,3.43,2.13,0.60,15.11,"672,579",—
+VREX,VAREX IMAGING CORPORATION,piotroski,True,7,9,77.8,18.32,204,1.55,0.73,3.37,1.15,4.89,"125,842",—
+GPOR,Gulfport Energy Corp,greenblatt,False,2,3,66.7,151,7.05,1.52,23.32,0.68,0.65,219,"101,646",—
+GPOR,Gulfport Energy Corp,lynch,False,2,4,50.0,151,7.05,1.52,23.32,0.68,0.65,219,"101,646",—
+GPOR,Gulfport Energy Corp,graham,False,4,9,44.4,151,7.05,1.52,23.32,0.68,0.65,219,"101,646",—
+GPOR,Gulfport Energy Corp,buffett,False,2,6,33.3,151,7.05,1.52,23.32,0.68,0.65,219,"101,646",—
+GPOR,Gulfport Energy Corp,netnet,False,1,4,25.0,151,7.05,1.52,23.32,0.68,0.65,219,"101,646",—
+GPOR,Gulfport Energy Corp,custom,False,0,0,0.0,151,7.05,1.52,23.32,0.68,0.65,219,"101,646",—
+BBW,BUILD-A-BEAR WORKSHOP INC,graham,False,5,9,55.6,19.67,4.93,1.66,33.67,1.55,—,32.62,"409,230",—
+BBW,BUILD-A-BEAR WORKSHOP INC,piotroski,False,5,9,55.6,19.67,4.93,1.66,33.67,1.55,—,32.62,"409,230",—
+BBW,BUILD-A-BEAR WORKSHOP INC,buffett,False,3,6,50.0,19.67,4.93,1.66,33.67,1.55,—,32.62,"409,230",—
+BBW,BUILD-A-BEAR WORKSHOP INC,lynch,False,1,4,25.0,19.67,4.93,1.66,33.67,1.55,—,32.62,"409,230",—
+BBW,BUILD-A-BEAR WORKSHOP INC,netnet,False,1,4,25.0,19.67,4.93,1.66,33.67,1.55,—,32.62,"409,230",—
