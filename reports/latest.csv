@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-GRBK,"Green Brick Partners, Inc.",buffett,True,6,6,100.0,48.43,6.85,1.14,16.85,—,0.32,82.05,"379,140",—
-GRBK,"Green Brick Partners, Inc.",lynch,True,4,4,100.0,48.43,6.85,1.14,16.85,—,0.32,82.05,"379,140",—
-TMDX,"TransMedics Group, Inc.",piotroski,True,7,9,77.8,98.40,20.21,8.43,40.22,7.14,1.26,35.76,"243,336",—
-FBP,FIRST BANCORP,piotroski,True,8,9,88.9,21.34,9.93,1.74,17.53,—,8.73,24.33,"631,079",—
-FBP,FIRST BANCORP,lynch,True,3,4,75.0,21.34,9.93,1.74,17.53,—,8.73,24.33,"631,079",—
-ABEO,ABEONA THERAPEUTICS INC.,greenblatt,True,3,3,100.0,2.59,2.56,1.08,44.71,6.93,0.38,7.40,"814,083",—
-URBN,"Urban Outfitters, Inc.",piotroski,True,9,9,100.0,68.33,13.50,2.23,16.51,1.51,0.78,59.09,1M,—
-URBN,"Urban Outfitters, Inc.",lynch,True,3,4,75.0,68.33,13.50,2.23,16.51,1.51,0.78,59.09,1M,—
-TRNO,Terreno Realty Corp,lynch,True,4,4,100.0,64.21,16.42,1.59,9.72,—,0.30,59.59,"584,953",—
-FN,FABRINET,buffett,True,5,6,83.3,351,26.89,5.18,19.27,2.25,0.59,141,"547,528",—
-FN,FABRINET,lynch,True,3,4,75.0,351,26.89,5.18,19.27,2.25,0.59,141,"547,528",—
-IT,"Gartner, Inc.",lynch,True,3,4,75.0,171,17.73,40.44,228,1.00,24.27,30.31,"251,195",—
-CSL,CARLISLE COMPANIES INCORPORATED,buffett,True,5,6,83.3,402,23.46,9.66,41.26,3.09,—,127,"155,008",—
-SBAC,SBA COMMUNICATIONS CORPORATION,piotroski,True,7,9,77.8,190,19.35,—,-21.71,0.29,—,—,"361,062",—
-HALO,"HALOZYME THERAPEUTICS, INC.",buffett,True,5,6,83.3,102,39.86,259,649,4.66,50.73,4.76,"450,053",—
-GTX,Garrett Motion Inc.,lynch,True,4,4,100.0,22.50,14.80,—,-38.65,0.97,-3.95,—,2M,—
-GTX,Garrett Motion Inc.,piotroski,True,8,9,88.9,22.50,14.80,—,-38.65,0.97,-3.95,—,2M,—
-CSTM,Constellium SE,piotroski,True,9,9,100.0,21.41,11.15,3.19,28.68,1.29,4.60,17.02,1M,—
-DOCN,"DigitalOcean Holdings, Inc.",piotroski,True,7,9,77.8,82.06,32.56,—,-904,0.69,-65.05,—,"805,639",—
-KALU,KAISER ALUMINUM CORPORATION,piotroski,True,7,9,77.8,108,15.97,2.18,13.62,2.95,2.10,87.01,"46,771",—
-KALU,KAISER ALUMINUM CORPORATION,lynch,True,3,4,75.0,108,15.97,2.18,13.62,2.95,2.10,87.01,"46,771",—
-DCI,"DONALDSON COMPANY, INC.",buffett,True,5,6,83.3,87.73,22.79,5.86,25.72,2.08,1.26,36.01,"225,418",—
-CW,CURTISS-WRIGHT CORPORATION,piotroski,True,8,9,88.9,505,39.22,7.50,19.11,1.44,1.06,140,"309,934",—
-GRC,The Gorman-Rupp Company,piotroski,True,8,9,88.9,69.36,34.34,4.40,12.78,2.37,1.07,26.77,"38,540",—
-PFH,PRUDENTIAL FINANCIAL INC,piotroski,True,7,9,77.8,14.38,1.44,0.16,11.02,—,22.76,144,"57,279",—
-ALLY,Ally Financial Inc.,piotroski,True,7,9,77.8,37.80,15.95,0.76,5.50,—,11.65,51.38,2M,—
-ZWS,ZURN ELKAY WATER SOLUTIONS CORPORATION,piotroski,True,9,9,100.0,45.87,39.88,4.90,12.35,3.13,0.67,15.56,"444,749",—
-BROS,DUTCH BROS INC.,piotroski,True,7,9,77.8,32.63,50.98,6.03,11.73,1.49,3.10,8.83,2M,—
-TTMI,"TTM TECHNOLOGIES, INC.",piotroski,True,7,9,77.8,69.22,41.20,4.14,10.07,1.93,—,25.13,"776,775",—
-NX,QUANEX BUILDING PRODUCTS CORPORATION,piotroski,True,9,9,100.0,15.33,14.19,0.92,6.51,2.19,1.57,20.12,"268,063",—
-JJSF,J&J SNACK FOODS CORP.,piotroski,True,7,9,77.8,91.00,24.08,1.89,7.84,2.29,—,64.01,"67,454",—
-FLS,FLOWSERVE CORP,piotroski,True,7,9,77.8,84.47,32.00,5.05,15.80,2.03,—,31.52,"431,930",—
-ZUMZ,ZUMIEZ INC,piotroski,True,8,9,88.9,11.39,14.60,0.61,4.13,2.01,0.99,18.16,"136,512",—
-THO,"THOR Industries, Inc.",piotroski,True,7,9,77.8,64.87,19.19,0.80,4.17,1.77,—,78.52,1M,—
-VSAT,"VIASAT, INC.",piotroski,True,7,9,77.8,63.65,—,1.84,-0.73,2.41,2.25,—,"692,531",—
-SWK,"STANLEY BLACK & DECKER, INC.",piotroski,True,8,9,88.9,100,37.87,1.68,4.44,1.14,—,59.62,2M,—
-TLYS,"TILLY’S, INC.",piotroski,True,7,9,77.8,2.75,—,0.97,-20.50,1.25,2.65,—,"108,466",—
-GRBK,"Green Brick Partners, Inc.",graham,False,7,9,77.8,48.43,6.85,1.14,16.85,—,0.32,82.05,"379,140",—
-GRBK,"Green Brick Partners, Inc.",greenblatt,False,2,3,66.7,48.43,6.85,1.14,16.85,—,0.32,82.05,"379,140",—
-GRBK,"Green Brick Partners, Inc.",piotroski,False,4,9,44.4,48.43,6.85,1.14,16.85,—,0.32,82.05,"379,140",—
-GRBK,"Green Brick Partners, Inc.",netnet,False,1,4,25.0,48.43,6.85,1.14,16.85,—,0.32,82.05,"379,140",—
-GRBK,"Green Brick Partners, Inc.",custom,False,0,0,0.0,48.43,6.85,1.14,16.85,—,0.32,82.05,"379,140",—
-INSW,"International Seaways, Inc.",buffett,False,4,6,66.7,108,17.42,2.66,15.31,3.71,0.32,75.56,"290,357",—
-INSW,"International Seaways, Inc.",piotroski,False,6,9,66.7,108,17.42,2.66,15.31,3.71,0.32,75.56,"290,357",—
-INSW,"International Seaways, Inc.",lynch,False,2,4,50.0,108,17.42,2.66,15.31,3.71,0.32,75.56,"290,357",—
-INSW,"International Seaways, Inc.",graham,False,3,9,33.3,108,17.42,2.66,15.31,3.71,0.32,75.56,"290,357",—
-INSW,"International Seaways, Inc.",greenblatt,False,1,3,33.3,108,17.42,2.66,15.31,3.71,0.32,75.56,"290,357",—
-INSW,"International Seaways, Inc.",netnet,False,1,4,25.0,108,17.42,2.66,15.31,3.71,0.32,75.56,"290,357",—
-INSW,"International Seaways, Inc.",custom,False,0,0,0.0,108,17.42,2.66,15.31,3.71,0.32,75.56,"290,357",—
-TMDX,"TransMedics Group, Inc.",greenblatt,False,2,3,66.7,98.40,20.21,8.43,40.22,7.14,1.26,35.76,"243,336",—
+GOOGM,Alphabet Inc.,graham,True,9,9,100.0,43.29,4.00,1.27,31.83,2.01,0.43,90.88,"244,716",—
+GOOGM,Alphabet Inc.,buffett,True,6,6,100.0,43.29,4.00,1.27,31.83,2.01,0.43,90.88,"244,716",—
+GOOGM,Alphabet Inc.,greenblatt,True,3,3,100.0,43.29,4.00,1.27,31.83,2.01,0.43,90.88,"244,716",—
+GOOGM,Alphabet Inc.,lynch,True,4,4,100.0,43.29,4.00,1.27,31.83,2.01,0.43,90.88,"244,716",—
+BELFA,BEL FUSE INC /NJ,piotroski,True,8,9,88.9,169,—,—,14.46,3.02,0.98,—,"34,067",—
+UHS,"UNIVERSAL HEALTH SERVICES, INC.",piotroski,True,8,9,88.9,195,8.46,1.73,20.46,1.05,—,242,"717,481",—
+OVV,Ovintiv Inc.,piotroski,True,8,9,88.9,57.67,12.06,1.34,11.09,0.54,0.82,68.09,2M,—
+WMG,Warner Music Group Corp.,piotroski,True,8,9,88.9,33.93,—,—,79.51,0.74,10.33,—,1M,—
+IT,"Gartner, Inc.",lynch,True,3,4,75.0,171,17.75,40.47,228,1.00,24.27,30.31,"715,795",—
+ACLS,AXCELIS TECHNOLOGIES INC,lynch,True,3,4,75.0,98.85,26.01,3.03,11.62,4.77,0.32,52.85,"322,976",—
+WMS,"ADVANCED DRAINAGE SYSTEMS, INC.",buffett,True,5,6,83.3,115,21.08,4.84,22.94,2.42,1.37,53.88,"402,017",—
+PLNT,"PLANET FITNESS, INC.",piotroski,True,7,9,77.8,55.31,—,—,-45.38,2.11,—,—,"940,035",—
+AGX,ARGAN INC,lynch,True,3,4,75.0,380,39.06,11.64,29.80,1.59,1.57,84.62,"225,405",—
+EPRT,"ESSENTIAL PROPERTIES REALTY TRUST, INC.",lynch,True,4,4,100.0,28.68,22.41,1.35,6.02,—,0.63,24.71,2M,—
+CRVL,CORVEL CORPORATION,buffett,True,5,6,83.3,84.65,39.56,11.09,27.99,2.03,0.63,19.18,"71,123",—
+CRVL,CORVEL CORPORATION,piotroski,True,7,9,77.8,84.65,39.56,11.09,27.99,2.03,0.63,19.18,"71,123",—
+CRVL,CORVEL CORPORATION,lynch,True,3,4,75.0,84.65,39.56,11.09,27.99,2.03,0.63,19.18,"71,123",—
+PKE,PARK AEROSPACE CORP.,piotroski,True,9,9,100.0,24.78,44.25,3.84,8.67,18.24,0.09,9.02,"81,687",—
+PKE,PARK AEROSPACE CORP.,lynch,True,3,4,75.0,24.78,44.25,3.84,8.67,18.24,0.09,9.02,"81,687",—
+CDRE,"CADRE HOLDINGS, INC.",lynch,True,3,4,75.0,32.54,31.90,4.45,13.89,3.50,1.42,12.96,"403,725",—
+SSRM,SSR MINING INC.,piotroski,True,7,9,77.8,24.33,13.15,1.51,11.28,2.08,0.51,25.94,1M,—
+RSI,"Rush Street Interactive, Inc.",piotroski,True,7,9,77.8,12.89,41.58,20.67,22.62,1.93,2.41,2.09,4M,—
+GBX,GREENBRIER COMPANIES INC,lynch,True,3,4,75.0,32.95,13.23,0.67,5.02,—,—,52.67,"357,383",—
+IEX,IDEX CORP,piotroski,True,7,9,77.8,230,35.90,4.30,12.00,2.86,0.72,87.83,"622,365",—
+SYM,SYMBOTIC INC.,piotroski,True,7,9,77.8,33.62,160,6.04,3.76,1.30,3.63,5.13,2M,—
+ADT,ADT Inc.,piotroski,True,8,9,88.9,9.98,—,—,15.77,0.93,3.19,—,3M,—
+J,Jacobs Solutions Inc.,piotroski,True,7,9,77.8,146,43.75,5.17,11.41,1.28,—,46.07,"672,308",—
+TLYS,"TILLY’S, INC.",piotroski,True,7,9,77.8,2.72,—,0.96,-20.50,1.25,2.65,—,"135,549",—
+GOOGM,Alphabet Inc.,piotroski,False,6,9,66.7,43.29,4.00,1.27,31.83,2.01,0.43,90.88,"244,716",—
+GOOGM,Alphabet Inc.,netnet,False,2,4,50.0,43.29,4.00,1.27,31.83,2.01,0.43,90.88,"244,716",—
+GOOGM,Alphabet Inc.,custom,False,0,0,0.0,43.29,4.00,1.27,31.83,2.01,0.43,90.88,"244,716",—
+NKLR,TERRA INNOVATUM GLOBAL N.V.,greenblatt,False,2,3,66.7,2.04,0.21,—,-576,33.57,-2.13,—,"827,476",—
+NKLR,TERRA INNOVATUM GLOBAL N.V.,lynch,False,2,4,50.0,2.04,0.21,—,-576,33.57,-2.13,—,"827,476",—
+NKLR,TERRA INNOVATUM GLOBAL N.V.,graham,False,3,9,33.3,2.04,0.21,—,-576,33.57,-2.13,—,"827,476",—
+NKLR,TERRA INNOVATUM GLOBAL N.V.,netnet,False,1,4,25.0,2.04,0.21,—,-576,33.57,-2.13,—,"827,476",—
+NKLR,TERRA INNOVATUM GLOBAL N.V.,buffett,False,1,6,16.7,2.04,0.21,—,-576,33.57,-2.13,—,"827,476",—
+NKLR,TERRA INNOVATUM GLOBAL N.V.,piotroski,False,1,9,11.1,2.04,0.21,—,-576,33.57,-2.13,—,"827,476",—
+NKLR,TERRA INNOVATUM GLOBAL N.V.,custom,False,0,0,0.0,2.04,0.21,—,-576,33.57,-2.13,—,"827,476",—
+UHS,"UNIVERSAL HEALTH SERVICES, INC.",graham,False,6,9,66.7,195,8.46,1.73,20.46,1.05,—,242,"717,481",—
+UHS,"UNIVERSAL HEALTH SERVICES, INC.",greenblatt,False,2,3,66.7,195,8.46,1.73,20.46,1.05,—,242,"717,481",—
+BELFA,BEL FUSE INC /NJ,graham,False,5,9,55.6,169,—,—,14.46,3.02,0.98,—,"34,067",—
+BELFA,BEL FUSE INC /NJ,lynch,False,2,4,50.0,169,—,—,14.46,3.02,0.98,—,"34,067",—
+UHS,"UNIVERSAL HEALTH SERVICES, INC.",buffett,False,3,6,50.0,195,8.46,1.73,20.46,1.05,—,242,"717,481",—
+UHS,"UNIVERSAL HEALTH SERVICES, INC.",lynch,False,2,4,50.0,195,8.46,1.73,20.46,1.05,—,242,"717,481",—
+BELFA,BEL FUSE INC /NJ,buffett,False,2,6,33.3,169,—,—,14.46,3.02,0.98,—,"34,067",—
+BELFA,BEL FUSE INC /NJ,greenblatt,False,1,3,33.3,169,—,—,14.46,3.02,0.98,—,"34,067",—
+BELFA,BEL FUSE INC /NJ,netnet,False,1,4,25.0,169,—,—,14.46,3.02,0.98,—,"34,067",—
+UHS,"UNIVERSAL HEALTH SERVICES, INC.",netnet,False,1,4,25.0,195,8.46,1.73,20.46,1.05,—,242,"717,481",—
+BELFA,BEL FUSE INC /NJ,custom,False,0,0,0.0,169,—,—,14.46,3.02,0.98,—,"34,067",—
+UHS,"UNIVERSAL HEALTH SERVICES, INC.",custom,False,0,0,0.0,195,8.46,1.73,20.46,1.05,—,242,"717,481",—
