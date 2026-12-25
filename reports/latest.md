@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-25 05:10 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-25 12:07 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **27** strategy matches passed.
+Screened **75** companies · **32** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| TBBK | THE BANCORP, INC. | greenblatt | ✅ | 100% | 45.94 | 9.34 | 3.09 | 33.08 | — | 12.56 | 159,443 | — |
-| TBBK | THE BANCORP, INC. | buffett | ✅ | 83% | 45.94 | 9.34 | 3.09 | 33.08 | — | 12.56 | 159,443 | — |
-| TBBK | THE BANCORP, INC. | lynch | ✅ | 75% | 45.94 | 9.34 | 3.09 | 33.08 | — | 12.56 | 159,443 | — |
-| TGLS | TECNOGLASS HOLDINGS INC. | lynch | ✅ | 100% | 56.13 | 16.41 | 3.67 | 22.38 | 1.86 | 0.77 | 99,255 | — |
-| TGLS | TECNOGLASS HOLDINGS INC. | buffett | ✅ | 83% | 56.13 | 16.41 | 3.67 | 22.38 | 1.86 | 0.77 | 99,255 | — |
-| BOOT | Boot Barn Holdings, Inc. | piotroski | ✅ | 89% | 127 | 17.23 | 2.95 | 17.13 | 2.65 | 0.86 | 536,296 | — |
-| BOOT | Boot Barn Holdings, Inc. | lynch | ✅ | 75% | 127 | 17.23 | 2.95 | 17.13 | 2.65 | 0.86 | 536,296 | — |
-| BMI | BADGER METER, INC. | buffett | ✅ | 83% | 159 | 33.28 | 6.61 | 19.86 | 3.36 | — | 97,953 | — |
-| GCT | GIGACLOUD TECHNOLOGY INC | lynch | ✅ | 75% | 65.32 | 18.19 | 5.14 | 28.28 | 2.02 | 1.48 | 156,983 | — |
-| UCB | UNITED COMMUNITY BANKS, INC. | piotroski | ✅ | 78% | 30.55 | 11.66 | 1.02 | 9.02 | — | 6.70 | 483,988 | — |
-| SSB | SOUTHSTATE BANK CORP | lynch | ✅ | 75% | 88.30 | 11.22 | 0.99 | 8.82 | — | 6.42 | 257,653 | — |
-| SCSC | ScanSource, Inc. | graham | ✅ | 89% | 46.10 | 12.66 | 1.10 | 8.66 | 1.76 | 1.12 | 49,958 | — |
-| SCSC | ScanSource, Inc. | piotroski | ✅ | 78% | 46.10 | 12.66 | 1.10 | 8.66 | 1.76 | 1.12 | 49,958 | — |
-| SCSC | ScanSource, Inc. | lynch | ✅ | 75% | 46.10 | 12.66 | 1.10 | 8.66 | 1.76 | 1.12 | 49,958 | — |
-| ADEA | ADEIA INC. | piotroski | ✅ | 100% | 17.83 | 18.01 | 4.18 | 23.11 | 3.81 | 1.16 | 448,074 | — |
-| ESE | ESCO TECHNOLOGIES INC. | piotroski | ✅ | 78% | 226 | 39.91 | 3.50 | 8.78 | 1.39 | 0.44 | 50,156 | — |
-| ESE | ESCO TECHNOLOGIES INC. | lynch | ✅ | 75% | 226 | 39.91 | 3.50 | 8.78 | 1.39 | 0.44 | 50,156 | — |
-| CENTA | Central Garden & Pet Company | graham | ✅ | 89% | 31.60 | 10.43 | 1.11 | 10.64 | 4.18 | — | 378,593 | — |
-| CENTA | Central Garden & Pet Company | piotroski | ✅ | 89% | 31.60 | 10.43 | 1.11 | 10.64 | 4.18 | — | 378,593 | — |
-| CHRW | C.H. Robinson Worldwide, Inc | piotroski | ✅ | 78% | 147 | 30.50 | 9.70 | 31.81 | 1.53 | 1.74 | 805,223 | — |
-| SITE | SiteOne Landscape Supply, In | piotroski | ✅ | 89% | 111 | 33.06 | 3.03 | 9.15 | 2.47 | 0.93 | 150,315 | — |
-| FUL | FULLER H B CO | piotroski | ✅ | 78% | 46.15 | 16.78 | 1.28 | 7.59 | 1.70 | 1.59 | 217,646 | — |
-| CRI | CARTER’S, INC. | graham | ✅ | 89% | 34.70 | 13.72 | 1.33 | 9.92 | 2.51 | 1.77 | 512,751 | — |
-| NEOG | Neogen Corporation | piotroski | ✅ | 89% | 10.74 | — | 1.12 | -0.38 | 3.82 | 0.60 | 501,040 | — |
-| DKNG | DRAFTKINGS INC. | piotroski | ✅ | 89% | 17.70 | — | 13.90 | 0.59 | 1.03 | 6.18 | 6M | — |
-| NVST | Envista Holdings Corp | piotroski | ✅ | 89% | 23.57 | 84.18 | 1.28 | 1.51 | 2.38 | — | 595,849 | — |
-| TDAY | USA TODAY CO., INC. | piotroski | ✅ | 78% | 6.26 | 626 | 5.89 | 1.13 | 0.75 | 10.85 | 1M | — |
-| PURR | Hyperliquid Strategies Inc | graham | ▫️ | 67% | 8.46 | 2.64 | 0.36 | 16.31 | 41.62 | 0.10 | 7M | — |
-| PURR | Hyperliquid Strategies Inc | greenblatt | ▫️ | 67% | 8.46 | 2.64 | 0.36 | 16.31 | 41.62 | 0.10 | 7M | — |
-| PURR | Hyperliquid Strategies Inc | buffett | ▫️ | 50% | 8.46 | 2.64 | 0.36 | 16.31 | 41.62 | 0.10 | 7M | — |
-| PURR | Hyperliquid Strategies Inc | lynch | ▫️ | 50% | 8.46 | 2.64 | 0.36 | 16.31 | 41.62 | 0.10 | 7M | — |
-| PURR | Hyperliquid Strategies Inc | netnet | ▫️ | 25% | 8.46 | 2.64 | 0.36 | 16.31 | 41.62 | 0.10 | 7M | — |
-| PURR | Hyperliquid Strategies Inc | piotroski | ▫️ | 11% | 8.46 | 2.64 | 0.36 | 16.31 | 41.62 | 0.10 | 7M | — |
-| PURR | Hyperliquid Strategies Inc | custom | ▫️ | 0% | 8.46 | 2.64 | 0.36 | 16.31 | 41.62 | 0.10 | 7M | — |
-| TBBK | THE BANCORP, INC. | piotroski | ▫️ | 67% | 45.94 | 9.34 | 3.09 | 33.08 | — | 12.56 | 159,443 | — |
-| TBBK | THE BANCORP, INC. | graham | ▫️ | 44% | 45.94 | 9.34 | 3.09 | 33.08 | — | 12.56 | 159,443 | — |
-| TBBK | THE BANCORP, INC. | netnet | ▫️ | 25% | 45.94 | 9.34 | 3.09 | 33.08 | — | 12.56 | 159,443 | — |
-| TBBK | THE BANCORP, INC. | custom | ▫️ | 0% | 45.94 | 9.34 | 3.09 | 33.08 | — | 12.56 | 159,443 | — |
-| UROY | URANIUM ROYALTY CORP. | graham | ▫️ | 67% | 2.46 | 8.48 | 1.10 | 12.87 | 5.94 | 0.19 | 2M | — |
-| UROY | URANIUM ROYALTY CORP. | greenblatt | ▫️ | 67% | 2.46 | 8.48 | 1.10 | 12.87 | 5.94 | 0.19 | 2M | — |
-| UROY | URANIUM ROYALTY CORP. | lynch | ▫️ | 50% | 2.46 | 8.48 | 1.10 | 12.87 | 5.94 | 0.19 | 2M | — |
-| UROY | URANIUM ROYALTY CORP. | netnet | ▫️ | 50% | 2.46 | 8.48 | 1.10 | 12.87 | 5.94 | 0.19 | 2M | — |
-| UROY | URANIUM ROYALTY CORP. | buffett | ▫️ | 33% | 2.46 | 8.48 | 1.10 | 12.87 | 5.94 | 0.19 | 2M | — |
-| UROY | URANIUM ROYALTY CORP. | piotroski | ▫️ | 33% | 2.46 | 8.48 | 1.10 | 12.87 | 5.94 | 0.19 | 2M | — |
-| UROY | URANIUM ROYALTY CORP. | custom | ▫️ | 0% | 2.46 | 8.48 | 1.10 | 12.87 | 5.94 | 0.19 | 2M | — |
-| MGY | Magnolia Oil & Gas Corp | piotroski | ▫️ | 67% | 22.56 | 12.87 | 2.09 | 16.27 | 1.54 | — | 959,221 | — |
-| MGY | Magnolia Oil & Gas Corp | buffett | ▫️ | 50% | 22.56 | 12.87 | 2.09 | 16.27 | 1.54 | — | 959,221 | — |
-| MGY | Magnolia Oil & Gas Corp | graham | ▫️ | 44% | 22.56 | 12.87 | 2.09 | 16.27 | 1.54 | — | 959,221 | — |
-| MGY | Magnolia Oil & Gas Corp | greenblatt | ▫️ | 33% | 22.56 | 12.87 | 2.09 | 16.27 | 1.54 | — | 959,221 | — |
-| MGY | Magnolia Oil & Gas Corp | lynch | ▫️ | 25% | 22.56 | 12.87 | 2.09 | 16.27 | 1.54 | — | 959,221 | — |
+| LFMD | LIFEMD, INC. | greenblatt | ✅ | 100% | 2.06 | 8.24 | 4.01 | 61.99 | 1.25 | 2.04 | 481,745 | — |
+| NJR | NEW JERSEY RESOURCES CORPORA | piotroski | ✅ | 89% | 52.05 | 14.38 | 2.02 | 14.04 | 0.73 | — | 242,237 | — |
+| NJR | NEW JERSEY RESOURCES CORPORA | lynch | ✅ | 75% | 52.05 | 14.38 | 2.02 | 14.04 | 0.73 | — | 242,237 | — |
+| COLL | Collegium Pharmaceutical, In | piotroski | ✅ | 78% | 26.33 | 15.22 | 3.47 | 20.84 | 1.57 | 4.49 | 142,721 | — |
+| COLL | Collegium Pharmaceutical, In | lynch | ✅ | 75% | 26.33 | 15.22 | 3.47 | 20.84 | 1.57 | 4.49 | 142,721 | — |
+| IOSP | INNOSPEC INC. | lynch | ✅ | 100% | 75.88 | 16.25 | 1.43 | 8.79 | 2.79 | 0.38 | 38,627 | — |
+| IOSP | INNOSPEC INC. | piotroski | ✅ | 89% | 75.88 | 16.25 | 1.43 | 8.79 | 2.79 | 0.38 | 38,627 | — |
+| ABG | ASBURY AUTOMOTIVE GROUP, INC | piotroski | ✅ | 78% | 208 | 8.28 | 1.05 | 12.64 | 0.95 | — | 82,200 | — |
+| ABG | ASBURY AUTOMOTIVE GROUP, INC | lynch | ✅ | 75% | 208 | 8.28 | 1.05 | 12.64 | 0.95 | — | 82,200 | — |
+| WMS | ADVANCED DRAINAGE SYSTEMS, I | buffett | ✅ | 83% | 115 | 21.08 | 4.84 | 22.94 | 2.42 | 1.37 | 195,861 | — |
+| DY | DYCOM INDUSTRIES, INC. | lynch | ✅ | 75% | 180 | 18.79 | 2.84 | 15.12 | 2.74 | 2.22 | 179,454 | — |
+| NHC | NATIONAL HEALTHCARE CORP | piotroski | ✅ | 100% | 186 | 24.24 | 2.72 | 11.23 | 1.82 | 0.42 | 49,626 | — |
+| NHC | NATIONAL HEALTHCARE CORP | lynch | ✅ | 75% | 186 | 24.24 | 2.72 | 11.23 | 1.82 | 0.42 | 49,626 | — |
+| ADUS | Addus HomeCare Corp | lynch | ✅ | 100% | 118 | 22.57 | 2.00 | 8.84 | 1.80 | 0.32 | 49,688 | — |
+| ADUS | Addus HomeCare Corp | piotroski | ✅ | 89% | 118 | 22.57 | 2.00 | 8.84 | 1.80 | 0.32 | 49,688 | — |
+| VIRT | Virtu Financial, Inc. | piotroski | ✅ | 78% | 52.27 | 10.19 | 2.82 | 29.60 | — | 11.49 | 1M | — |
+| DLX | DELUXE CORPORATION | piotroski | ✅ | 78% | 21.78 | 12.10 | 1.46 | 12.06 | 1.04 | — | 91,681 | — |
+| AIZ | Assurant, Inc. | piotroski | ✅ | 89% | 305 | 18.04 | 2.66 | 14.86 | — | 5.18 | 90,556 | — |
+| HLIO | HELIOS TECHNOLOGIES, INC. | piotroski | ✅ | 100% | 46.22 | 31.88 | 1.65 | 5.20 | 2.90 | 0.63 | 190,016 | — |
+| HLIO | HELIOS TECHNOLOGIES, INC. | lynch | ✅ | 75% | 46.22 | 31.88 | 1.65 | 5.20 | 2.90 | 0.63 | 190,016 | — |
+| OPLN | OPENLANE, Inc. | piotroski | ✅ | 89% | 36.49 | — | 3.14 | 14.32 | 1.16 | — | 351,944 | — |
+| GBX | GREENBRIER COMPANIES INC | lynch | ✅ | 75% | 33.16 | 13.32 | 0.67 | 5.02 | — | — | 158,077 | — |
+| DLB | DOLBY LABORATORIES, INC. | piotroski | ✅ | 89% | 50.71 | 18.78 | 1.86 | 9.90 | 3.18 | 0.21 | 284,388 | — |
+| RH | RH | greenblatt | ✅ | 100% | 56.89 | 9.02 | 18.58 | 206 | 1.19 | 78.80 | 820,837 | — |
+| RH | RH | piotroski | ✅ | 89% | 56.89 | 9.02 | 18.58 | 206 | 1.19 | 78.80 | 820,837 | — |
+| SSTK | SHUTTERSTOCK, INC. | piotroski | ✅ | 89% | 2.80 | 2.24 | 0.17 | 7.83 | 0.54 | 1.33 | 486,732 | — |
+| PFH | PRUDENTIAL FINANCIAL INC | piotroski | ✅ | 78% | 14.41 | 1.44 | 0.16 | 11.02 | — | 22.76 | 13,061 | — |
+| ZWS | ZURN ELKAY WATER SOLUTIONS C | piotroski | ✅ | 100% | 46.28 | 40.24 | 4.94 | 12.35 | 3.13 | 0.67 | 451,088 | — |
+| WOR | WORTHINGTON ENTERPRISES, INC | piotroski | ✅ | 89% | 66.51 | 21.18 | 3.22 | 15.20 | 2.37 | 0.80 | 130,874 | — |
+| GCO | Genesco Inc | piotroski | ✅ | 89% | 27.66 | 22.13 | 0.52 | 2.34 | 1.64 | 1.46 | 147,283 | — |
+| CVI | CVR ENERGY, INC | piotroski | ✅ | 89% | 25.74 | 95.33 | 3.54 | 3.70 | 1.79 | — | 476,397 | — |
+| DIOD | DIODES INC /DEL/ | piotroski | ✅ | 89% | 80.46 | 56.27 | 1.99 | 3.52 | 3.32 | 0.27 | 127,809 | — |
+| LFMD | LIFEMD, INC. | piotroski | ▫️ | 67% | 2.06 | 8.24 | 4.01 | 61.99 | 1.25 | 2.04 | 481,745 | — |
+| LFMD | LIFEMD, INC. | netnet | ▫️ | 50% | 2.06 | 8.24 | 4.01 | 61.99 | 1.25 | 2.04 | 481,745 | — |
+| LFMD | LIFEMD, INC. | graham | ▫️ | 33% | 2.06 | 8.24 | 4.01 | 61.99 | 1.25 | 2.04 | 481,745 | — |
+| LFMD | LIFEMD, INC. | buffett | ▫️ | 33% | 2.06 | 8.24 | 4.01 | 61.99 | 1.25 | 2.04 | 481,745 | — |
+| LFMD | LIFEMD, INC. | lynch | ▫️ | 25% | 2.06 | 8.24 | 4.01 | 61.99 | 1.25 | 2.04 | 481,745 | — |
+| LFMD | LIFEMD, INC. | custom | ▫️ | 0% | 2.06 | 8.24 | 4.01 | 61.99 | 1.25 | 2.04 | 481,745 | — |
+| NJR | NEW JERSEY RESOURCES CORPORA | graham | ▫️ | 56% | 52.05 | 14.38 | 2.02 | 14.04 | 0.73 | — | 242,237 | — |
+| NJR | NEW JERSEY RESOURCES CORPORA | buffett | ▫️ | 33% | 52.05 | 14.38 | 2.02 | 14.04 | 0.73 | — | 242,237 | — |
+| NJR | NEW JERSEY RESOURCES CORPORA | greenblatt | ▫️ | 33% | 52.05 | 14.38 | 2.02 | 14.04 | 0.73 | — | 242,237 | — |
+| NJR | NEW JERSEY RESOURCES CORPORA | netnet | ▫️ | 25% | 52.05 | 14.38 | 2.02 | 14.04 | 0.73 | — | 242,237 | — |
+| NJR | NEW JERSEY RESOURCES CORPORA | custom | ▫️ | 0% | 52.05 | 14.38 | 2.02 | 14.04 | 0.73 | — | 242,237 | — |
+| COLL | Collegium Pharmaceutical, In | greenblatt | ▫️ | 67% | 26.33 | 15.22 | 3.47 | 20.84 | 1.57 | 4.49 | 142,721 | — |
+| COLL | Collegium Pharmaceutical, In | buffett | ▫️ | 50% | 26.33 | 15.22 | 3.47 | 20.84 | 1.57 | 4.49 | 142,721 | — |
+| COLL | Collegium Pharmaceutical, In | graham | ▫️ | 44% | 26.33 | 15.22 | 3.47 | 20.84 | 1.57 | 4.49 | 142,721 | — |
+| COLL | Collegium Pharmaceutical, In | netnet | ▫️ | 25% | 26.33 | 15.22 | 3.47 | 20.84 | 1.57 | 4.49 | 142,721 | — |
+| COLL | Collegium Pharmaceutical, In | custom | ▫️ | 0% | 26.33 | 15.22 | 3.47 | 20.84 | 1.57 | 4.49 | 142,721 | — |
+| IOSP | INNOSPEC INC. | graham | ▫️ | 78% | 75.88 | 16.25 | 1.43 | 8.79 | 2.79 | 0.38 | 38,627 | — |
+| IOSP | INNOSPEC INC. | buffett | ▫️ | 50% | 75.88 | 16.25 | 1.43 | 8.79 | 2.79 | 0.38 | 38,627 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
