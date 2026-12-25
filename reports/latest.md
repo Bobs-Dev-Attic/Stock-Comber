@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-24 20:20 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-25 00:18 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **39** strategy matches passed.
+Screened **75** companies · **32** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| GPOR | Gulfport Energy Corp | piotroski | ✅ | 78% | 151 | 7.05 | 1.52 | 23.32 | 0.68 | 0.65 | 101,646 | — |
-| BBW | BUILD-A-BEAR WORKSHOP INC | greenblatt | ✅ | 100% | 19.67 | 4.93 | 1.66 | 33.67 | 1.55 | — | 409,230 | — |
-| VITL | Vital Farms, Inc. | graham | ✅ | 100% | 9.34 | 6.49 | 1.22 | 18.87 | 2.16 | 0.48 | 611,843 | — |
-| VITL | Vital Farms, Inc. | lynch | ✅ | 100% | 9.34 | 6.49 | 1.22 | 18.87 | 2.16 | 0.48 | 611,843 | — |
-| CDE | COEUR MINING, INC. | piotroski | ✅ | 78% | 12.45 | 13.11 | 2.31 | 17.68 | 2.47 | — | 9M | — |
+| PSIX | POWER SOLUTIONS INTERNATIONA | greenblatt | ✅ | 100% | 38.88 | 7.87 | 5.02 | 63.82 | 3.15 | 1.38 | 248,233 | — |
+| PSIX | POWER SOLUTIONS INTERNATIONA | piotroski | ✅ | 89% | 38.88 | 7.87 | 5.02 | 63.82 | 3.15 | 1.38 | 248,233 | — |
 | VRRM | VERRA MOBILITY CORPORATION | piotroski | ✅ | 100% | 1.66 | 1.95 | 0.91 | 46.64 | 2.09 | 4.62 | 2M | — |
-| AIT | APPLIED INDUSTRIAL TECHNOLOG | piotroski | ✅ | 78% | 294 | 26.86 | 5.98 | 22.27 | 2.58 | 0.62 | 70,391 | — |
-| AIT | APPLIED INDUSTRIAL TECHNOLOG | lynch | ✅ | 75% | 294 | 26.86 | 5.98 | 22.27 | 2.58 | 0.62 | 70,391 | — |
-| SNA | Snap-on Inc | buffett | ✅ | 83% | 352 | 18.36 | 3.15 | 17.14 | 4.79 | 0.41 | 108,642 | — |
-| ALLE | Allegion plc | buffett | ✅ | 83% | 183 | 24.56 | 7.65 | 31.14 | 1.84 | 1.53 | 150,795 | — |
-| ZION | ZIONS BANCORPORATION, NATION | piotroski | ✅ | 78% | 56.46 | 9.39 | 1.16 | 12.52 | — | 11.39 | 601,266 | — |
-| BFAM | BRIGHT HORIZONS FAMILY SOLUT | piotroski | ✅ | 89% | 46.58 | 13.86 | 2.00 | 14.42 | 0.52 | 1.90 | 1M | — |
-| BFAM | BRIGHT HORIZONS FAMILY SOLUT | lynch | ✅ | 75% | 46.58 | 13.86 | 2.00 | 14.42 | 0.52 | 1.90 | 1M | — |
-| AYI | ACUITY INC. | piotroski | ✅ | 89% | 311 | 18.27 | 3.26 | 17.86 | 1.69 | 0.64 | 136,881 | — |
-| MEDP | Medpace Holdings, Inc. | buffett | ✅ | 83% | 651 | 42.60 | 41.87 | 98.27 | 0.74 | 3.30 | 64,496 | — |
-| MEDP | Medpace Holdings, Inc. | piotroski | ✅ | 78% | 651 | 42.60 | 41.87 | 98.27 | 0.74 | 3.30 | 64,496 | — |
-| AR | ANTERO RESOURCES CORPORATION | piotroski | ✅ | 100% | 34.22 | 16.86 | 1.42 | 8.93 | 0.55 | 0.73 | 1M | — |
-| TRN | TRINITY INDUSTRIES INC | greenblatt | ✅ | 100% | 28.03 | 9.19 | 2.16 | 23.50 | — | 6.76 | 508,638 | — |
-| TRN | TRINITY INDUSTRIES INC | piotroski | ✅ | 78% | 28.03 | 9.19 | 2.16 | 23.50 | — | 6.76 | 508,638 | — |
-| PKE | PARK AEROSPACE CORP. | piotroski | ✅ | 100% | 24.80 | 44.29 | 3.84 | 8.67 | 18.24 | 0.09 | 37,873 | — |
-| STRA | Strategic Education, Inc. | graham | ✅ | 89% | 50.85 | 9.40 | 0.72 | 7.69 | 1.27 | 0.24 | 57,692 | — |
-| STRA | Strategic Education, Inc. | piotroski | ✅ | 89% | 50.85 | 9.40 | 0.72 | 7.69 | 1.27 | 0.24 | 57,692 | — |
-| PKE | PARK AEROSPACE CORP. | lynch | ✅ | 75% | 24.80 | 44.29 | 3.84 | 8.67 | 18.24 | 0.09 | 37,873 | — |
-| AXTA | AXALTA COATING SYSTEMS LTD. | lynch | ✅ | 75% | 37.69 | 21.66 | 3.49 | 16.11 | 2.06 | 2.22 | 1M | — |
-| ESE | ESCO TECHNOLOGIES INC. | piotroski | ✅ | 78% | 228 | 40.15 | 3.52 | 8.78 | 1.39 | 0.44 | 223,360 | — |
-| ESE | ESCO TECHNOLOGIES INC. | lynch | ✅ | 75% | 228 | 40.15 | 3.52 | 8.78 | 1.39 | 0.44 | 223,360 | — |
-| BCO | BRINK’S CO | piotroski | ✅ | 78% | 131 | 27.90 | 20.03 | 71.91 | 1.51 | 24.96 | 194,820 | — |
-| CFFN | CAPITOL FEDERAL FINANCIAL, I | piotroski | ✅ | 78% | 7.00 | 10.14 | 0.87 | 8.59 | — | 8.62 | 568,308 | — |
-| GWRE | Guidewire Software, Inc. | piotroski | ✅ | 89% | 133 | 81.61 | 9.52 | 11.67 | 1.79 | 1.16 | 339,898 | — |
-| IRDM | Iridium Communications Inc. | piotroski | ✅ | 78% | 48.46 | 45.72 | 11.30 | 24.72 | 2.48 | 4.47 | 12M | — |
-| ACTG | ACACIA RESEARCH CORP | piotroski | ✅ | 89% | 4.04 | 18.36 | 0.72 | 3.99 | 9.18 | 0.34 | 36,945 | — |
-| MAS | Masco Corporation | piotroski | ✅ | 78% | 77.62 | 20.11 | — | -438 | 1.81 | -27.70 | 644,030 | — |
-| VMD | Viemed Healthcare, Inc. | piotroski | ✅ | 78% | 9.27 | 25.05 | 2.67 | 10.55 | 1.18 | 0.39 | 49,072 | — |
-| FUL | FULLER H B CO | piotroski | ✅ | 78% | 45.62 | 16.59 | 1.26 | 7.59 | 1.70 | 1.59 | 417,546 | — |
-| MCS | MARCUS CORP | piotroski | ✅ | 78% | 25.01 | 61.64 | 1.71 | 2.77 | 0.40 | — | 73,208 | — |
-| WGO | WINNEBAGO INDUSTRIES INC | piotroski | ✅ | 78% | 22.62 | 18.69 | 0.52 | 2.79 | 2.17 | 0.70 | 1M | — |
-| ARKO | ARKO Corp. | piotroski | ✅ | 78% | 3.34 | 22.27 | 1.44 | 8.51 | 1.66 | 11.85 | 251,257 | — |
-| SNDR | Schneider National, Inc. | piotroski | ✅ | 78% | 27.74 | 47.02 | 1.61 | 3.43 | 2.13 | 0.60 | 672,579 | — |
-| VREX | VAREX IMAGING CORPORATION | piotroski | ✅ | 78% | 18.32 | 204 | 1.55 | 0.73 | 3.37 | 1.15 | 125,842 | — |
-| GPOR | Gulfport Energy Corp | greenblatt | ▫️ | 67% | 151 | 7.05 | 1.52 | 23.32 | 0.68 | 0.65 | 101,646 | — |
-| GPOR | Gulfport Energy Corp | lynch | ▫️ | 50% | 151 | 7.05 | 1.52 | 23.32 | 0.68 | 0.65 | 101,646 | — |
-| GPOR | Gulfport Energy Corp | graham | ▫️ | 44% | 151 | 7.05 | 1.52 | 23.32 | 0.68 | 0.65 | 101,646 | — |
-| GPOR | Gulfport Energy Corp | buffett | ▫️ | 33% | 151 | 7.05 | 1.52 | 23.32 | 0.68 | 0.65 | 101,646 | — |
-| GPOR | Gulfport Energy Corp | netnet | ▫️ | 25% | 151 | 7.05 | 1.52 | 23.32 | 0.68 | 0.65 | 101,646 | — |
-| GPOR | Gulfport Energy Corp | custom | ▫️ | 0% | 151 | 7.05 | 1.52 | 23.32 | 0.68 | 0.65 | 101,646 | — |
-| BBW | BUILD-A-BEAR WORKSHOP INC | graham | ▫️ | 56% | 19.67 | 4.93 | 1.66 | 33.67 | 1.55 | — | 409,230 | — |
-| BBW | BUILD-A-BEAR WORKSHOP INC | piotroski | ▫️ | 56% | 19.67 | 4.93 | 1.66 | 33.67 | 1.55 | — | 409,230 | — |
-| BBW | BUILD-A-BEAR WORKSHOP INC | buffett | ▫️ | 50% | 19.67 | 4.93 | 1.66 | 33.67 | 1.55 | — | 409,230 | — |
-| BBW | BUILD-A-BEAR WORKSHOP INC | lynch | ▫️ | 25% | 19.67 | 4.93 | 1.66 | 33.67 | 1.55 | — | 409,230 | — |
-| BBW | BUILD-A-BEAR WORKSHOP INC | netnet | ▫️ | 25% | 19.67 | 4.93 | 1.66 | 33.67 | 1.55 | — | 409,230 | — |
+| SFM | Sprouts Farmers Market, Inc. | greenblatt | ✅ | 100% | 49.56 | 9.33 | 3.49 | 37.32 | 0.93 | 1.96 | 1M | — |
+| SFM | Sprouts Farmers Market, Inc. | piotroski | ✅ | 78% | 49.56 | 9.33 | 3.49 | 37.32 | 0.93 | 1.96 | 1M | — |
+| HBANP | Huntington Bancshares Incorp | lynch | ✅ | 75% | 14.97 | 10.77 | 0.93 | 9.08 | — | 8.25 | 52,073 | — |
+| WLDN | WILLDAN GROUP, INC. | piotroski | ✅ | 78% | 76.63 | 21.96 | 3.79 | 17.24 | 1.56 | 0.79 | 30,918 | — |
+| GL | GLOBE LIFE INC. | piotroski | ✅ | 78% | 143 | 10.15 | 1.97 | 19.44 | — | 4.16 | 319,899 | — |
+| TTEK | TETRA TECH, INC. | piotroski | ✅ | 78% | 35.01 | 20.72 | 4.84 | 23.40 | 1.26 | — | 533,741 | — |
+| AIR | AAR CORP | piotroski | ✅ | 78% | 111 | 22.92 | 2.51 | 11.02 | 2.84 | — | 128,838 | — |
+| AIR | AAR CORP | lynch | ✅ | 75% | 111 | 22.92 | 2.51 | 11.02 | 2.84 | — | 128,838 | — |
+| WLY | JOHN WILEY & SONS, INC. | piotroski | ✅ | 100% | 46.41 | 11.16 | 2.91 | 26.13 | 0.54 | 2.06 | 97,219 | — |
+| FHN | FIRST HORIZON CORP | piotroski | ✅ | 78% | 20.53 | 10.98 | 1.19 | 11.10 | — | 8.45 | 3M | — |
+| KLIC | KULICKE AND SOFFA INDUSTRIES | piotroski | ✅ | 78% | 56.21 | 16.44 | 3.06 | 18.59 | 3.37 | 0.47 | 145,484 | — |
+| OSW | OneSpaWorld Holdings Limited | piotroski | ✅ | 78% | 30.34 | 43.97 | 5.80 | 13.20 | 1.91 | 0.30 | 260,734 | — |
+| CW | CURTISS-WRIGHT CORPORATION | piotroski | ✅ | 89% | 510 | 39.64 | 7.58 | 19.11 | 1.44 | 1.06 | 184,030 | — |
+| DLB | DOLBY LABORATORIES, INC. | piotroski | ✅ | 89% | 50.71 | 18.78 | 1.86 | 9.90 | 3.18 | 0.21 | 284,386 | — |
+| RH | RH | greenblatt | ✅ | 100% | 56.89 | 9.02 | 18.58 | 206 | 1.19 | 78.80 | 820,837 | — |
+| RH | RH | piotroski | ✅ | 89% | 56.89 | 9.02 | 18.58 | 206 | 1.19 | 78.80 | 820,837 | — |
+| ZWS | ZURN ELKAY WATER SOLUTIONS C | piotroski | ✅ | 100% | 46.28 | 40.24 | 4.94 | 12.35 | 3.13 | 0.67 | 451,088 | — |
+| CYH | COMMUNITY HEALTH SYSTEMS, IN | piotroski | ✅ | 89% | 1.37 | 0.36 | — | -36.51 | 1.46 | -10.07 | 525,434 | — |
+| QTWO | Q2 Holdings, Inc. | piotroski | ✅ | 78% | 61.23 | 76.54 | 6.02 | 7.86 | 1.02 | 0.93 | 189,601 | — |
+| CCK | CROWN HOLDINGS, INC. | piotroski | ✅ | 89% | 122 | 19.14 | 4.71 | 24.61 | 1.03 | — | 454,606 | — |
+| VCEL | VERICEL CORPORATION | piotroski | ✅ | 100% | 63.19 | 197 | 9.29 | 4.66 | 5.03 | 0.38 | 272,760 | — |
+| VCEL | VERICEL CORPORATION | lynch | ✅ | 75% | 63.19 | 197 | 9.29 | 4.66 | 5.03 | 0.38 | 272,760 | — |
+| TTMI | TTM TECHNOLOGIES, INC. | piotroski | ✅ | 78% | 68.74 | 40.92 | 4.11 | 10.07 | 1.93 | — | 564,891 | — |
+| LFST | LifeStance Health Group, Inc | piotroski | ✅ | 89% | 14.85 | 601 | 3.82 | 0.64 | 1.65 | 0.45 | 1M | — |
+| HII | HUNTINGTON INGALLS INDUSTRIE | piotroski | ✅ | 100% | 322 | 20.93 | 2.50 | 11.93 | 1.13 | 1.51 | 172,932 | — |
+| ENR | ENERGIZER HOLDINGS, INC. | piotroski | ✅ | 78% | 27.02 | 16.18 | 7.00 | 43.30 | 2.24 | 15.52 | 270,640 | — |
+| WRBY | Warby Parker Inc. | piotroski | ✅ | 78% | 19.24 | 1,924 | 6.55 | 0.45 | 2.35 | 0.96 | 2M | — |
+| CALX | Calix, Inc | piotroski | ✅ | 78% | 37.78 | 145 | 3.05 | 2.08 | 4.24 | 0.23 | 542,795 | — |
+| USNA | USANA HEALTH SCIENCES, INC. | piotroski | ✅ | 78% | 18.25 | 31.47 | 0.64 | 2.02 | 2.24 | 0.29 | 60,848 | — |
+| PSIX | POWER SOLUTIONS INTERNATIONA | graham | ▫️ | 56% | 38.88 | 7.87 | 5.02 | 63.82 | 3.15 | 1.38 | 248,233 | — |
+| PSIX | POWER SOLUTIONS INTERNATIONA | netnet | ▫️ | 50% | 38.88 | 7.87 | 5.02 | 63.82 | 3.15 | 1.38 | 248,233 | — |
+| PSIX | POWER SOLUTIONS INTERNATIONA | buffett | ▫️ | 33% | 38.88 | 7.87 | 5.02 | 63.82 | 3.15 | 1.38 | 248,233 | — |
+| PSIX | POWER SOLUTIONS INTERNATIONA | lynch | ▫️ | 25% | 38.88 | 7.87 | 5.02 | 63.82 | 3.15 | 1.38 | 248,233 | — |
+| PSIX | POWER SOLUTIONS INTERNATIONA | custom | ▫️ | 0% | 38.88 | 7.87 | 5.02 | 63.82 | 3.15 | 1.38 | 248,233 | — |
+| VRRM | VERRA MOBILITY CORPORATION | graham | ▫️ | 78% | 1.66 | 1.95 | 0.91 | 46.64 | 2.09 | 4.62 | 2M | — |
+| VRRM | VERRA MOBILITY CORPORATION | greenblatt | ▫️ | 67% | 1.66 | 1.95 | 0.91 | 46.64 | 2.09 | 4.62 | 2M | — |
+| VRRM | VERRA MOBILITY CORPORATION | buffett | ▫️ | 50% | 1.66 | 1.95 | 0.91 | 46.64 | 2.09 | 4.62 | 2M | — |
+| VRRM | VERRA MOBILITY CORPORATION | lynch | ▫️ | 25% | 1.66 | 1.95 | 0.91 | 46.64 | 2.09 | 4.62 | 2M | — |
+| VRRM | VERRA MOBILITY CORPORATION | netnet | ▫️ | 25% | 1.66 | 1.95 | 0.91 | 46.64 | 2.09 | 4.62 | 2M | — |
+| VRRM | VERRA MOBILITY CORPORATION | custom | ▫️ | 0% | 1.66 | 1.95 | 0.91 | 46.64 | 2.09 | 4.62 | 2M | — |
+| UNIT | Uniti Group Inc. | greenblatt | ▫️ | 67% | 4.19 | 0.86 | 2.94 | 343 | 0.74 | 30.65 | 1M | — |
+| UNIT | Uniti Group Inc. | graham | ▫️ | 44% | 4.19 | 0.86 | 2.94 | 343 | 0.74 | 30.65 | 1M | — |
+| UNIT | Uniti Group Inc. | buffett | ▫️ | 33% | 4.19 | 0.86 | 2.94 | 343 | 0.74 | 30.65 | 1M | — |
+| UNIT | Uniti Group Inc. | lynch | ▫️ | 25% | 4.19 | 0.86 | 2.94 | 343 | 0.74 | 30.65 | 1M | — |
+| UNIT | Uniti Group Inc. | netnet | ▫️ | 25% | 4.19 | 0.86 | 2.94 | 343 | 0.74 | 30.65 | 1M | — |
+| UNIT | Uniti Group Inc. | piotroski | ▫️ | 22% | 4.19 | 0.86 | 2.94 | 343 | 0.74 | 30.65 | 1M | — |
+| UNIT | Uniti Group Inc. | custom | ▫️ | 0% | 4.19 | 0.86 | 2.94 | 343 | 0.74 | 30.65 | 1M | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
