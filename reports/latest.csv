@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-BSM,"Black Stone Minerals, L.P.",piotroski,True,7,9,77.8,13.25,—,—,—,3.88,—,—,"676,134",—
-XPEL,"XPEL, INC.",buffett,True,6,6,100.0,35.46,19.17,3.50,18.28,3.25,0.35,20.53,0.00,—
-XPEL,"XPEL, INC.",lynch,True,4,4,100.0,35.46,19.17,3.50,18.28,3.25,0.35,20.53,0.00,—
-PRI,"Primerica, Inc.",greenblatt,True,3,3,100.0,262,11.43,3.50,30.71,—,5.14,196,0.00,—
-PRI,"Primerica, Inc.",piotroski,True,8,9,88.9,262,11.43,3.50,30.71,—,5.14,196,0.00,—
-HL,HECLA MINING CO/DE/,piotroski,True,8,9,88.9,11.69,23.86,2.96,12.41,2.72,0.37,6.60,0.00,—
-GCT,GIGACLOUD TECHNOLOGY INC,lynch,True,3,4,75.0,65.32,18.19,5.14,28.28,2.02,1.48,32.04,"156,983",—
-FCFS,"FIRSTCASH HOLDINGS, INC.",piotroski,True,7,9,77.8,179,24.07,3.49,14.51,4.55,1.33,92.39,"110,152",—
-FCFS,"FIRSTCASH HOLDINGS, INC.",lynch,True,3,4,75.0,179,24.07,3.49,14.51,4.55,1.33,92.39,"110,152",—
-WWD,"WOODWARD, INC.",piotroski,True,7,9,77.8,377,39.76,9.45,23.77,2.04,1.19,92.35,"238,568",—
-AIR,AAR CORP,piotroski,True,7,9,77.8,111,22.92,2.51,11.02,2.84,—,69.66,0.00,—
-AIR,AAR CORP,lynch,True,3,4,75.0,111,22.92,2.51,11.02,2.84,—,69.66,0.00,—
-CWEN,"Clearway Energy, Inc.",lynch,True,3,4,75.0,33.44,6.93,0.20,2.91,1.13,1.85,134,"698,907",—
-OSW,OneSpaWorld Holdings Limited,piotroski,True,7,9,77.8,30.34,43.97,5.80,13.20,1.91,0.30,9.01,"260,737",—
+IAU,ISHARES GOLD TRUST,lynch,True,3,4,75.0,68.17,2.13,—,—,—,—,—,3M,—
+GOOGM,Alphabet Inc.,graham,True,9,9,100.0,43.74,4.05,1.29,31.83,2.01,0.43,90.88,"332,327",—
+GOOGM,Alphabet Inc.,buffett,True,6,6,100.0,43.74,4.05,1.29,31.83,2.01,0.43,90.88,"332,327",—
+GOOGM,Alphabet Inc.,greenblatt,True,3,3,100.0,43.74,4.05,1.29,31.83,2.01,0.43,90.88,"332,327",—
+GOOGM,Alphabet Inc.,lynch,True,4,4,100.0,43.74,4.05,1.29,31.83,2.01,0.43,90.88,"332,327",—
+VRRM,VERRA MOBILITY CORPORATION,piotroski,True,9,9,100.0,1.66,1.95,0.91,46.64,2.09,4.62,5.89,2M,—
+PEGA,PEGASYSTEMS INC.,piotroski,True,8,9,88.9,28.26,13.27,6.63,49.97,1.33,1.07,14.29,1M,—
+TMDX,"TransMedics Group, Inc.",piotroski,True,7,9,77.8,98.80,20.29,8.47,40.22,7.14,1.26,35.76,"273,579",—
+MCRI,"MONARCH CASINO & RESORT, INC.",piotroski,True,9,9,100.0,105,19.34,3.64,18.86,0.86,0.33,59.33,"26,096",—
+MCRI,"MONARCH CASINO & RESORT, INC.",lynch,True,4,4,100.0,105,19.34,3.64,18.86,0.86,0.33,59.33,"26,096",—
+MCRI,"MONARCH CASINO & RESORT, INC.",buffett,True,5,6,83.3,105,19.34,3.64,18.86,0.86,0.33,59.33,"26,096",—
+URBN,"Urban Outfitters, Inc.",piotroski,True,9,9,100.0,67.35,13.31,2.20,16.51,1.51,0.78,59.09,1M,—
+URBN,"Urban Outfitters, Inc.",lynch,True,3,4,75.0,67.35,13.31,2.20,16.51,1.51,0.78,59.09,1M,—
+SFM,"Sprouts Farmers Market, Inc.",greenblatt,True,3,3,100.0,49.56,9.33,3.49,37.32,0.93,1.96,41.21,1M,—
+SFM,"Sprouts Farmers Market, Inc.",piotroski,True,7,9,77.8,49.56,9.33,3.49,37.32,0.93,1.96,41.21,1M,—
+WING,WINGSTOP INC.,lynch,True,4,4,100.0,164,26.38,—,-23.65,3.26,-1.94,—,"631,177",—
+FICO,Fair Isaac Corp,piotroski,True,8,9,88.9,635,17.49,—,-21.56,0.99,-1.54,—,"167,661",—
+FICO,Fair Isaac Corp,lynch,True,3,4,75.0,635,17.49,—,-21.56,0.99,-1.54,—,"167,661",—
+MATX,"Matson, Inc.",lynch,True,3,4,75.0,197,14.30,2.30,16.12,0.89,—,163,"81,819",—
+WMG,Warner Music Group Corp.,piotroski,True,8,9,88.9,34.46,—,—,79.51,0.74,10.33,—,"728,335",—
+GPK,Graphic Packaging Holding Co,lynch,True,3,4,75.0,10.71,7.24,0.96,13.31,1.30,—,19.25,0.00,—
+JOE,The St. Joe Company,piotroski,True,8,9,88.9,63.41,31.86,4.80,15.09,—,0.97,24.33,0.00,—
+DORM,"Dorman Products, Inc.",piotroski,True,8,9,88.9,131,19.78,2.73,13.82,3.09,—,84.71,"80,256",—
+CMC,COMMERCIAL METALS COMPANY,graham,True,8,9,88.9,59.90,10.22,1.43,13.96,2.34,1.18,74.40,"313,357",—
+TILE,INTERFACE INC,piotroski,True,8,9,88.9,28.62,14.60,2.64,18.12,2.34,0.88,21.85,"128,431",—
+DCI,"DONALDSON COMPANY, INC.",buffett,True,5,6,83.3,87.94,22.84,5.88,25.72,2.08,1.26,36.01,"151,559",—
+PKE,PARK AEROSPACE CORP.,piotroski,True,9,9,100.0,24.80,44.29,3.84,8.67,18.24,0.09,9.02,"38,649",—
+PKE,PARK AEROSPACE CORP.,lynch,True,3,4,75.0,24.80,44.29,3.84,8.67,18.24,0.09,9.02,"38,649",—
+EGP,"EastGroup Properties, Inc.",piotroski,True,7,9,77.8,203,41.72,3.07,7.36,—,0.55,85.17,0.00,—
+EGP,"EastGroup Properties, Inc.",lynch,True,3,4,75.0,203,41.72,3.07,7.36,—,0.55,85.17,0.00,—
+CPK,CHESAPEAKE UTILITIES CORP,piotroski,True,7,9,77.8,134,22.51,1.97,8.78,0.45,—,95.61,"62,517",—
 SIRI,SIRIUS XM HOLDINGS INC.,lynch,True,3,4,75.0,33.66,15.09,1.04,6.96,0.30,1.36,40.31,0.00,—
-EXTR,"EXTREME NETWORKS, INC.",piotroski,True,8,9,88.9,32.99,106,50.26,47.54,0.93,—,2.14,"739,629",—
-ALLY,Ally Financial Inc.,piotroski,True,7,9,77.8,38.25,16.14,0.77,5.50,—,11.65,51.38,2M,—
-IEX,IDEX CORP,piotroski,True,7,9,77.8,231,36.10,4.33,12.00,2.86,0.72,87.83,0.00,—
-VMD,"Viemed Healthcare, Inc.",piotroski,True,7,9,77.8,9.27,25.05,2.67,10.55,1.18,0.39,5.37,"49,177",—
-JJSF,J&J SNACK FOODS CORP.,piotroski,True,7,9,77.8,91.44,24.19,1.90,7.84,2.29,—,64.01,"55,490",—
-ARLO,"ARLO TECHNOLOGIES, INC.",piotroski,True,7,9,77.8,14.57,104,12.55,11.68,1.51,1.43,1.91,"339,700",—
-MCS,MARCUS CORP,piotroski,True,7,9,77.8,25.01,61.64,1.71,2.77,0.40,—,11.55,"73,214",—
-ENR,"ENERGIZER HOLDINGS, INC.",piotroski,True,7,9,77.8,27.02,16.18,7.00,43.30,2.24,15.52,12.04,0.00,—
-ZUMZ,ZUMIEZ INC,piotroski,True,8,9,88.9,11.27,14.45,0.60,4.13,2.01,0.99,18.16,"61,153",—
-FROG,JFrog Ltd.,piotroski,True,7,9,77.8,117,—,15.38,-8.09,2.14,0.51,—,"544,585",—
-NEOG,Neogen Corporation,piotroski,True,8,9,88.9,10.74,—,1.12,-0.38,3.82,0.60,—,"501,040",—
-WGO,WINNEBAGO INDUSTRIES INC,piotroski,True,7,9,77.8,23.29,19.25,0.53,2.79,2.17,0.70,34.43,0.00,—
-DBD,"Diebold Nixdorf, Incorporated",piotroski,True,7,9,77.8,51.55,20.30,1.74,8.60,1.30,2.50,41.11,"56,626",—
-PRLB,"Proto Labs, Inc.",piotroski,True,8,9,88.9,77.16,87.68,2.78,3.15,3.49,0.13,23.46,"97,420",—
-BSM,"Black Stone Minerals, L.P.",lynch,False,2,4,50.0,13.25,—,—,—,3.88,—,—,"676,134",—
-BSM,"Black Stone Minerals, L.P.",graham,False,4,9,44.4,13.25,—,—,—,3.88,—,—,"676,134",—
-BSM,"Black Stone Minerals, L.P.",buffett,False,2,6,33.3,13.25,—,—,—,3.88,—,—,"676,134",—
-BSM,"Black Stone Minerals, L.P.",greenblatt,False,1,3,33.3,13.25,—,—,—,3.88,—,—,"676,134",—
-BSM,"Black Stone Minerals, L.P.",netnet,False,1,4,25.0,13.25,—,—,—,3.88,—,—,"676,134",—
-BSM,"Black Stone Minerals, L.P.",custom,False,0,0,0.0,13.25,—,—,—,3.88,—,—,"676,134",—
-PRI,"Primerica, Inc.",buffett,False,4,6,66.7,262,11.43,3.50,30.71,—,5.14,196,0.00,—
-XPEL,"XPEL, INC.",graham,False,5,9,55.6,35.46,19.17,3.50,18.28,3.25,0.35,20.53,0.00,—
-XPEL,"XPEL, INC.",piotroski,False,5,9,55.6,35.46,19.17,3.50,18.28,3.25,0.35,20.53,0.00,—
-PRI,"Primerica, Inc.",graham,False,5,9,55.6,262,11.43,3.50,30.71,—,5.14,196,0.00,—
-XPEL,"XPEL, INC.",netnet,False,2,4,50.0,35.46,19.17,3.50,18.28,3.25,0.35,20.53,0.00,—
-PRI,"Primerica, Inc.",lynch,False,2,4,50.0,262,11.43,3.50,30.71,—,5.14,196,0.00,—
-XPEL,"XPEL, INC.",greenblatt,False,1,3,33.3,35.46,19.17,3.50,18.28,3.25,0.35,20.53,0.00,—
-PRI,"Primerica, Inc.",netnet,False,1,4,25.0,262,11.43,3.50,30.71,—,5.14,196,0.00,—
-XPEL,"XPEL, INC.",custom,False,0,0,0.0,35.46,19.17,3.50,18.28,3.25,0.35,20.53,0.00,—
-PRI,"Primerica, Inc.",custom,False,0,0,0.0,262,11.43,3.50,30.71,—,5.14,196,0.00,—
-HL,HECLA MINING CO/DE/,lynch,False,2,4,50.0,11.69,23.86,2.96,12.41,2.72,0.37,6.60,0.00,—
-HL,HECLA MINING CO/DE/,graham,False,4,9,44.4,11.69,23.86,2.96,12.41,2.72,0.37,6.60,0.00,—
-HL,HECLA MINING CO/DE/,buffett,False,2,6,33.3,11.69,23.86,2.96,12.41,2.72,0.37,6.60,0.00,—
-HL,HECLA MINING CO/DE/,greenblatt,False,1,3,33.3,11.69,23.86,2.96,12.41,2.72,0.37,6.60,0.00,—
-HL,HECLA MINING CO/DE/,netnet,False,1,4,25.0,11.69,23.86,2.96,12.41,2.72,0.37,6.60,0.00,—
+CART,MAPLEBEAR INC.,piotroski,True,7,9,77.8,56.50,35.31,6.27,17.75,2.40,0.39,18.01,"676,074",—
+ESE,ESCO TECHNOLOGIES INC.,piotroski,True,7,9,77.8,226,39.91,3.50,8.78,1.39,0.44,90.77,0.00,—
+ESE,ESCO TECHNOLOGIES INC.,lynch,True,3,4,75.0,226,39.91,3.50,8.78,1.39,0.44,90.77,0.00,—
+ZWS,ZURN ELKAY WATER SOLUTIONS CORPORATION,piotroski,True,9,9,100.0,46.28,40.24,4.94,12.35,3.13,0.67,15.56,"451,088",—
+CCK,"CROWN HOLDINGS, INC.",piotroski,True,8,9,88.9,122,19.14,4.71,24.61,1.03,—,60.99,"454,606",—
+MIR,"Mirion Technologies, Inc.",piotroski,True,7,9,77.8,20.17,183,2.82,1.54,2.83,0.90,4.21,"960,078",—
+FLS,FLOWSERVE CORP,piotroski,True,7,9,77.8,84.65,32.06,5.06,15.80,2.03,—,31.52,"297,054",—
+ULS,UL Solutions Inc.,piotroski,True,7,9,77.8,81.12,50.70,13.05,25.75,1.32,1.29,14.96,"157,829",—
+WRBY,Warby Parker Inc.,piotroski,True,7,9,77.8,19.24,"1,924",6.55,0.45,2.35,0.96,0.81,2M,—
+IAU,ISHARES GOLD TRUST,greenblatt,False,1,3,33.3,68.17,2.13,—,—,—,—,—,3M,—
+IAU,ISHARES GOLD TRUST,netnet,False,1,4,25.0,68.17,2.13,—,—,—,—,—,3M,—
+IAU,ISHARES GOLD TRUST,graham,False,2,9,22.2,68.17,2.13,—,—,—,—,—,3M,—
+IAU,ISHARES GOLD TRUST,buffett,False,1,6,16.7,68.17,2.13,—,—,—,—,—,3M,—
+IAU,ISHARES GOLD TRUST,piotroski,False,0,9,0.0,68.17,2.13,—,—,—,—,—,3M,—
+IAU,ISHARES GOLD TRUST,custom,False,0,0,0.0,68.17,2.13,—,—,—,—,—,3M,—
+GOOGM,Alphabet Inc.,piotroski,False,6,9,66.7,43.74,4.05,1.29,31.83,2.01,0.43,90.88,"332,327",—
+GOOGM,Alphabet Inc.,netnet,False,2,4,50.0,43.74,4.05,1.29,31.83,2.01,0.43,90.88,"332,327",—
+GOOGM,Alphabet Inc.,custom,False,0,0,0.0,43.74,4.05,1.29,31.83,2.01,0.43,90.88,"332,327",—
