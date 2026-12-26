@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-IAU,ISHARES GOLD TRUST,lynch,True,3,4,75.0,68.17,2.13,—,—,—,—,—,3M,—
-GOOGM,Alphabet Inc.,graham,True,9,9,100.0,43.74,4.05,1.29,31.83,2.01,0.43,90.88,"332,327",—
-GOOGM,Alphabet Inc.,buffett,True,6,6,100.0,43.74,4.05,1.29,31.83,2.01,0.43,90.88,"332,327",—
-GOOGM,Alphabet Inc.,greenblatt,True,3,3,100.0,43.74,4.05,1.29,31.83,2.01,0.43,90.88,"332,327",—
-GOOGM,Alphabet Inc.,lynch,True,4,4,100.0,43.74,4.05,1.29,31.83,2.01,0.43,90.88,"332,327",—
-VRRM,VERRA MOBILITY CORPORATION,piotroski,True,9,9,100.0,1.66,1.95,0.91,46.64,2.09,4.62,5.89,2M,—
-PEGA,PEGASYSTEMS INC.,piotroski,True,8,9,88.9,28.26,13.27,6.63,49.97,1.33,1.07,14.29,1M,—
-TMDX,"TransMedics Group, Inc.",piotroski,True,7,9,77.8,98.80,20.29,8.47,40.22,7.14,1.26,35.76,"273,579",—
-MCRI,"MONARCH CASINO & RESORT, INC.",piotroski,True,9,9,100.0,105,19.34,3.64,18.86,0.86,0.33,59.33,"26,096",—
-MCRI,"MONARCH CASINO & RESORT, INC.",lynch,True,4,4,100.0,105,19.34,3.64,18.86,0.86,0.33,59.33,"26,096",—
-MCRI,"MONARCH CASINO & RESORT, INC.",buffett,True,5,6,83.3,105,19.34,3.64,18.86,0.86,0.33,59.33,"26,096",—
-URBN,"Urban Outfitters, Inc.",piotroski,True,9,9,100.0,67.35,13.31,2.20,16.51,1.51,0.78,59.09,1M,—
-URBN,"Urban Outfitters, Inc.",lynch,True,3,4,75.0,67.35,13.31,2.20,16.51,1.51,0.78,59.09,1M,—
-SFM,"Sprouts Farmers Market, Inc.",greenblatt,True,3,3,100.0,49.56,9.33,3.49,37.32,0.93,1.96,41.21,1M,—
-SFM,"Sprouts Farmers Market, Inc.",piotroski,True,7,9,77.8,49.56,9.33,3.49,37.32,0.93,1.96,41.21,1M,—
-WING,WINGSTOP INC.,lynch,True,4,4,100.0,164,26.38,—,-23.65,3.26,-1.94,—,"631,177",—
-FICO,Fair Isaac Corp,piotroski,True,8,9,88.9,635,17.49,—,-21.56,0.99,-1.54,—,"167,661",—
-FICO,Fair Isaac Corp,lynch,True,3,4,75.0,635,17.49,—,-21.56,0.99,-1.54,—,"167,661",—
-MATX,"Matson, Inc.",lynch,True,3,4,75.0,197,14.30,2.30,16.12,0.89,—,163,"81,819",—
-WMG,Warner Music Group Corp.,piotroski,True,8,9,88.9,34.46,—,—,79.51,0.74,10.33,—,"728,335",—
-GPK,Graphic Packaging Holding Co,lynch,True,3,4,75.0,10.71,7.24,0.96,13.31,1.30,—,19.25,0.00,—
-JOE,The St. Joe Company,piotroski,True,8,9,88.9,63.41,31.86,4.80,15.09,—,0.97,24.33,0.00,—
-DORM,"Dorman Products, Inc.",piotroski,True,8,9,88.9,131,19.78,2.73,13.82,3.09,—,84.71,"80,256",—
-CMC,COMMERCIAL METALS COMPANY,graham,True,8,9,88.9,59.90,10.22,1.43,13.96,2.34,1.18,74.40,"313,357",—
-TILE,INTERFACE INC,piotroski,True,8,9,88.9,28.62,14.60,2.64,18.12,2.34,0.88,21.85,"128,431",—
-DCI,"DONALDSON COMPANY, INC.",buffett,True,5,6,83.3,87.94,22.84,5.88,25.72,2.08,1.26,36.01,"151,559",—
-PKE,PARK AEROSPACE CORP.,piotroski,True,9,9,100.0,24.80,44.29,3.84,8.67,18.24,0.09,9.02,"38,649",—
-PKE,PARK AEROSPACE CORP.,lynch,True,3,4,75.0,24.80,44.29,3.84,8.67,18.24,0.09,9.02,"38,649",—
-EGP,"EastGroup Properties, Inc.",piotroski,True,7,9,77.8,203,41.72,3.07,7.36,—,0.55,85.17,0.00,—
-EGP,"EastGroup Properties, Inc.",lynch,True,3,4,75.0,203,41.72,3.07,7.36,—,0.55,85.17,0.00,—
-CPK,CHESAPEAKE UTILITIES CORP,piotroski,True,7,9,77.8,134,22.51,1.97,8.78,0.45,—,95.61,"62,517",—
-SIRI,SIRIUS XM HOLDINGS INC.,lynch,True,3,4,75.0,33.66,15.09,1.04,6.96,0.30,1.36,40.31,0.00,—
-CART,MAPLEBEAR INC.,piotroski,True,7,9,77.8,56.50,35.31,6.27,17.75,2.40,0.39,18.01,"676,074",—
-ESE,ESCO TECHNOLOGIES INC.,piotroski,True,7,9,77.8,226,39.91,3.50,8.78,1.39,0.44,90.77,0.00,—
-ESE,ESCO TECHNOLOGIES INC.,lynch,True,3,4,75.0,226,39.91,3.50,8.78,1.39,0.44,90.77,0.00,—
-ZWS,ZURN ELKAY WATER SOLUTIONS CORPORATION,piotroski,True,9,9,100.0,46.28,40.24,4.94,12.35,3.13,0.67,15.56,"451,088",—
-CCK,"CROWN HOLDINGS, INC.",piotroski,True,8,9,88.9,122,19.14,4.71,24.61,1.03,—,60.99,"454,606",—
-MIR,"Mirion Technologies, Inc.",piotroski,True,7,9,77.8,20.17,183,2.82,1.54,2.83,0.90,4.21,"960,078",—
-FLS,FLOWSERVE CORP,piotroski,True,7,9,77.8,84.65,32.06,5.06,15.80,2.03,—,31.52,"297,054",—
-ULS,UL Solutions Inc.,piotroski,True,7,9,77.8,81.12,50.70,13.05,25.75,1.32,1.29,14.96,"157,829",—
-WRBY,Warby Parker Inc.,piotroski,True,7,9,77.8,19.24,"1,924",6.55,0.45,2.35,0.96,0.81,2M,—
-IAU,ISHARES GOLD TRUST,greenblatt,False,1,3,33.3,68.17,2.13,—,—,—,—,—,3M,—
-IAU,ISHARES GOLD TRUST,netnet,False,1,4,25.0,68.17,2.13,—,—,—,—,—,3M,—
-IAU,ISHARES GOLD TRUST,graham,False,2,9,22.2,68.17,2.13,—,—,—,—,—,3M,—
-IAU,ISHARES GOLD TRUST,buffett,False,1,6,16.7,68.17,2.13,—,—,—,—,—,3M,—
-IAU,ISHARES GOLD TRUST,piotroski,False,0,9,0.0,68.17,2.13,—,—,—,—,—,3M,—
-IAU,ISHARES GOLD TRUST,custom,False,0,0,0.0,68.17,2.13,—,—,—,—,—,3M,—
-GOOGM,Alphabet Inc.,piotroski,False,6,9,66.7,43.74,4.05,1.29,31.83,2.01,0.43,90.88,"332,327",—
-GOOGM,Alphabet Inc.,netnet,False,2,4,50.0,43.74,4.05,1.29,31.83,2.01,0.43,90.88,"332,327",—
-GOOGM,Alphabet Inc.,custom,False,0,0,0.0,43.74,4.05,1.29,31.83,2.01,0.43,90.88,"332,327",—
+GOOGN,Alphabet Inc.,graham,True,9,9,100.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,0.00,—
+GOOGN,Alphabet Inc.,buffett,True,6,6,100.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,0.00,—
+GOOGN,Alphabet Inc.,greenblatt,True,3,3,100.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,0.00,—
+GOOGN,Alphabet Inc.,lynch,True,4,4,100.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,0.00,—
+SON,Sonoco Products Company,piotroski,True,8,9,88.9,45.02,4.47,1.24,27.75,1.05,2.08,90.68,"428,559",—
+SON,Sonoco Products Company,lynch,True,3,4,75.0,45.02,4.47,1.24,27.75,1.05,2.08,90.68,"428,559",—
+SOLV,SOLVENTUM CORPORATION,piotroski,True,8,9,88.9,90.23,10.16,3.13,30.82,1.23,1.83,75.86,"328,882",—
+TREE,"LendingTree, Inc.",greenblatt,True,3,3,100.0,37.14,3.45,1.82,52.76,1.67,1.98,70.33,"98,373",—
+DAKT,"Daktronics, Inc.",piotroski,True,8,9,88.9,14.37,15.61,2.36,15.09,2.31,—,11.23,"122,838",—
+DAKT,"Daktronics, Inc.",lynch,True,3,4,75.0,14.37,15.61,2.36,15.09,2.31,—,11.23,"122,838",—
+FRPT,"FRESHPET, INC.",piotroski,True,8,9,88.9,62.55,23.69,2.90,11.51,5.54,0.47,35.79,"256,496",—
+CSL,CARLISLE COMPANIES INCORPORATED,buffett,True,5,6,83.3,400,23.35,9.62,41.26,3.09,—,127,"133,936",—
+FTDR,"Frontdoor, Inc.",piotroski,True,8,9,88.9,88.98,26.02,27.39,105,1.55,—,15.81,"158,560",—
+FTDR,"Frontdoor, Inc.",buffett,True,5,6,83.3,88.98,26.02,27.39,105,1.55,—,15.81,"158,560",—
+MEDP,"Medpace Holdings, Inc.",buffett,True,5,6,83.3,651,42.60,41.87,98.27,0.74,3.30,73.11,"64,566",—
+MEDP,"Medpace Holdings, Inc.",piotroski,True,7,9,77.8,651,42.60,41.87,98.27,0.74,3.30,73.11,"64,566",—
+LAMR,LAMAR ADVERTISING CO/NEW,buffett,True,5,6,83.3,154,26.65,15.25,57.30,0.58,5.76,36.18,"124,646",—
+LAMR,LAMAR ADVERTISING CO/NEW,piotroski,True,7,9,77.8,154,26.65,15.25,57.30,0.58,5.76,36.18,"124,646",—
+ATLC,Atlanticus Holdings Corporation,greenblatt,True,3,3,100.0,74.12,12.44,2.34,20.08,—,11.47,65.25,"25,790",—
+PCTY,Paylocity Holding Corporation,piotroski,True,8,9,88.9,179,36.42,8.03,22.08,1.09,3.00,49.69,"144,196",—
+FHN,FIRST HORIZON CORP,piotroski,True,7,9,77.8,20.53,10.98,1.19,11.10,—,8.45,26.99,3M,—
+GEO,"The GEO Group, Inc.",piotroski,True,7,9,77.8,32.92,18.09,3.05,16.89,2.01,—,21.01,0.00,—
+INVH,Invitation Homes Inc.,piotroski,True,7,9,77.8,28.29,29.47,1.82,6.17,—,0.96,18.32,0.00,—
+M,"Macy's, Inc.",piotroski,True,8,9,88.9,18.01,7.76,1.02,13.21,1.49,—,30.29,0.00,—
+AM,ANTERO MIDSTREAM CORPORATION,piotroski,True,7,9,77.8,21.71,25.24,5.31,20.95,3.41,1.98,8.90,"761,204",—
+NBIX,"NEUROCRINE BIOSCIENCES, INC.",piotroski,True,7,9,77.8,164,35.21,5.18,14.71,3.39,0.42,57.75,"322,455",—
+TTC,THE TORO COMPANY,piotroski,True,8,9,88.9,91.99,23.00,6.63,28.84,1.42,—,35.33,"345,430",—
+JJSF,J&J SNACK FOODS CORP.,piotroski,True,7,9,77.8,91.44,24.19,1.90,7.84,2.29,—,64.01,"55,490",—
+CHEF,"CHEFS’ WAREHOUSE, INC.",piotroski,True,9,9,100.0,118,70.53,9.02,11.97,2.05,2.36,22.28,0.00,—
+GCO,Genesco Inc,piotroski,True,8,9,88.9,27.66,22.13,0.52,2.34,1.64,1.46,38.74,"147,283",—
+SYM,SYMBOTIC INC.,piotroski,True,7,9,77.8,34.07,162,6.12,3.76,1.30,3.63,5.13,"863,024",—
+PBI,PITNEY BOWES INC,piotroski,True,7,9,77.8,15.19,18.08,—,-18.03,0.71,-4.95,—,"711,757",—
+DBD,"Diebold Nixdorf, Incorporated",piotroski,True,7,9,77.8,51.55,20.30,1.74,8.60,1.30,2.50,41.11,"56,626",—
+APTV,APTIV PLC,piotroski,True,7,9,77.8,37.58,50.11,0.90,1.79,1.74,1.51,26.53,"985,457",—
+DAR,DARLING INGREDIENTS INC.,piotroski,True,7,9,77.8,48.33,124,1.63,1.33,1.50,1.16,16.11,"482,325",—
+TLYS,"TILLY’S, INC.",piotroski,True,7,9,77.8,2.73,—,0.96,-20.50,1.25,2.65,—,"73,607",—
+GOOGN,Alphabet Inc.,piotroski,False,6,9,66.7,43.07,3.98,1.27,31.83,2.01,0.43,90.88,0.00,—
+GOOGN,Alphabet Inc.,netnet,False,2,4,50.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,0.00,—
+GOOGN,Alphabet Inc.,custom,False,0,0,0.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,0.00,—
+SON,Sonoco Products Company,graham,False,6,9,66.7,45.02,4.47,1.24,27.75,1.05,2.08,90.68,"428,559",—
+SON,Sonoco Products Company,buffett,False,4,6,66.7,45.02,4.47,1.24,27.75,1.05,2.08,90.68,"428,559",—
+SON,Sonoco Products Company,greenblatt,False,2,3,66.7,45.02,4.47,1.24,27.75,1.05,2.08,90.68,"428,559",—
+SON,Sonoco Products Company,netnet,False,1,4,25.0,45.02,4.47,1.24,27.75,1.05,2.08,90.68,"428,559",—
+SON,Sonoco Products Company,custom,False,0,0,0.0,45.02,4.47,1.24,27.75,1.05,2.08,90.68,"428,559",—
+IESC,"IES Holdings, Inc.",graham,False,6,9,66.7,178,13.45,5.11,38.07,1.61,0.93,102,"136,095",—
+IESC,"IES Holdings, Inc.",buffett,False,4,6,66.7,178,13.45,5.11,38.07,1.61,0.93,102,"136,095",—
+IESC,"IES Holdings, Inc.",greenblatt,False,2,3,66.7,178,13.45,5.11,38.07,1.61,0.93,102,"136,095",—
+IESC,"IES Holdings, Inc.",piotroski,False,5,9,55.6,178,13.45,5.11,38.07,1.61,0.93,102,"136,095",—
+IESC,"IES Holdings, Inc.",lynch,False,2,4,50.0,178,13.45,5.11,38.07,1.61,0.93,102,"136,095",—
+IESC,"IES Holdings, Inc.",netnet,False,2,4,50.0,178,13.45,5.11,38.07,1.61,0.93,102,"136,095",—

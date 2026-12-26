@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-26 02:40 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-26 09:07 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **41** strategy matches passed.
+Screened **75** companies · **36** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| IAU | ISHARES GOLD TRUST | lynch | ✅ | 75% | 68.17 | 2.13 | — | — | — | — | 3M | — |
-| GOOGM | Alphabet Inc. | graham | ✅ | 100% | 43.74 | 4.05 | 1.29 | 31.83 | 2.01 | 0.43 | 332,327 | — |
-| GOOGM | Alphabet Inc. | buffett | ✅ | 100% | 43.74 | 4.05 | 1.29 | 31.83 | 2.01 | 0.43 | 332,327 | — |
-| GOOGM | Alphabet Inc. | greenblatt | ✅ | 100% | 43.74 | 4.05 | 1.29 | 31.83 | 2.01 | 0.43 | 332,327 | — |
-| GOOGM | Alphabet Inc. | lynch | ✅ | 100% | 43.74 | 4.05 | 1.29 | 31.83 | 2.01 | 0.43 | 332,327 | — |
-| VRRM | VERRA MOBILITY CORPORATION | piotroski | ✅ | 100% | 1.66 | 1.95 | 0.91 | 46.64 | 2.09 | 4.62 | 2M | — |
-| PEGA | PEGASYSTEMS INC. | piotroski | ✅ | 89% | 28.26 | 13.27 | 6.63 | 49.97 | 1.33 | 1.07 | 1M | — |
-| TMDX | TransMedics Group, Inc. | piotroski | ✅ | 78% | 98.80 | 20.29 | 8.47 | 40.22 | 7.14 | 1.26 | 273,579 | — |
-| MCRI | MONARCH CASINO & RESORT, INC | piotroski | ✅ | 100% | 105 | 19.34 | 3.64 | 18.86 | 0.86 | 0.33 | 26,096 | — |
-| MCRI | MONARCH CASINO & RESORT, INC | lynch | ✅ | 100% | 105 | 19.34 | 3.64 | 18.86 | 0.86 | 0.33 | 26,096 | — |
-| MCRI | MONARCH CASINO & RESORT, INC | buffett | ✅ | 83% | 105 | 19.34 | 3.64 | 18.86 | 0.86 | 0.33 | 26,096 | — |
-| URBN | Urban Outfitters, Inc. | piotroski | ✅ | 100% | 67.35 | 13.31 | 2.20 | 16.51 | 1.51 | 0.78 | 1M | — |
-| URBN | Urban Outfitters, Inc. | lynch | ✅ | 75% | 67.35 | 13.31 | 2.20 | 16.51 | 1.51 | 0.78 | 1M | — |
-| SFM | Sprouts Farmers Market, Inc. | greenblatt | ✅ | 100% | 49.56 | 9.33 | 3.49 | 37.32 | 0.93 | 1.96 | 1M | — |
-| SFM | Sprouts Farmers Market, Inc. | piotroski | ✅ | 78% | 49.56 | 9.33 | 3.49 | 37.32 | 0.93 | 1.96 | 1M | — |
-| WING | WINGSTOP INC. | lynch | ✅ | 100% | 164 | 26.38 | — | -23.65 | 3.26 | -1.94 | 631,177 | — |
-| FICO | Fair Isaac Corp | piotroski | ✅ | 89% | 635 | 17.49 | — | -21.56 | 0.99 | -1.54 | 167,661 | — |
-| FICO | Fair Isaac Corp | lynch | ✅ | 75% | 635 | 17.49 | — | -21.56 | 0.99 | -1.54 | 167,661 | — |
-| MATX | Matson, Inc. | lynch | ✅ | 75% | 197 | 14.30 | 2.30 | 16.12 | 0.89 | — | 81,819 | — |
-| WMG | Warner Music Group Corp. | piotroski | ✅ | 89% | 34.46 | — | — | 79.51 | 0.74 | 10.33 | 728,335 | — |
-| GPK | Graphic Packaging Holding Co | lynch | ✅ | 75% | 10.71 | 7.24 | 0.96 | 13.31 | 1.30 | — | 0.00 | — |
-| JOE | The St. Joe Company | piotroski | ✅ | 89% | 63.41 | 31.86 | 4.80 | 15.09 | — | 0.97 | 0.00 | — |
-| DORM | Dorman Products, Inc. | piotroski | ✅ | 89% | 131 | 19.78 | 2.73 | 13.82 | 3.09 | — | 80,256 | — |
-| CMC | COMMERCIAL METALS COMPANY | graham | ✅ | 89% | 59.90 | 10.22 | 1.43 | 13.96 | 2.34 | 1.18 | 313,357 | — |
-| TILE | INTERFACE INC | piotroski | ✅ | 89% | 28.62 | 14.60 | 2.64 | 18.12 | 2.34 | 0.88 | 128,431 | — |
-| DCI | DONALDSON COMPANY, INC. | buffett | ✅ | 83% | 87.94 | 22.84 | 5.88 | 25.72 | 2.08 | 1.26 | 151,559 | — |
-| PKE | PARK AEROSPACE CORP. | piotroski | ✅ | 100% | 24.80 | 44.29 | 3.84 | 8.67 | 18.24 | 0.09 | 38,649 | — |
-| PKE | PARK AEROSPACE CORP. | lynch | ✅ | 75% | 24.80 | 44.29 | 3.84 | 8.67 | 18.24 | 0.09 | 38,649 | — |
-| EGP | EastGroup Properties, Inc. | piotroski | ✅ | 78% | 203 | 41.72 | 3.07 | 7.36 | — | 0.55 | 0.00 | — |
-| EGP | EastGroup Properties, Inc. | lynch | ✅ | 75% | 203 | 41.72 | 3.07 | 7.36 | — | 0.55 | 0.00 | — |
-| CPK | CHESAPEAKE UTILITIES CORP | piotroski | ✅ | 78% | 134 | 22.51 | 1.97 | 8.78 | 0.45 | — | 62,517 | — |
-| SIRI | SIRIUS XM HOLDINGS INC. | lynch | ✅ | 75% | 33.66 | 15.09 | 1.04 | 6.96 | 0.30 | 1.36 | 0.00 | — |
-| CART | MAPLEBEAR INC. | piotroski | ✅ | 78% | 56.50 | 35.31 | 6.27 | 17.75 | 2.40 | 0.39 | 676,074 | — |
-| ESE | ESCO TECHNOLOGIES INC. | piotroski | ✅ | 78% | 226 | 39.91 | 3.50 | 8.78 | 1.39 | 0.44 | 0.00 | — |
-| ESE | ESCO TECHNOLOGIES INC. | lynch | ✅ | 75% | 226 | 39.91 | 3.50 | 8.78 | 1.39 | 0.44 | 0.00 | — |
-| ZWS | ZURN ELKAY WATER SOLUTIONS C | piotroski | ✅ | 100% | 46.28 | 40.24 | 4.94 | 12.35 | 3.13 | 0.67 | 451,088 | — |
-| CCK | CROWN HOLDINGS, INC. | piotroski | ✅ | 89% | 122 | 19.14 | 4.71 | 24.61 | 1.03 | — | 454,606 | — |
-| MIR | Mirion Technologies, Inc. | piotroski | ✅ | 78% | 20.17 | 183 | 2.82 | 1.54 | 2.83 | 0.90 | 960,078 | — |
-| FLS | FLOWSERVE CORP | piotroski | ✅ | 78% | 84.65 | 32.06 | 5.06 | 15.80 | 2.03 | — | 297,054 | — |
-| ULS | UL Solutions Inc. | piotroski | ✅ | 78% | 81.12 | 50.70 | 13.05 | 25.75 | 1.32 | 1.29 | 157,829 | — |
-| WRBY | Warby Parker Inc. | piotroski | ✅ | 78% | 19.24 | 1,924 | 6.55 | 0.45 | 2.35 | 0.96 | 2M | — |
-| IAU | ISHARES GOLD TRUST | greenblatt | ▫️ | 33% | 68.17 | 2.13 | — | — | — | — | 3M | — |
-| IAU | ISHARES GOLD TRUST | netnet | ▫️ | 25% | 68.17 | 2.13 | — | — | — | — | 3M | — |
-| IAU | ISHARES GOLD TRUST | graham | ▫️ | 22% | 68.17 | 2.13 | — | — | — | — | 3M | — |
-| IAU | ISHARES GOLD TRUST | buffett | ▫️ | 17% | 68.17 | 2.13 | — | — | — | — | 3M | — |
-| IAU | ISHARES GOLD TRUST | piotroski | ▫️ | 0% | 68.17 | 2.13 | — | — | — | — | 3M | — |
-| IAU | ISHARES GOLD TRUST | custom | ▫️ | 0% | 68.17 | 2.13 | — | — | — | — | 3M | — |
-| GOOGM | Alphabet Inc. | piotroski | ▫️ | 67% | 43.74 | 4.05 | 1.29 | 31.83 | 2.01 | 0.43 | 332,327 | — |
-| GOOGM | Alphabet Inc. | netnet | ▫️ | 50% | 43.74 | 4.05 | 1.29 | 31.83 | 2.01 | 0.43 | 332,327 | — |
-| GOOGM | Alphabet Inc. | custom | ▫️ | 0% | 43.74 | 4.05 | 1.29 | 31.83 | 2.01 | 0.43 | 332,327 | — |
+| GOOGN | Alphabet Inc. | graham | ✅ | 100% | 43.07 | 3.98 | 1.27 | 31.83 | 2.01 | 0.43 | 0.00 | — |
+| GOOGN | Alphabet Inc. | buffett | ✅ | 100% | 43.07 | 3.98 | 1.27 | 31.83 | 2.01 | 0.43 | 0.00 | — |
+| GOOGN | Alphabet Inc. | greenblatt | ✅ | 100% | 43.07 | 3.98 | 1.27 | 31.83 | 2.01 | 0.43 | 0.00 | — |
+| GOOGN | Alphabet Inc. | lynch | ✅ | 100% | 43.07 | 3.98 | 1.27 | 31.83 | 2.01 | 0.43 | 0.00 | — |
+| SON | Sonoco Products Company | piotroski | ✅ | 89% | 45.02 | 4.47 | 1.24 | 27.75 | 1.05 | 2.08 | 428,559 | — |
+| SON | Sonoco Products Company | lynch | ✅ | 75% | 45.02 | 4.47 | 1.24 | 27.75 | 1.05 | 2.08 | 428,559 | — |
+| SOLV | SOLVENTUM CORPORATION | piotroski | ✅ | 89% | 90.23 | 10.16 | 3.13 | 30.82 | 1.23 | 1.83 | 328,882 | — |
+| TREE | LendingTree, Inc. | greenblatt | ✅ | 100% | 37.14 | 3.45 | 1.82 | 52.76 | 1.67 | 1.98 | 98,373 | — |
+| DAKT | Daktronics, Inc. | piotroski | ✅ | 89% | 14.37 | 15.61 | 2.36 | 15.09 | 2.31 | — | 122,838 | — |
+| DAKT | Daktronics, Inc. | lynch | ✅ | 75% | 14.37 | 15.61 | 2.36 | 15.09 | 2.31 | — | 122,838 | — |
+| FRPT | FRESHPET, INC. | piotroski | ✅ | 89% | 62.55 | 23.69 | 2.90 | 11.51 | 5.54 | 0.47 | 256,496 | — |
+| CSL | CARLISLE COMPANIES INCORPORA | buffett | ✅ | 83% | 400 | 23.35 | 9.62 | 41.26 | 3.09 | — | 133,936 | — |
+| FTDR | Frontdoor, Inc. | piotroski | ✅ | 89% | 88.98 | 26.02 | 27.39 | 105 | 1.55 | — | 158,560 | — |
+| FTDR | Frontdoor, Inc. | buffett | ✅ | 83% | 88.98 | 26.02 | 27.39 | 105 | 1.55 | — | 158,560 | — |
+| MEDP | Medpace Holdings, Inc. | buffett | ✅ | 83% | 651 | 42.60 | 41.87 | 98.27 | 0.74 | 3.30 | 64,566 | — |
+| MEDP | Medpace Holdings, Inc. | piotroski | ✅ | 78% | 651 | 42.60 | 41.87 | 98.27 | 0.74 | 3.30 | 64,566 | — |
+| LAMR | LAMAR ADVERTISING CO/NEW | buffett | ✅ | 83% | 154 | 26.65 | 15.25 | 57.30 | 0.58 | 5.76 | 124,646 | — |
+| LAMR | LAMAR ADVERTISING CO/NEW | piotroski | ✅ | 78% | 154 | 26.65 | 15.25 | 57.30 | 0.58 | 5.76 | 124,646 | — |
+| ATLC | Atlanticus Holdings Corporat | greenblatt | ✅ | 100% | 74.12 | 12.44 | 2.34 | 20.08 | — | 11.47 | 25,790 | — |
+| PCTY | Paylocity Holding Corporatio | piotroski | ✅ | 89% | 179 | 36.42 | 8.03 | 22.08 | 1.09 | 3.00 | 144,196 | — |
+| FHN | FIRST HORIZON CORP | piotroski | ✅ | 78% | 20.53 | 10.98 | 1.19 | 11.10 | — | 8.45 | 3M | — |
+| GEO | The GEO Group, Inc. | piotroski | ✅ | 78% | 32.92 | 18.09 | 3.05 | 16.89 | 2.01 | — | 0.00 | — |
+| INVH | Invitation Homes Inc. | piotroski | ✅ | 78% | 28.29 | 29.47 | 1.82 | 6.17 | — | 0.96 | 0.00 | — |
+| M | Macy's, Inc. | piotroski | ✅ | 89% | 18.01 | 7.76 | 1.02 | 13.21 | 1.49 | — | 0.00 | — |
+| AM | ANTERO MIDSTREAM CORPORATION | piotroski | ✅ | 78% | 21.71 | 25.24 | 5.31 | 20.95 | 3.41 | 1.98 | 761,204 | — |
+| NBIX | NEUROCRINE BIOSCIENCES, INC. | piotroski | ✅ | 78% | 164 | 35.21 | 5.18 | 14.71 | 3.39 | 0.42 | 322,455 | — |
+| TTC | THE TORO COMPANY | piotroski | ✅ | 89% | 91.99 | 23.00 | 6.63 | 28.84 | 1.42 | — | 345,430 | — |
+| JJSF | J&J SNACK FOODS CORP. | piotroski | ✅ | 78% | 91.44 | 24.19 | 1.90 | 7.84 | 2.29 | — | 55,490 | — |
+| CHEF | CHEFS’ WAREHOUSE, INC. | piotroski | ✅ | 100% | 118 | 70.53 | 9.02 | 11.97 | 2.05 | 2.36 | 0.00 | — |
+| GCO | Genesco Inc | piotroski | ✅ | 89% | 27.66 | 22.13 | 0.52 | 2.34 | 1.64 | 1.46 | 147,283 | — |
+| SYM | SYMBOTIC INC. | piotroski | ✅ | 78% | 34.07 | 162 | 6.12 | 3.76 | 1.30 | 3.63 | 863,024 | — |
+| PBI | PITNEY BOWES INC | piotroski | ✅ | 78% | 15.19 | 18.08 | — | -18.03 | 0.71 | -4.95 | 711,757 | — |
+| DBD | Diebold Nixdorf, Incorporate | piotroski | ✅ | 78% | 51.55 | 20.30 | 1.74 | 8.60 | 1.30 | 2.50 | 56,626 | — |
+| APTV | APTIV PLC | piotroski | ✅ | 78% | 37.58 | 50.11 | 0.90 | 1.79 | 1.74 | 1.51 | 985,457 | — |
+| DAR | DARLING INGREDIENTS INC. | piotroski | ✅ | 78% | 48.33 | 124 | 1.63 | 1.33 | 1.50 | 1.16 | 482,325 | — |
+| TLYS | TILLY’S, INC. | piotroski | ✅ | 78% | 2.73 | — | 0.96 | -20.50 | 1.25 | 2.65 | 73,607 | — |
+| GOOGN | Alphabet Inc. | piotroski | ▫️ | 67% | 43.07 | 3.98 | 1.27 | 31.83 | 2.01 | 0.43 | 0.00 | — |
+| GOOGN | Alphabet Inc. | netnet | ▫️ | 50% | 43.07 | 3.98 | 1.27 | 31.83 | 2.01 | 0.43 | 0.00 | — |
+| GOOGN | Alphabet Inc. | custom | ▫️ | 0% | 43.07 | 3.98 | 1.27 | 31.83 | 2.01 | 0.43 | 0.00 | — |
+| SON | Sonoco Products Company | graham | ▫️ | 67% | 45.02 | 4.47 | 1.24 | 27.75 | 1.05 | 2.08 | 428,559 | — |
+| SON | Sonoco Products Company | buffett | ▫️ | 67% | 45.02 | 4.47 | 1.24 | 27.75 | 1.05 | 2.08 | 428,559 | — |
+| SON | Sonoco Products Company | greenblatt | ▫️ | 67% | 45.02 | 4.47 | 1.24 | 27.75 | 1.05 | 2.08 | 428,559 | — |
+| SON | Sonoco Products Company | netnet | ▫️ | 25% | 45.02 | 4.47 | 1.24 | 27.75 | 1.05 | 2.08 | 428,559 | — |
+| SON | Sonoco Products Company | custom | ▫️ | 0% | 45.02 | 4.47 | 1.24 | 27.75 | 1.05 | 2.08 | 428,559 | — |
+| IESC | IES Holdings, Inc. | graham | ▫️ | 67% | 178 | 13.45 | 5.11 | 38.07 | 1.61 | 0.93 | 136,095 | — |
+| IESC | IES Holdings, Inc. | buffett | ▫️ | 67% | 178 | 13.45 | 5.11 | 38.07 | 1.61 | 0.93 | 136,095 | — |
+| IESC | IES Holdings, Inc. | greenblatt | ▫️ | 67% | 178 | 13.45 | 5.11 | 38.07 | 1.61 | 0.93 | 136,095 | — |
+| IESC | IES Holdings, Inc. | piotroski | ▫️ | 56% | 178 | 13.45 | 5.11 | 38.07 | 1.61 | 0.93 | 136,095 | — |
+| IESC | IES Holdings, Inc. | lynch | ▫️ | 50% | 178 | 13.45 | 5.11 | 38.07 | 1.61 | 0.93 | 136,095 | — |
+| IESC | IES Holdings, Inc. | netnet | ▫️ | 50% | 178 | 13.45 | 5.11 | 38.07 | 1.61 | 0.93 | 136,095 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
