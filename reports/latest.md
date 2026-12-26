@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-26 19:46 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-26 23:13 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **38** strategy matches passed.
+Screened **75** companies · **31** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| VRRM | VERRA MOBILITY CORPORATION | piotroski | ✅ | 100% | 1.66 | 1.95 | 0.91 | 46.64 | 2.09 | 4.62 | 2M | — |
-| HNRG | HALLADOR ENERGY CO | greenblatt | ✅ | 100% | 10.04 | 10.46 | 2.73 | 26.20 | 0.81 | 1.55 | 273,792 | — |
-| HNRG | HALLADOR ENERGY CO | piotroski | ✅ | 89% | 10.04 | 10.46 | 2.73 | 26.20 | 0.81 | 1.55 | 273,792 | — |
-| AWI | ARMSTRONG WORLD INDUSTRIES,  | piotroski | ✅ | 100% | 179 | 25.33 | 8.68 | 34.27 | 1.46 | — | 139,373 | — |
-| PJT | PJT Partners Inc. | buffett | ✅ | 83% | 131 | — | — | 58.43 | — | 2.71 | 77,780 | — |
-| PJT | PJT Partners Inc. | piotroski | ✅ | 78% | 131 | — | — | 58.43 | — | 2.71 | 77,780 | — |
-| LECO | LINCOLN ELECTRIC HOLDINGS IN | buffett | ✅ | 83% | 264 | 28.37 | 10.05 | 35.42 | 1.82 | 1.57 | 102,370 | — |
-| LECO | LINCOLN ELECTRIC HOLDINGS IN | piotroski | ✅ | 78% | 264 | 28.37 | 10.05 | 35.42 | 1.82 | 1.57 | 102,370 | — |
-| WMS | ADVANCED DRAINAGE SYSTEMS, I | buffett | ✅ | 83% | 115 | 21.08 | 4.84 | 22.94 | 2.42 | 1.37 | 195,861 | — |
-| PRIM | Primoris Services Corporatio | piotroski | ✅ | 89% | 75.56 | 15.05 | 2.46 | 16.35 | 1.26 | 1.62 | 321,551 | — |
-| PRIM | Primoris Services Corporatio | lynch | ✅ | 75% | 75.56 | 15.05 | 2.46 | 16.35 | 1.26 | 1.62 | 321,551 | — |
-| KALU | KAISER ALUMINUM CORPORATION | piotroski | ✅ | 78% | 106 | 15.59 | 2.12 | 13.62 | 2.95 | 2.10 | 75,104 | — |
-| KALU | KAISER ALUMINUM CORPORATION | lynch | ✅ | 75% | 106 | 15.59 | 2.12 | 13.62 | 2.95 | 2.10 | 75,104 | — |
-| HOG | HARLEY-DAVIDSON, INC. | graham | ✅ | 100% | 29.24 | 10.52 | 1.13 | 10.79 | 2.10 | — | 870,761 | — |
-| HOG | HARLEY-DAVIDSON, INC. | piotroski | ✅ | 89% | 29.24 | 10.52 | 1.13 | 10.79 | 2.10 | — | 870,761 | — |
-| NYT | THE NEW YORK TIMES COMPANY | piotroski | ✅ | 100% | 79.12 | 37.86 | 6.39 | 16.85 | 1.54 | — | 559,741 | — |
-| SHOE | Shoe Station Group, Inc. | graham | ✅ | 89% | 12.19 | 6.42 | 0.49 | 7.58 | 3.76 | 0.74 | 435,509 | — |
-| WLY | JOHN WILEY & SONS, INC. | piotroski | ✅ | 100% | 46.41 | 11.16 | 2.91 | 26.13 | 0.54 | 2.06 | 97,219 | — |
-| DCI | DONALDSON COMPANY, INC. | buffett | ✅ | 83% | 87.94 | 22.84 | 5.88 | 25.72 | 2.08 | 1.26 | 151,559 | — |
-| LNC | LINCOLN NATIONAL CORPORATION | lynch | ✅ | 75% | 39.60 | 6.79 | 0.68 | 10.79 | — | 37.25 | 719,321 | — |
-| RGA | REINSURANCE GROUP OF AMERICA | piotroski | ✅ | 78% | 250 | 14.15 | 1.24 | 8.78 | — | 10.63 | 99,408 | — |
-| RGA | REINSURANCE GROUP OF AMERICA | lynch | ✅ | 75% | 250 | 14.15 | 1.24 | 8.78 | — | 10.63 | 99,408 | — |
-| SCSC | ScanSource, Inc. | graham | ✅ | 89% | 46.10 | 12.66 | 1.10 | 8.66 | 1.76 | 1.12 | 49,958 | — |
-| SCSC | ScanSource, Inc. | piotroski | ✅ | 78% | 46.10 | 12.66 | 1.10 | 8.66 | 1.76 | 1.12 | 49,958 | — |
-| SCSC | ScanSource, Inc. | lynch | ✅ | 75% | 46.10 | 12.66 | 1.10 | 8.66 | 1.76 | 1.12 | 49,958 | — |
-| LQDT | LIQUIDITY SERVICES, INC | piotroski | ✅ | 89% | 34.47 | 30.24 | 4.51 | 14.98 | 1.75 | 0.67 | 43,523 | — |
-| HLIO | HELIOS TECHNOLOGIES, INC. | piotroski | ✅ | 100% | 46.22 | 31.88 | 1.65 | 5.20 | 2.90 | 0.63 | 190,016 | — |
-| HLIO | HELIOS TECHNOLOGIES, INC. | lynch | ✅ | 75% | 46.22 | 31.88 | 1.65 | 5.20 | 2.90 | 0.63 | 190,016 | — |
-| CENTA | Central Garden & Pet Company | graham | ✅ | 89% | 31.60 | 10.43 | 1.11 | 10.64 | 4.18 | — | 378,593 | — |
-| CENTA | Central Garden & Pet Company | piotroski | ✅ | 89% | 31.60 | 10.43 | 1.11 | 10.64 | 4.18 | — | 378,593 | — |
-| NTCT | NETSCOUT SYSTEMS, INC. | lynch | ✅ | 100% | 39.14 | 30.11 | 1.74 | 5.79 | 1.85 | 0.43 | 205,562 | — |
-| NTCT | NETSCOUT SYSTEMS, INC. | piotroski | ✅ | 78% | 39.14 | 30.11 | 1.74 | 5.79 | 1.85 | 0.43 | 205,562 | — |
-| GWRE | Guidewire Software, Inc. | piotroski | ✅ | 89% | 133 | 81.61 | 9.52 | 11.67 | 1.79 | 1.16 | 341,228 | — |
-| DPZ | Domino’s Pizza, Inc. | piotroski | ✅ | 89% | 379 | 21.55 | — | -15.42 | 1.65 | -1.44 | 312,409 | — |
-| IMAX | IMAX Corporation | piotroski | ✅ | 78% | 50.02 | 79.40 | 8.22 | 10.32 | — | 1.38 | 204,399 | — |
-| APG | APi Group Corporation | piotroski | ✅ | 89% | 46.89 | — | 5.72 | 8.86 | 1.50 | 1.62 | 1M | — |
-| SHAK | SHAKE SHACK INC. | piotroski | ✅ | 89% | 65.42 | 60.02 | 5.21 | 8.70 | 1.76 | 2.56 | 579,280 | — |
-| HII | HUNTINGTON INGALLS INDUSTRIE | piotroski | ✅ | 100% | 322 | 20.93 | 2.50 | 11.93 | 1.13 | 1.51 | 172,932 | — |
-| HGTY | HAGERTY, INC. | piotroski | ▫️ | 67% | 15.70 | — | — | 67.43 | — | 6.09 | 234,004 | — |
-| HGTY | HAGERTY, INC. | greenblatt | ▫️ | 67% | 15.70 | — | — | 67.43 | — | 6.09 | 234,004 | — |
-| HGTY | HAGERTY, INC. | buffett | ▫️ | 50% | 15.70 | — | — | 67.43 | — | 6.09 | 234,004 | — |
-| HGTY | HAGERTY, INC. | lynch | ▫️ | 25% | 15.70 | — | — | 67.43 | — | 6.09 | 234,004 | — |
-| HGTY | HAGERTY, INC. | netnet | ▫️ | 25% | 15.70 | — | — | 67.43 | — | 6.09 | 234,004 | — |
-| HGTY | HAGERTY, INC. | graham | ▫️ | 11% | 15.70 | — | — | 67.43 | — | 6.09 | 234,004 | — |
-| HGTY | HAGERTY, INC. | custom | ▫️ | 0% | 15.70 | — | — | 67.43 | — | 6.09 | 234,004 | — |
-| VRRM | VERRA MOBILITY CORPORATION | graham | ▫️ | 78% | 1.66 | 1.95 | 0.91 | 46.64 | 2.09 | 4.62 | 2M | — |
-| VRRM | VERRA MOBILITY CORPORATION | greenblatt | ▫️ | 67% | 1.66 | 1.95 | 0.91 | 46.64 | 2.09 | 4.62 | 2M | — |
-| VRRM | VERRA MOBILITY CORPORATION | buffett | ▫️ | 50% | 1.66 | 1.95 | 0.91 | 46.64 | 2.09 | 4.62 | 2M | — |
-| VRRM | VERRA MOBILITY CORPORATION | lynch | ▫️ | 25% | 1.66 | 1.95 | 0.91 | 46.64 | 2.09 | 4.62 | 2M | — |
-| VRRM | VERRA MOBILITY CORPORATION | netnet | ▫️ | 25% | 1.66 | 1.95 | 0.91 | 46.64 | 2.09 | 4.62 | 2M | — |
+| CDE | COEUR MINING, INC. | piotroski | ✅ | 78% | 12.45 | 13.11 | 2.31 | 17.68 | 2.47 | — | 9M | — |
+| SM | SM ENERGY CO | piotroski | ✅ | 78% | 29.89 | 5.30 | 0.71 | 13.47 | 0.69 | — | 804,819 | — |
+| ERIE | ERIE INDEMNITY COMPANY | buffett | ✅ | 100% | 254 | — | — | 24.50 | 1.27 | 0.47 | 47,192 | — |
+| SOLV | SOLVENTUM CORPORATION | piotroski | ✅ | 89% | 90.23 | 10.16 | 3.13 | 30.82 | 1.23 | 1.83 | 328,882 | — |
+| BOOT | Boot Barn Holdings, Inc. | piotroski | ✅ | 89% | 127 | 17.23 | 2.95 | 17.13 | 2.65 | 0.86 | 536,296 | — |
+| BOOT | Boot Barn Holdings, Inc. | lynch | ✅ | 75% | 127 | 17.23 | 2.95 | 17.13 | 2.65 | 0.86 | 536,296 | — |
+| SEIC | SEI INVESTMENTS COMPANY | buffett | ✅ | 83% | 101 | 17.89 | 5.23 | 29.22 | 3.29 | — | 463,482 | — |
+| NBR | NABORS INDUSTRIES LTD | piotroski | ✅ | 78% | 79.16 | 4.55 | 1.93 | 48.52 | 1.56 | 5.67 | 55,176 | — |
+| ESNT | ESSENT GROUP LTD. | lynch | ✅ | 75% | 65.43 | 9.48 | 1.14 | 11.99 | — | 0.29 | 210,994 | — |
+| HL | HECLA MINING CO/DE/ | piotroski | ✅ | 89% | 11.69 | 23.86 | 2.96 | 12.41 | 2.72 | 0.37 | 9M | — |
+| PNR | Pentair plc | buffett | ✅ | 83% | 66.57 | 16.81 | 2.85 | 16.90 | 1.61 | 0.78 | 885,026 | — |
+| PNR | Pentair plc | piotroski | ✅ | 78% | 66.57 | 16.81 | 2.85 | 16.90 | 1.61 | 0.78 | 885,026 | — |
+| BANF | BancFirst Corporation | lynch | ✅ | 75% | 98.59 | 13.87 | 1.80 | 12.98 | — | 7.00 | 137,580 | — |
+| MEDP | Medpace Holdings, Inc. | buffett | ✅ | 83% | 651 | 42.60 | 41.87 | 98.27 | 0.74 | 3.30 | 64,566 | — |
+| MEDP | Medpace Holdings, Inc. | piotroski | ✅ | 78% | 651 | 42.60 | 41.87 | 98.27 | 0.74 | 3.30 | 64,566 | — |
+| BFH | BREAD FINANCIAL HOLDINGS, IN | lynch | ✅ | 75% | 87.59 | 8.04 | 1.25 | 15.57 | — | 5.81 | 164,502 | — |
+| EWBC | EAST WEST BANCORP, INC. | lynch | ✅ | 75% | 115 | 12.06 | 1.80 | 14.89 | — | 8.04 | 227,468 | — |
+| DRVN | Driven Brands Holdings Inc. | piotroski | ✅ | 78% | 12.18 | 14.33 | 2.60 | 18.27 | 0.75 | 4.42 | 483,217 | — |
+| GEO | The GEO Group, Inc. | piotroski | ✅ | 78% | 32.92 | 18.09 | 3.05 | 16.89 | 2.01 | — | 1M | — |
+| EHC | Encompass Health Corporation | piotroski | ✅ | 100% | 127 | 22.91 | 5.32 | 23.22 | 1.08 | 1.56 | 227,911 | — |
+| OGE | OGE ENERGY CORP. | piotroski | ✅ | 78% | 50.73 | 21.87 | 2.06 | 9.46 | 0.78 | 1.89 | 552,258 | — |
+| RSI | Rush Street Interactive, Inc | piotroski | ✅ | 78% | 12.96 | 41.81 | 20.78 | 22.62 | 1.93 | 2.41 | 822,430 | — |
+| DGII | DIGI INTERNATIONAL INC. | piotroski | ✅ | 78% | 59.49 | 43.11 | 3.27 | 7.61 | 1.09 | 0.36 | 104,268 | — |
+| DGII | DIGI INTERNATIONAL INC. | lynch | ✅ | 75% | 59.49 | 43.11 | 3.27 | 7.61 | 1.09 | 0.36 | 104,268 | — |
+| R | RYDER SYSTEM INC | piotroski | ✅ | 100% | 276 | 23.11 | 3.78 | 16.35 | 0.89 | 4.37 | 141,687 | — |
+| PFH | PRUDENTIAL FINANCIAL INC | piotroski | ✅ | 78% | 14.41 | 1.44 | 0.16 | 11.02 | — | 22.76 | 13,061 | — |
+| CCK | CROWN HOLDINGS, INC. | piotroski | ✅ | 89% | 122 | 19.14 | 4.71 | 24.61 | 1.03 | — | 454,606 | — |
+| JJSF | J&J SNACK FOODS CORP. | piotroski | ✅ | 78% | 91.44 | 24.19 | 1.90 | 7.84 | 2.29 | — | 55,490 | — |
+| AIOT | POWERFLEET, INC. | piotroski | ✅ | 78% | 1.58 | — | 0.44 | -4.32 | 1.13 | 1.00 | 4M | — |
+| ZUMZ | ZUMIEZ INC | piotroski | ✅ | 89% | 11.27 | 14.45 | 0.60 | 4.13 | 2.01 | 0.99 | 61,153 | — |
+| AVNW | AVIAT NETWORKS, INC. | piotroski | ✅ | 78% | 18.94 | 99.68 | 0.92 | 0.95 | 1.97 | 1.24 | 88,137 | — |
+| CDE | COEUR MINING, INC. | graham | ▫️ | 67% | 12.45 | 13.11 | 2.31 | 17.68 | 2.47 | — | 9M | — |
+| CDE | COEUR MINING, INC. | buffett | ▫️ | 50% | 12.45 | 13.11 | 2.31 | 17.68 | 2.47 | — | 9M | — |
+| CDE | COEUR MINING, INC. | lynch | ▫️ | 50% | 12.45 | 13.11 | 2.31 | 17.68 | 2.47 | — | 9M | — |
+| CDE | COEUR MINING, INC. | greenblatt | ▫️ | 33% | 12.45 | 13.11 | 2.31 | 17.68 | 2.47 | — | 9M | — |
+| CDE | COEUR MINING, INC. | netnet | ▫️ | 25% | 12.45 | 13.11 | 2.31 | 17.68 | 2.47 | — | 9M | — |
+| CDE | COEUR MINING, INC. | custom | ▫️ | 0% | 12.45 | 13.11 | 2.31 | 17.68 | 2.47 | — | 9M | — |
+| SM | SM ENERGY CO | graham | ▫️ | 67% | 29.89 | 5.30 | 0.71 | 13.47 | 0.69 | — | 804,819 | — |
+| SM | SM ENERGY CO | greenblatt | ▫️ | 67% | 29.89 | 5.30 | 0.71 | 13.47 | 0.69 | — | 804,819 | — |
+| SM | SM ENERGY CO | lynch | ▫️ | 25% | 29.89 | 5.30 | 0.71 | 13.47 | 0.69 | — | 804,819 | — |
+| SM | SM ENERGY CO | netnet | ▫️ | 25% | 29.89 | 5.30 | 0.71 | 13.47 | 0.69 | — | 804,819 | — |
+| SM | SM ENERGY CO | buffett | ▫️ | 17% | 29.89 | 5.30 | 0.71 | 13.47 | 0.69 | — | 804,819 | — |
+| SM | SM ENERGY CO | custom | ▫️ | 0% | 29.89 | 5.30 | 0.71 | 13.47 | 0.69 | — | 804,819 | — |
+| ERIE | ERIE INDEMNITY COMPANY | greenblatt | ▫️ | 67% | 254 | — | — | 24.50 | 1.27 | 0.47 | 47,192 | — |
+| ERIE | ERIE INDEMNITY COMPANY | graham | ▫️ | 56% | 254 | — | — | 24.50 | 1.27 | 0.47 | 47,192 | — |
+| ERIE | ERIE INDEMNITY COMPANY | lynch | ▫️ | 50% | 254 | — | — | 24.50 | 1.27 | 0.47 | 47,192 | — |
+| ERIE | ERIE INDEMNITY COMPANY | piotroski | ▫️ | 44% | 254 | — | — | 24.50 | 1.27 | 0.47 | 47,192 | — |
+| ERIE | ERIE INDEMNITY COMPANY | netnet | ▫️ | 25% | 254 | — | — | 24.50 | 1.27 | 0.47 | 47,192 | — |
+| ERIE | ERIE INDEMNITY COMPANY | custom | ▫️ | 0% | 254 | — | — | 24.50 | 1.27 | 0.47 | 47,192 | — |
+| SOLV | SOLVENTUM CORPORATION | greenblatt | ▫️ | 67% | 90.23 | 10.16 | 3.13 | 30.82 | 1.23 | 1.83 | 328,882 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
