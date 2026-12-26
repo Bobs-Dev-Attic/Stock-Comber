@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-GOOGN,Alphabet Inc.,graham,True,9,9,100.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,0.00,—
-GOOGN,Alphabet Inc.,buffett,True,6,6,100.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,0.00,—
-GOOGN,Alphabet Inc.,greenblatt,True,3,3,100.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,0.00,—
-GOOGN,Alphabet Inc.,lynch,True,4,4,100.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,0.00,—
-SON,Sonoco Products Company,piotroski,True,8,9,88.9,45.02,4.47,1.24,27.75,1.05,2.08,90.68,"428,559",—
-SON,Sonoco Products Company,lynch,True,3,4,75.0,45.02,4.47,1.24,27.75,1.05,2.08,90.68,"428,559",—
-SOLV,SOLVENTUM CORPORATION,piotroski,True,8,9,88.9,90.23,10.16,3.13,30.82,1.23,1.83,75.86,"328,882",—
-TREE,"LendingTree, Inc.",greenblatt,True,3,3,100.0,37.14,3.45,1.82,52.76,1.67,1.98,70.33,"98,373",—
-DAKT,"Daktronics, Inc.",piotroski,True,8,9,88.9,14.37,15.61,2.36,15.09,2.31,—,11.23,"122,838",—
-DAKT,"Daktronics, Inc.",lynch,True,3,4,75.0,14.37,15.61,2.36,15.09,2.31,—,11.23,"122,838",—
-FRPT,"FRESHPET, INC.",piotroski,True,8,9,88.9,62.55,23.69,2.90,11.51,5.54,0.47,35.79,"256,496",—
-CSL,CARLISLE COMPANIES INCORPORATED,buffett,True,5,6,83.3,400,23.35,9.62,41.26,3.09,—,127,"133,936",—
-FTDR,"Frontdoor, Inc.",piotroski,True,8,9,88.9,88.98,26.02,27.39,105,1.55,—,15.81,"158,560",—
-FTDR,"Frontdoor, Inc.",buffett,True,5,6,83.3,88.98,26.02,27.39,105,1.55,—,15.81,"158,560",—
-MEDP,"Medpace Holdings, Inc.",buffett,True,5,6,83.3,651,42.60,41.87,98.27,0.74,3.30,73.11,"64,566",—
-MEDP,"Medpace Holdings, Inc.",piotroski,True,7,9,77.8,651,42.60,41.87,98.27,0.74,3.30,73.11,"64,566",—
-LAMR,LAMAR ADVERTISING CO/NEW,buffett,True,5,6,83.3,154,26.65,15.25,57.30,0.58,5.76,36.18,"124,646",—
-LAMR,LAMAR ADVERTISING CO/NEW,piotroski,True,7,9,77.8,154,26.65,15.25,57.30,0.58,5.76,36.18,"124,646",—
-ATLC,Atlanticus Holdings Corporation,greenblatt,True,3,3,100.0,74.12,12.44,2.34,20.08,—,11.47,65.25,"25,790",—
-PCTY,Paylocity Holding Corporation,piotroski,True,8,9,88.9,179,36.42,8.03,22.08,1.09,3.00,49.69,"144,196",—
-FHN,FIRST HORIZON CORP,piotroski,True,7,9,77.8,20.53,10.98,1.19,11.10,—,8.45,26.99,3M,—
-GEO,"The GEO Group, Inc.",piotroski,True,7,9,77.8,32.92,18.09,3.05,16.89,2.01,—,21.01,0.00,—
-INVH,Invitation Homes Inc.,piotroski,True,7,9,77.8,28.29,29.47,1.82,6.17,—,0.96,18.32,0.00,—
-M,"Macy's, Inc.",piotroski,True,8,9,88.9,18.01,7.76,1.02,13.21,1.49,—,30.29,0.00,—
-AM,ANTERO MIDSTREAM CORPORATION,piotroski,True,7,9,77.8,21.71,25.24,5.31,20.95,3.41,1.98,8.90,"761,204",—
-NBIX,"NEUROCRINE BIOSCIENCES, INC.",piotroski,True,7,9,77.8,164,35.21,5.18,14.71,3.39,0.42,57.75,"322,455",—
-TTC,THE TORO COMPANY,piotroski,True,8,9,88.9,91.99,23.00,6.63,28.84,1.42,—,35.33,"345,430",—
-JJSF,J&J SNACK FOODS CORP.,piotroski,True,7,9,77.8,91.44,24.19,1.90,7.84,2.29,—,64.01,"55,490",—
-CHEF,"CHEFS’ WAREHOUSE, INC.",piotroski,True,9,9,100.0,118,70.53,9.02,11.97,2.05,2.36,22.28,0.00,—
-GCO,Genesco Inc,piotroski,True,8,9,88.9,27.66,22.13,0.52,2.34,1.64,1.46,38.74,"147,283",—
-SYM,SYMBOTIC INC.,piotroski,True,7,9,77.8,34.07,162,6.12,3.76,1.30,3.63,5.13,"863,024",—
-PBI,PITNEY BOWES INC,piotroski,True,7,9,77.8,15.19,18.08,—,-18.03,0.71,-4.95,—,"711,757",—
-DBD,"Diebold Nixdorf, Incorporated",piotroski,True,7,9,77.8,51.55,20.30,1.74,8.60,1.30,2.50,41.11,"56,626",—
-APTV,APTIV PLC,piotroski,True,7,9,77.8,37.58,50.11,0.90,1.79,1.74,1.51,26.53,"985,457",—
-DAR,DARLING INGREDIENTS INC.,piotroski,True,7,9,77.8,48.33,124,1.63,1.33,1.50,1.16,16.11,"482,325",—
-TLYS,"TILLY’S, INC.",piotroski,True,7,9,77.8,2.73,—,0.96,-20.50,1.25,2.65,—,"73,607",—
-GOOGN,Alphabet Inc.,piotroski,False,6,9,66.7,43.07,3.98,1.27,31.83,2.01,0.43,90.88,0.00,—
-GOOGN,Alphabet Inc.,netnet,False,2,4,50.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,0.00,—
-GOOGN,Alphabet Inc.,custom,False,0,0,0.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,0.00,—
-SON,Sonoco Products Company,graham,False,6,9,66.7,45.02,4.47,1.24,27.75,1.05,2.08,90.68,"428,559",—
-SON,Sonoco Products Company,buffett,False,4,6,66.7,45.02,4.47,1.24,27.75,1.05,2.08,90.68,"428,559",—
-SON,Sonoco Products Company,greenblatt,False,2,3,66.7,45.02,4.47,1.24,27.75,1.05,2.08,90.68,"428,559",—
-SON,Sonoco Products Company,netnet,False,1,4,25.0,45.02,4.47,1.24,27.75,1.05,2.08,90.68,"428,559",—
-SON,Sonoco Products Company,custom,False,0,0,0.0,45.02,4.47,1.24,27.75,1.05,2.08,90.68,"428,559",—
-IESC,"IES Holdings, Inc.",graham,False,6,9,66.7,178,13.45,5.11,38.07,1.61,0.93,102,"136,095",—
-IESC,"IES Holdings, Inc.",buffett,False,4,6,66.7,178,13.45,5.11,38.07,1.61,0.93,102,"136,095",—
-IESC,"IES Holdings, Inc.",greenblatt,False,2,3,66.7,178,13.45,5.11,38.07,1.61,0.93,102,"136,095",—
-IESC,"IES Holdings, Inc.",piotroski,False,5,9,55.6,178,13.45,5.11,38.07,1.61,0.93,102,"136,095",—
-IESC,"IES Holdings, Inc.",lynch,False,2,4,50.0,178,13.45,5.11,38.07,1.61,0.93,102,"136,095",—
-IESC,"IES Holdings, Inc.",netnet,False,2,4,50.0,178,13.45,5.11,38.07,1.61,0.93,102,"136,095",—
+PALL,abrdn Palladium ETF Trust,greenblatt,True,3,3,100.0,16.86,0.26,0.08,31.09,—,0.00,557,"361,592",—
+PALL,abrdn Palladium ETF Trust,lynch,True,4,4,100.0,16.86,0.26,0.08,31.09,—,0.00,557,"361,592",—
+HLNE,HAMILTON LANE INC,buffett,True,5,6,83.3,76.21,—,—,27.23,—,0.92,—,"214,727",—
+UCFIW,CN Healthy Food Tech Group Corp.,greenblatt,True,3,3,100.0,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
+UCFIW,CN Healthy Food Tech Group Corp.,netnet,True,4,4,100.0,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
+DECK,DECKERS OUTDOOR CORP,greenblatt,True,3,3,100.0,76.37,10.88,4.45,40.97,3.54,—,52.04,2M,—
+DECK,DECKERS OUTDOOR CORP,buffett,True,5,6,83.3,76.37,10.88,4.45,40.97,3.54,—,52.04,2M,—
+DECK,DECKERS OUTDOOR CORP,piotroski,True,7,9,77.8,76.37,10.88,4.45,40.97,3.54,—,52.04,2M,—
+DECK,DECKERS OUTDOOR CORP,lynch,True,3,4,75.0,76.37,10.88,4.45,40.97,3.54,—,52.04,2M,—
+CDE,"COEUR MINING, INC.",piotroski,True,7,9,77.8,12.45,13.11,2.31,17.68,2.47,—,10.73,9M,—
+VEL,"Velocity Financial, Inc.",lynch,True,3,4,75.0,15.10,5.49,0.86,15.62,—,9.97,33.01,"71,738",—
+BOOT,"Boot Barn Holdings, Inc.",piotroski,True,8,9,88.9,127,17.23,2.95,17.13,2.65,0.86,84.23,"536,296",—
+BOOT,"Boot Barn Holdings, Inc.",lynch,True,3,4,75.0,127,17.23,2.95,17.13,2.65,0.86,84.23,"536,296",—
+AWI,"ARMSTRONG WORLD INDUSTRIES, INC.",piotroski,True,9,9,100.0,179,25.33,8.68,34.27,1.46,—,57.37,0.00,—
+BELFB,BEL FUSE INC /NJ,piotroski,True,8,9,88.9,200,—,—,14.46,3.02,0.98,—,0.00,—
+DFH,"DREAM FINDERS HOMES, INC.",lynch,True,3,4,75.0,6.43,3.00,0.46,15.25,—,1.49,26.02,0.00,—
+FCFS,"FIRSTCASH HOLDINGS, INC.",piotroski,True,7,9,77.8,179,24.07,3.49,14.51,4.55,1.33,92.39,"110,152",—
+FCFS,"FIRSTCASH HOLDINGS, INC.",lynch,True,3,4,75.0,179,24.07,3.49,14.51,4.55,1.33,92.39,"110,152",—
+WNC,WABASH NATIONAL CORPORATION,greenblatt,True,3,3,100.0,11.22,2.21,1.28,57.56,1.39,2.18,31.68,0.00,—
+SSB,SOUTHSTATE BANK CORP,lynch,True,3,4,75.0,88.30,11.22,0.99,8.82,—,6.42,126,"257,653",—
+BDC,BELDEN INC.,piotroski,True,8,9,88.9,104,17.58,3.30,18.78,1.93,—,64.66,0.00,—
+AIR,AAR CORP,piotroski,True,7,9,77.8,111,22.92,2.51,11.02,2.84,—,69.66,0.00,—
+AIR,AAR CORP,lynch,True,3,4,75.0,111,22.92,2.51,11.02,2.84,—,69.66,0.00,—
+FIZZ,National Beverage Corp.,buffett,True,5,6,83.3,34.32,17.51,5.06,28.89,4.39,0.34,17.30,"100,443",—
+WLY,"JOHN WILEY & SONS, INC.",piotroski,True,9,9,100.0,46.41,11.16,2.91,26.13,0.54,2.06,38.61,"97,219",—
+TOST,"Toast, Inc.",piotroski,True,7,9,77.8,34.37,61.37,9.82,16.10,2.75,0.48,6.64,2M,—
+RGA,"REINSURANCE GROUP OF AMERICA, INCORPORATED",piotroski,True,7,9,77.8,250,14.15,1.24,8.78,—,10.63,283,"99,408",—
+RGA,"REINSURANCE GROUP OF AMERICA, INCORPORATED",lynch,True,3,4,75.0,250,14.15,1.24,8.78,—,10.63,283,"99,408",—
+BBWI,"BATH & BODY WORKS, INC.",greenblatt,True,3,3,100.0,13.55,4.36,—,-50.66,1.27,—,—,3M,—
+JLL,Jones Lang LaSalle Incorporated,piotroski,True,9,9,100.0,356,21.68,2.29,10.56,1.11,1.36,239,0.00,—
+GBX,GREENBRIER COMPANIES INC,lynch,True,3,4,75.0,33.16,13.32,0.67,5.02,—,—,52.67,"158,077",—
+UFPI,"UFP INDUSTRIES, INC.",graham,True,8,9,88.9,71.84,14.37,1.33,9.63,4.59,0.31,77.88,"178,381",—
+CNMD,CONMED CORPORATION,lynch,True,3,4,75.0,44.11,29.21,1.33,4.55,2.14,1.25,33.57,"110,813",—
+CENTA,Central Garden & Pet Company,graham,True,8,9,88.9,31.60,10.43,1.11,10.64,4.18,—,44.05,"378,593",—
+CENTA,Central Garden & Pet Company,piotroski,True,8,9,88.9,31.60,10.43,1.11,10.64,4.18,—,44.05,"378,593",—
+R,RYDER SYSTEM INC,piotroski,True,9,9,100.0,276,23.11,3.78,16.35,0.89,4.37,140,0.00,—
+PGC,PEAPACK-GLADSTONE FINANCIAL CORPORATION,piotroski,True,7,9,77.8,37.13,17.68,1.00,5.67,—,10.43,41.86,"53,303",—
+RNG,"RingCentral, Inc.",piotroski,True,8,9,88.9,71.42,149,—,-7.38,0.63,-3.18,—,"250,275",—
+GSHD,"GOOSEHEAD INSURANCE, INC.",lynch,True,3,4,75.0,38.20,36.73,—,-29.14,1.60,-6.05,—,0.00,—
+SHAK,SHAKE SHACK INC.,piotroski,True,8,9,88.9,65.42,60.02,5.21,8.70,1.76,2.56,17.55,"579,280",—
+VFC,V. F. CORPORATION,piotroski,True,8,9,88.9,17.83,27.86,3.82,13.78,1.84,4.02,8.20,2M,—
+J,Jacobs Solutions Inc.,piotroski,True,7,9,77.8,148,44.18,5.22,11.41,1.28,—,46.07,0.00,—
+OMCL,"OMNICELL, INC",piotroski,True,7,9,77.8,32.16,804,1.21,0.17,1.43,0.60,4.89,"176,426",—
+PALL,abrdn Palladium ETF Trust,graham,False,5,9,55.6,16.86,0.26,0.08,31.09,—,0.00,557,"361,592",—
+PALL,abrdn Palladium ETF Trust,buffett,False,3,6,50.0,16.86,0.26,0.08,31.09,—,0.00,557,"361,592",—
+PALL,abrdn Palladium ETF Trust,piotroski,False,3,9,33.3,16.86,0.26,0.08,31.09,—,0.00,557,"361,592",—
+PALL,abrdn Palladium ETF Trust,netnet,False,1,4,25.0,16.86,0.26,0.08,31.09,—,0.00,557,"361,592",—
+PALL,abrdn Palladium ETF Trust,custom,False,0,0,0.0,16.86,0.26,0.08,31.09,—,0.00,557,"361,592",—
+HLNE,HAMILTON LANE INC,greenblatt,False,2,3,66.7,76.21,—,—,27.23,—,0.92,—,"214,727",—
+HLNE,HAMILTON LANE INC,piotroski,False,5,9,55.6,76.21,—,—,27.23,—,0.92,—,"214,727",—
