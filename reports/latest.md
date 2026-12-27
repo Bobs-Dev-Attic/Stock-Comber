@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-27 02:18 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-27 08:45 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **30** strategy matches passed.
+Screened **75** companies · **32** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| SAFX | XCF Global, Inc. | greenblatt | ✅ | 100% | 0.12 | 0.24 | 0.47 | 197 | 0.11 | 10.14 | 621,701 | — |
-| CDE | COEUR MINING, INC. | piotroski | ✅ | 78% | 12.45 | 13.11 | 2.31 | 17.68 | 2.47 | — | 9M | — |
-| TMDX | TransMedics Group, Inc. | piotroski | ✅ | 78% | 98.80 | 20.29 | 8.47 | 40.22 | 7.14 | 1.26 | 273,579 | — |
-| NSSC | NAPCO SECURITY TECHNOLOGIES, | buffett | ✅ | 100% | 31.72 | 26.43 | 5.96 | 22.53 | 4.90 | 0.25 | 75,931 | — |
-| NSSC | NAPCO SECURITY TECHNOLOGIES, | lynch | ✅ | 75% | 31.72 | 26.43 | 5.96 | 22.53 | 4.90 | 0.25 | 75,931 | — |
-| QNST | QUINSTREET, INC. | lynch | ✅ | 75% | 20.99 | 14.99 | 3.78 | 25.14 | 1.22 | 1.23 | 218,324 | — |
-| RILY | BRC Group Holdings, Inc. | greenblatt | ✅ | 100% | 2.30 | 0.23 | — | -179 | — | -10.65 | 248,314 | — |
-| RILY | BRC Group Holdings, Inc. | lynch | ✅ | 75% | 2.30 | 0.23 | — | -179 | — | -10.65 | 248,314 | — |
-| CSL | CARLISLE COMPANIES INCORPORA | buffett | ✅ | 83% | 400 | 23.35 | 9.62 | 41.26 | 3.09 | — | 133,936 | — |
-| SBAC | SBA COMMUNICATIONS CORPORATI | piotroski | ✅ | 78% | 193 | 19.65 | — | -21.71 | 0.29 | — | 307,335 | — |
-| WNC | WABASH NATIONAL CORPORATION | greenblatt | ✅ | 100% | 11.22 | 2.21 | 1.28 | 57.56 | 1.39 | 2.18 | 109,336 | — |
-| WMS | ADVANCED DRAINAGE SYSTEMS, I | buffett | ✅ | 83% | 115 | 21.08 | 4.84 | 22.94 | 2.42 | 1.37 | 195,861 | — |
-| BURL | BURLINGTON STORES, INC. | piotroski | ✅ | 78% | 216 | 22.69 | 7.65 | 33.76 | 1.23 | — | 550,792 | — |
-| BDC | BELDEN INC. | piotroski | ✅ | 89% | 104 | 17.58 | 3.30 | 18.78 | 1.93 | — | 141,417 | — |
-| KEX | KIRBY CORPORATION | piotroski | ✅ | 89% | 128 | 20.19 | 2.12 | 10.49 | 1.53 | — | 126,350 | — |
-| UMBF | UMB FINANCIAL CORP | lynch | ✅ | 75% | 116 | 12.46 | 1.11 | 9.13 | — | 8.50 | 304,223 | — |
-| TOST | Toast, Inc. | piotroski | ✅ | 78% | 34.37 | 61.37 | 9.82 | 16.10 | 2.75 | 0.48 | 2M | — |
-| RGA | REINSURANCE GROUP OF AMERICA | piotroski | ✅ | 78% | 250 | 14.15 | 1.24 | 8.78 | — | 10.63 | 99,408 | — |
-| RGA | REINSURANCE GROUP OF AMERICA | lynch | ✅ | 75% | 250 | 14.15 | 1.24 | 8.78 | — | 10.63 | 99,408 | — |
-| BBWI | BATH & BODY WORKS, INC. | greenblatt | ✅ | 100% | 13.55 | 4.36 | — | -50.66 | 1.27 | — | 3M | — |
-| BCO | BRINK’S CO | piotroski | ✅ | 78% | 131 | 27.90 | 20.03 | 71.91 | 1.51 | 24.96 | 195,176 | — |
-| CYH | COMMUNITY HEALTH SYSTEMS, IN | piotroski | ✅ | 89% | 1.37 | 0.36 | — | -36.51 | 1.46 | -10.07 | 525,434 | — |
-| SLGN | SILGAN HOLDINGS INC | piotroski | ✅ | 78% | 38.55 | 14.28 | 1.81 | 12.68 | 1.22 | — | 388,223 | — |
+| NXT | Nextpower Inc. | lynch | ✅ | 75% | 74.97 | 19.52 | 4.90 | 25.10 | 2.45 | 0.74 | 603,049 | — |
+| NBR | NABORS INDUSTRIES LTD | piotroski | ✅ | 78% | 79.16 | 4.55 | 1.93 | 48.52 | 1.56 | 5.67 | 55,176 | — |
+| SNEX | StoneX Group Inc. | lynch | ✅ | 75% | 37.02 | 8.92 | 1.55 | 17.91 | — | 18.79 | 326,588 | — |
+| BMI | BADGER METER, INC. | buffett | ✅ | 83% | 159 | 33.28 | 6.61 | 19.86 | 3.36 | — | 97,953 | — |
+| EAT | BRINKER INTERNATIONAL, INC. | piotroski | ✅ | 100% | 220 | 20.21 | 22.18 | 110 | 0.45 | — | 330,752 | — |
+| EAT | BRINKER INTERNATIONAL, INC. | lynch | ✅ | 75% | 220 | 20.21 | 22.18 | 110 | 0.45 | — | 330,752 | — |
+| IBP | Installed Building Products, | piotroski | ✅ | 89% | 202 | 20.82 | 7.78 | 37.39 | 3.03 | 1.91 | 98,742 | — |
+| IBP | Installed Building Products, | lynch | ✅ | 75% | 202 | 20.82 | 7.78 | 37.39 | 3.03 | 1.91 | 98,742 | — |
+| SNA | Snap-on Inc | buffett | ✅ | 83% | 352 | 18.36 | 3.15 | 17.14 | 4.79 | 0.41 | 108,951 | — |
+| BFAM | BRIGHT HORIZONS FAMILY SOLUT | piotroski | ✅ | 89% | 47.36 | 14.10 | 2.03 | 14.42 | 0.52 | 1.90 | 347,817 | — |
+| BFAM | BRIGHT HORIZONS FAMILY SOLUT | lynch | ✅ | 75% | 47.36 | 14.10 | 2.03 | 14.42 | 0.52 | 1.90 | 347,817 | — |
+| FIZZ | National Beverage Corp. | buffett | ✅ | 83% | 34.32 | 17.51 | 5.06 | 28.89 | 4.39 | 0.34 | 100,443 | — |
+| TRN | TRINITY INDUSTRIES INC | greenblatt | ✅ | 100% | 28.09 | 9.21 | 2.16 | 23.50 | — | 6.76 | 479,568 | — |
+| TRN | TRINITY INDUSTRIES INC | piotroski | ✅ | 78% | 28.09 | 9.21 | 2.16 | 23.50 | — | 6.76 | 479,568 | — |
+| OPY | OPPENHEIMER HOLDINGS INC. | piotroski | ✅ | 78% | 81.68 | 6.26 | 0.95 | 15.08 | — | 2.77 | 13,124 | — |
+| BKU | BankUnited, Inc. | piotroski | ✅ | 89% | 37.70 | 10.68 | 0.92 | 8.79 | — | 10.47 | 479,987 | — |
+| SBH | SALLY BEAUTY HOLDINGS, INC. | piotroski | ✅ | 89% | 17.11 | 8.47 | 1.90 | 22.51 | 2.37 | 2.27 | 541,329 | — |
+| CART | MAPLEBEAR INC. | piotroski | ✅ | 78% | 56.50 | 35.31 | 6.27 | 17.75 | 2.40 | 0.39 | 676,074 | — |
+| ARMK | Aramark | piotroski | ✅ | 100% | 60.92 | 37.60 | 4.68 | 12.42 | 1.00 | — | 614,909 | — |
+| SPOK | SPOK HOLDINGS, INC. | piotroski | ✅ | 78% | 10.90 | 14.53 | 1.57 | 10.85 | 1.18 | 0.41 | 45,611 | — |
+| FIGS | FIGS, Inc. | piotroski | ✅ | 89% | 23.05 | 121 | 9.46 | 7.83 | 4.94 | 0.33 | 2M | — |
+| DSP | Viant Technology Inc. | piotroski | ✅ | 78% | 9.81 | 27.25 | 8.00 | 10.17 | 2.40 | 2.26 | 127,823 | — |
+| CPRI | CAPRI HOLDINGS LIMITED | greenblatt | ✅ | 100% | 13.82 | 12.12 | 20.70 | 171 | 1.21 | 39.38 | 1M | — |
+| CPRI | CAPRI HOLDINGS LIMITED | piotroski | ✅ | 78% | 13.82 | 12.12 | 20.70 | 171 | 1.21 | 39.38 | 1M | — |
+| AMCX | AMC Global Media Inc. | piotroski | ✅ | 78% | 9.59 | 5.78 | 0.55 | 9.11 | 1.67 | 2.98 | 148,010 | — |
+| KOP | KOPPERS HOLDINGS INC. | piotroski | ✅ | 89% | 31.08 | 11.34 | 1.10 | 9.76 | 2.94 | 2.29 | 89,154 | — |
+| LOCO | EL POLLO LOCO HOLDINGS, INC. | piotroski | ✅ | 89% | 15.96 | 17.73 | 1.61 | 9.10 | 0.32 | 1.08 | 62,554 | — |
 | ULS | UL Solutions Inc. | piotroski | ✅ | 78% | 81.12 | 50.70 | 13.05 | 25.75 | 1.32 | 1.29 | 157,829 | — |
-| ZUMZ | ZUMIEZ INC | piotroski | ✅ | 89% | 11.27 | 14.45 | 0.60 | 4.13 | 2.01 | 0.99 | 61,153 | — |
-| DBD | Diebold Nixdorf, Incorporate | piotroski | ✅ | 78% | 51.55 | 20.30 | 1.74 | 8.60 | 1.30 | 2.50 | 56,626 | — |
-| CALX | Calix, Inc | piotroski | ✅ | 78% | 37.78 | 145 | 3.05 | 2.08 | 4.24 | 0.23 | 542,795 | — |
-| SNDR | Schneider National, Inc. | piotroski | ✅ | 78% | 27.80 | 47.12 | 1.62 | 3.43 | 2.13 | 0.60 | 317,889 | — |
-| TRLV | TRULIEVE CANNABIS CORP. | piotroski | ✅ | 89% | 8.04 | — | 1.35 | -10.70 | 4.43 | 1.36 | 2M | — |
-| SHC | SOTERA HEALTH COMPANY | piotroski | ✅ | 78% | 17.98 | 66.59 | 8.50 | 12.86 | 2.46 | 4.38 | 1M | — |
-| SAFX | XCF Global, Inc. | graham | ▫️ | 44% | 0.12 | 0.24 | 0.47 | 197 | 0.11 | 10.14 | 621,701 | — |
-| SAFX | XCF Global, Inc. | buffett | ▫️ | 33% | 0.12 | 0.24 | 0.47 | 197 | 0.11 | 10.14 | 621,701 | — |
-| SAFX | XCF Global, Inc. | lynch | ▫️ | 25% | 0.12 | 0.24 | 0.47 | 197 | 0.11 | 10.14 | 621,701 | — |
-| SAFX | XCF Global, Inc. | netnet | ▫️ | 25% | 0.12 | 0.24 | 0.47 | 197 | 0.11 | 10.14 | 621,701 | — |
-| SAFX | XCF Global, Inc. | piotroski | ▫️ | 11% | 0.12 | 0.24 | 0.47 | 197 | 0.11 | 10.14 | 621,701 | — |
-| SAFX | XCF Global, Inc. | custom | ▫️ | 0% | 0.12 | 0.24 | 0.47 | 197 | 0.11 | 10.14 | 621,701 | — |
-| CDE | COEUR MINING, INC. | graham | ▫️ | 67% | 12.45 | 13.11 | 2.31 | 17.68 | 2.47 | — | 9M | — |
-| CDE | COEUR MINING, INC. | buffett | ▫️ | 50% | 12.45 | 13.11 | 2.31 | 17.68 | 2.47 | — | 9M | — |
-| CDE | COEUR MINING, INC. | lynch | ▫️ | 50% | 12.45 | 13.11 | 2.31 | 17.68 | 2.47 | — | 9M | — |
-| CDE | COEUR MINING, INC. | greenblatt | ▫️ | 33% | 12.45 | 13.11 | 2.31 | 17.68 | 2.47 | — | 9M | — |
-| CDE | COEUR MINING, INC. | netnet | ▫️ | 25% | 12.45 | 13.11 | 2.31 | 17.68 | 2.47 | — | 9M | — |
-| CDE | COEUR MINING, INC. | custom | ▫️ | 0% | 12.45 | 13.11 | 2.31 | 17.68 | 2.47 | — | 9M | — |
-| JCAP | Jefferson Capital, Inc. / DE | greenblatt | ▫️ | 67% | 19.11 | 3.39 | 1.20 | 39.48 | — | 3.38 | 69,783 | — |
-| JCAP | Jefferson Capital, Inc. / DE | graham | ▫️ | 44% | 19.11 | 3.39 | 1.20 | 39.48 | — | 3.38 | 69,783 | — |
-| JCAP | Jefferson Capital, Inc. / DE | buffett | ▫️ | 33% | 19.11 | 3.39 | 1.20 | 39.48 | — | 3.38 | 69,783 | — |
-| JCAP | Jefferson Capital, Inc. / DE | piotroski | ▫️ | 33% | 19.11 | 3.39 | 1.20 | 39.48 | — | 3.38 | 69,783 | — |
-| JCAP | Jefferson Capital, Inc. / DE | lynch | ▫️ | 25% | 19.11 | 3.39 | 1.20 | 39.48 | — | 3.38 | 69,783 | — |
-| JCAP | Jefferson Capital, Inc. / DE | netnet | ▫️ | 25% | 19.11 | 3.39 | 1.20 | 39.48 | — | 3.38 | 69,783 | — |
-| JCAP | Jefferson Capital, Inc. / DE | custom | ▫️ | 0% | 19.11 | 3.39 | 1.20 | 39.48 | — | 3.38 | 69,783 | — |
-| ARLP | ALLIANCE RESOURCE PARTNERS L | piotroski | ▫️ | 44% | 22.80 | — | — | — | 2.10 | — | 79,966 | — |
+| WGO | WINNEBAGO INDUSTRIES INC | piotroski | ✅ | 78% | 23.29 | 19.25 | 0.53 | 2.79 | 2.17 | 0.70 | 640,214 | — |
+| NVST | Envista Holdings Corp | piotroski | ✅ | 89% | 23.57 | 84.18 | 1.28 | 1.51 | 2.38 | — | 595,849 | — |
+| ADNT | Adient plc | piotroski | ✅ | 78% | 15.01 | — | 0.71 | -1.04 | 1.09 | — | 349,080 | — |
+| TLYS | TILLY’S, INC. | piotroski | ✅ | 78% | 2.73 | — | 0.96 | -20.50 | 1.25 | 2.65 | 73,607 | — |
+| NXT | Nextpower Inc. | buffett | ▫️ | 67% | 74.97 | 19.52 | 4.90 | 25.10 | 2.45 | 0.74 | 603,049 | — |
+| NXT | Nextpower Inc. | greenblatt | ▫️ | 67% | 74.97 | 19.52 | 4.90 | 25.10 | 2.45 | 0.74 | 603,049 | — |
+| NXT | Nextpower Inc. | graham | ▫️ | 56% | 74.97 | 19.52 | 4.90 | 25.10 | 2.45 | 0.74 | 603,049 | — |
+| NXT | Nextpower Inc. | netnet | ▫️ | 50% | 74.97 | 19.52 | 4.90 | 25.10 | 2.45 | 0.74 | 603,049 | — |
+| NXT | Nextpower Inc. | piotroski | ▫️ | 44% | 74.97 | 19.52 | 4.90 | 25.10 | 2.45 | 0.74 | 603,049 | — |
+| NXT | Nextpower Inc. | custom | ▫️ | 0% | 74.97 | 19.52 | 4.90 | 25.10 | 2.45 | 0.74 | 603,049 | — |
+| NBR | NABORS INDUSTRIES LTD | greenblatt | ▫️ | 67% | 79.16 | 4.55 | 1.93 | 48.52 | 1.56 | 5.67 | 55,176 | — |
+| NBR | NABORS INDUSTRIES LTD | graham | ▫️ | 44% | 79.16 | 4.55 | 1.93 | 48.52 | 1.56 | 5.67 | 55,176 | — |
+| NBR | NABORS INDUSTRIES LTD | lynch | ▫️ | 25% | 79.16 | 4.55 | 1.93 | 48.52 | 1.56 | 5.67 | 55,176 | — |
+| NBR | NABORS INDUSTRIES LTD | netnet | ▫️ | 25% | 79.16 | 4.55 | 1.93 | 48.52 | 1.56 | 5.67 | 55,176 | — |
+| NBR | NABORS INDUSTRIES LTD | buffett | ▫️ | 17% | 79.16 | 4.55 | 1.93 | 48.52 | 1.56 | 5.67 | 55,176 | — |
+| NBR | NABORS INDUSTRIES LTD | custom | ▫️ | 0% | 79.16 | 4.55 | 1.93 | 48.52 | 1.56 | 5.67 | 55,176 | — |
+| SNEX | StoneX Group Inc. | graham | ▫️ | 67% | 37.02 | 8.92 | 1.55 | 17.91 | — | 18.79 | 326,588 | — |
+| SNEX | StoneX Group Inc. | greenblatt | ▫️ | 67% | 37.02 | 8.92 | 1.55 | 17.91 | — | 18.79 | 326,588 | — |
+| SNEX | StoneX Group Inc. | piotroski | ▫️ | 56% | 37.02 | 8.92 | 1.55 | 17.91 | — | 18.79 | 326,588 | — |
+| SNEX | StoneX Group Inc. | buffett | ▫️ | 50% | 37.02 | 8.92 | 1.55 | 17.91 | — | 18.79 | 326,588 | — |
+| SNEX | StoneX Group Inc. | netnet | ▫️ | 25% | 37.02 | 8.92 | 1.55 | 17.91 | — | 18.79 | 326,588 | — |
+| SNEX | StoneX Group Inc. | custom | ▫️ | 0% | 37.02 | 8.92 | 1.55 | 17.91 | — | 18.79 | 326,588 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
