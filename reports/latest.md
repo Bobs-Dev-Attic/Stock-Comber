@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-27 20:14 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-27 23:40 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **34** strategy matches passed.
+Screened **75** companies · **38** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| DECK | DECKERS OUTDOOR CORP | greenblatt | ✅ | 100% | 76.37 | 10.88 | 4.45 | 40.97 | 3.54 | — | 2M | — |
-| DECK | DECKERS OUTDOOR CORP | buffett | ✅ | 83% | 76.37 | 10.88 | 4.45 | 40.97 | 3.54 | — | 2M | — |
-| DECK | DECKERS OUTDOOR CORP | piotroski | ✅ | 78% | 76.37 | 10.88 | 4.45 | 40.97 | 3.54 | — | 2M | — |
-| DECK | DECKERS OUTDOOR CORP | lynch | ✅ | 75% | 76.37 | 10.88 | 4.45 | 40.97 | 3.54 | — | 2M | — |
-| SD | SANDRIDGE ENERGY, INC. | piotroski | ✅ | 89% | 11.23 | 5.91 | 0.81 | 13.74 | 2.17 | 0.26 | 114,541 | — |
-| AROC | Archrock, Inc. | piotroski | ✅ | 89% | 28.29 | 15.46 | 3.31 | 21.61 | 1.54 | 1.92 | 425,903 | — |
-| OFG | OFG Bancorp | lynch | ✅ | 75% | 43.31 | 9.46 | 1.39 | 14.76 | — | 7.97 | 179,911 | — |
-| IT | Gartner, Inc. | lynch | ✅ | 75% | 175 | 18.16 | 41.42 | 228 | 1.00 | 24.27 | 171,307 | — |
-| IOSP | INNOSPEC INC. | lynch | ✅ | 100% | 75.88 | 16.25 | 1.43 | 8.79 | 2.79 | 0.38 | 38,627 | — |
-| IOSP | INNOSPEC INC. | piotroski | ✅ | 89% | 75.88 | 16.25 | 1.43 | 8.79 | 2.79 | 0.38 | 38,627 | — |
-| SKY | Champion Homes, Inc. | piotroski | ✅ | 89% | 93.20 | 25.46 | 3.35 | 13.15 | 2.48 | — | 132,257 | — |
-| DY | DYCOM INDUSTRIES, INC. | lynch | ✅ | 75% | 180 | 18.79 | 2.84 | 15.12 | 2.74 | 2.22 | 179,454 | — |
-| NHC | NATIONAL HEALTHCARE CORP | piotroski | ✅ | 100% | 186 | 24.24 | 2.72 | 11.23 | 1.82 | 0.42 | 49,626 | — |
-| NHC | NATIONAL HEALTHCARE CORP | lynch | ✅ | 75% | 186 | 24.24 | 2.72 | 11.23 | 1.82 | 0.42 | 49,626 | — |
-| TILE | INTERFACE INC | piotroski | ✅ | 89% | 28.62 | 14.60 | 2.64 | 18.12 | 2.34 | 0.88 | 128,431 | — |
-| KBR | KBR, Inc. | piotroski | ✅ | 89% | 36.33 | 11.32 | 3.12 | 27.61 | 1.22 | 3.37 | 845,588 | — |
-| FIZZ | National Beverage Corp. | buffett | ✅ | 83% | 34.32 | 17.51 | 5.06 | 28.89 | 4.39 | 0.34 | 100,443 | — |
-| AGCO | AGCO CORP /DE | piotroski | ✅ | 89% | 100 | 10.27 | 1.75 | 17.00 | 1.39 | 1.72 | 239,954 | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | greenblatt | ✅ | 100% | 25.34 | 8.31 | 2.00 | 24.09 | 2.39 | 0.33 | 212,202 | — |
+| UCFIW | CN Healthy Food Tech Group C | greenblatt | ✅ | 100% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | netnet | ✅ | 100% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| USLM | UNITED STATES LIME & MINERAL | lynch | ✅ | 100% | 103 | 21.96 | 4.67 | 21.29 | 19.27 | 0.08 | 69,263 | — |
+| USLM | UNITED STATES LIME & MINERAL | buffett | ✅ | 83% | 103 | 21.96 | 4.67 | 21.29 | 19.27 | 0.08 | 69,263 | — |
+| PPC | PILGRIM’S PRIDE CORPORATION | piotroski | ✅ | 78% | 30.09 | 6.63 | 1.95 | 29.41 | 1.47 | 1.81 | 199,204 | — |
+| HNRG | HALLADOR ENERGY CO | greenblatt | ✅ | 100% | 10.04 | 10.46 | 2.73 | 26.20 | 0.81 | 1.55 | 273,792 | — |
+| HNRG | HALLADOR ENERGY CO | piotroski | ✅ | 89% | 10.04 | 10.46 | 2.73 | 26.20 | 0.81 | 1.55 | 273,792 | — |
+| PRI | Primerica, Inc. | greenblatt | ✅ | 100% | 262 | 11.43 | 3.50 | 30.71 | — | 5.14 | 46,100 | — |
+| PRI | Primerica, Inc. | piotroski | ✅ | 89% | 262 | 11.43 | 3.50 | 30.71 | — | 5.14 | 46,100 | — |
+| AX | AXOS FINANCIAL, INC. | lynch | ✅ | 75% | 80.82 | 9.53 | 1.45 | 15.49 | — | 8.46 | 169,921 | — |
+| URBN | Urban Outfitters, Inc. | piotroski | ✅ | 100% | 67.35 | 13.31 | 2.20 | 16.51 | 1.51 | 0.78 | 1M | — |
+| NBR | NABORS INDUSTRIES LTD | piotroski | ✅ | 78% | 79.16 | 4.55 | 1.93 | 48.52 | 1.56 | 5.67 | 55,176 | — |
+| URBN | Urban Outfitters, Inc. | lynch | ✅ | 75% | 67.35 | 13.31 | 2.20 | 16.51 | 1.51 | 0.78 | 1M | — |
+| ANNAW | AleAnna, Inc. | piotroski | ✅ | 78% | 0.24 | 6.00 | 0.17 | 4.91 | 1.93 | 0.73 | 7,762 | — |
+| FICO | Fair Isaac Corp | piotroski | ✅ | 89% | 635 | 17.49 | — | -21.56 | 0.99 | -1.54 | 167,661 | — |
+| FICO | Fair Isaac Corp | lynch | ✅ | 75% | 635 | 17.49 | — | -21.56 | 0.99 | -1.54 | 167,661 | — |
+| SBAC | SBA COMMUNICATIONS CORPORATI | piotroski | ✅ | 78% | 193 | 19.65 | — | -21.71 | 0.29 | — | 307,335 | — |
+| PLNT | PLANET FITNESS, INC. | piotroski | ✅ | 78% | 55.18 | — | — | -45.38 | 2.11 | — | 348,341 | — |
+| GL | GLOBE LIFE INC. | piotroski | ✅ | 78% | 143 | 10.15 | 1.97 | 19.44 | — | 4.16 | 319,901 | — |
+| FTDR | Frontdoor, Inc. | piotroski | ✅ | 89% | 88.98 | 26.02 | 27.39 | 105 | 1.55 | — | 158,560 | — |
+| FTDR | Frontdoor, Inc. | buffett | ✅ | 83% | 88.98 | 26.02 | 27.39 | 105 | 1.55 | — | 158,560 | — |
 | RGA | REINSURANCE GROUP OF AMERICA | piotroski | ✅ | 78% | 250 | 14.15 | 1.24 | 8.78 | — | 10.63 | 99,408 | — |
 | RGA | REINSURANCE GROUP OF AMERICA | lynch | ✅ | 75% | 250 | 14.15 | 1.24 | 8.78 | — | 10.63 | 99,408 | — |
-| HLIO | HELIOS TECHNOLOGIES, INC. | piotroski | ✅ | 100% | 46.22 | 31.88 | 1.65 | 5.20 | 2.90 | 0.63 | 190,016 | — |
-| HLIO | HELIOS TECHNOLOGIES, INC. | lynch | ✅ | 75% | 46.22 | 31.88 | 1.65 | 5.20 | 2.90 | 0.63 | 190,016 | — |
-| DLB | DOLBY LABORATORIES, INC. | piotroski | ✅ | 89% | 50.71 | 18.78 | 1.86 | 9.90 | 3.18 | 0.21 | 284,388 | — |
-| FAF | FIRST AMERICAN FINANCIAL COR | piotroski | ✅ | 89% | 59.95 | 9.99 | 1.13 | 11.31 | — | 1.95 | 452,338 | — |
+| LCII | LCI INDUSTRIES | piotroski | ✅ | 89% | 97.32 | 12.86 | 1.78 | 13.83 | 2.85 | 1.33 | 40,707 | — |
+| CURB | Curbline Properties Corp. | piotroski | ✅ | 78% | 29.74 | 80.38 | 1.64 | 2.09 | — | 0.29 | 520,064 | — |
+| CURB | Curbline Properties Corp. | lynch | ✅ | 75% | 29.74 | 80.38 | 1.64 | 2.09 | — | 0.29 | 520,064 | — |
+| SPOK | SPOK HOLDINGS, INC. | piotroski | ✅ | 78% | 10.90 | 14.53 | 1.57 | 10.85 | 1.18 | 0.41 | 45,611 | — |
+| ZWS | ZURN ELKAY WATER SOLUTIONS C | piotroski | ✅ | 100% | 46.28 | 40.24 | 4.94 | 12.35 | 3.13 | 0.67 | 451,088 | — |
 | PGC | PEAPACK-GLADSTONE FINANCIAL  | piotroski | ✅ | 78% | 37.13 | 17.68 | 1.00 | 5.67 | — | 10.43 | 53,303 | — |
 | CCK | CROWN HOLDINGS, INC. | piotroski | ✅ | 89% | 122 | 19.14 | 4.71 | 24.61 | 1.03 | — | 454,606 | — |
-| MLKN | MillerKnoll, Inc. | piotroski | ✅ | 100% | 13.71 | 10.39 | 0.71 | 6.82 | 1.58 | 1.93 | 407,004 | — |
-| FUL | FULLER H B CO | piotroski | ✅ | 78% | 46.15 | 16.78 | 1.28 | 7.59 | 1.70 | 1.59 | 217,646 | — |
-| MOS | MOSAIC CO | piotroski | ✅ | 89% | 22.42 | 13.19 | 0.59 | 4.47 | 1.32 | — | 2M | — |
-| WRBY | Warby Parker Inc. | piotroski | ✅ | 78% | 19.24 | 1,924 | 6.55 | 0.45 | 2.35 | 0.96 | 2M | — |
-| SENS | Senseonics Holdings, Inc. | piotroski | ✅ | 78% | 11.32 | — | 7.74 | -113 | 4.83 | 1.07 | 445,838 | — |
-| EYE | National Vision Holdings, In | piotroski | ✅ | 89% | 18.76 | 50.70 | 1.74 | 3.40 | 0.55 | — | 548,308 | — |
-| TLYS | TILLY’S, INC. | piotroski | ✅ | 78% | 2.73 | — | 0.96 | -20.50 | 1.25 | 2.65 | 73,607 | — |
-| MNRO | MONRO, INC. | piotroski | ✅ | 78% | 7.46 | 248 | 0.38 | 0.37 | 0.46 | 1.65 | 604,407 | — |
-| DECK | DECKERS OUTDOOR CORP | graham | ▫️ | 78% | 76.37 | 10.88 | 4.45 | 40.97 | 3.54 | — | 2M | — |
-| DECK | DECKERS OUTDOOR CORP | netnet | ▫️ | 25% | 76.37 | 10.88 | 4.45 | 40.97 | 3.54 | — | 2M | — |
-| DECK | DECKERS OUTDOOR CORP | custom | ▫️ | 0% | 76.37 | 10.88 | 4.45 | 40.97 | 3.54 | — | 2M | — |
-| SD | SANDRIDGE ENERGY, INC. | graham | ▫️ | 78% | 11.23 | 5.91 | 0.81 | 13.74 | 2.17 | 0.26 | 114,541 | — |
-| SD | SANDRIDGE ENERGY, INC. | greenblatt | ▫️ | 67% | 11.23 | 5.91 | 0.81 | 13.74 | 2.17 | 0.26 | 114,541 | — |
-| SD | SANDRIDGE ENERGY, INC. | buffett | ▫️ | 50% | 11.23 | 5.91 | 0.81 | 13.74 | 2.17 | 0.26 | 114,541 | — |
-| SD | SANDRIDGE ENERGY, INC. | lynch | ▫️ | 50% | 11.23 | 5.91 | 0.81 | 13.74 | 2.17 | 0.26 | 114,541 | — |
-| SD | SANDRIDGE ENERGY, INC. | netnet | ▫️ | 50% | 11.23 | 5.91 | 0.81 | 13.74 | 2.17 | 0.26 | 114,541 | — |
-| SD | SANDRIDGE ENERGY, INC. | custom | ▫️ | 0% | 11.23 | 5.91 | 0.81 | 13.74 | 2.17 | 0.26 | 114,541 | — |
-| AROC | Archrock, Inc. | buffett | ▫️ | 50% | 28.29 | 15.46 | 3.31 | 21.61 | 1.54 | 1.92 | 425,903 | — |
-| AROC | Archrock, Inc. | graham | ▫️ | 33% | 28.29 | 15.46 | 3.31 | 21.61 | 1.54 | 1.92 | 425,903 | — |
-| AROC | Archrock, Inc. | greenblatt | ▫️ | 33% | 28.29 | 15.46 | 3.31 | 21.61 | 1.54 | 1.92 | 425,903 | — |
-| AROC | Archrock, Inc. | lynch | ▫️ | 25% | 28.29 | 15.46 | 3.31 | 21.61 | 1.54 | 1.92 | 425,903 | — |
-| AROC | Archrock, Inc. | netnet | ▫️ | 25% | 28.29 | 15.46 | 3.31 | 21.61 | 1.54 | 1.92 | 425,903 | — |
-| AROC | Archrock, Inc. | custom | ▫️ | 0% | 28.29 | 15.46 | 3.31 | 21.61 | 1.54 | 1.92 | 425,903 | — |
-| OFG | OFG Bancorp | graham | ▫️ | 67% | 43.31 | 9.46 | 1.39 | 14.76 | — | 7.97 | 179,911 | — |
+| LW | LAMB WESTON HOLDINGS, INC. | piotroski | ✅ | 78% | 50.11 | 24.09 | 3.82 | 15.89 | 1.42 | — | 529,804 | — |
+| RRX | REGAL REXNORD CORP | piotroski | ✅ | 78% | 172 | 40.99 | 1.68 | 4.08 | 2.15 | — | 321,988 | — |
+| MYE | Myers Industries, Inc. | piotroski | ✅ | 78% | 28.07 | 30.18 | 3.58 | 11.87 | 1.67 | 1.89 | 114,056 | — |
+| THO | THOR Industries, Inc. | piotroski | ✅ | 78% | 67.65 | 20.01 | 0.83 | 4.17 | 1.77 | — | 384,177 | — |
+| ADT | ADT Inc. | piotroski | ✅ | 89% | 10.00 | — | — | 15.77 | 0.93 | 3.19 | 2M | — |
+| NVST | Envista Holdings Corp | piotroski | ✅ | 89% | 23.57 | 84.18 | 1.28 | 1.51 | 2.38 | — | 595,849 | — |
+| TRLV | TRULIEVE CANNABIS CORP. | piotroski | ✅ | 89% | 8.04 | — | 1.35 | -10.70 | 4.43 | 1.36 | 2M | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | buffett | ▫️ | 67% | 25.34 | 8.31 | 2.00 | 24.09 | 2.39 | 0.33 | 212,202 | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | piotroski | ▫️ | 67% | 25.34 | 8.31 | 2.00 | 24.09 | 2.39 | 0.33 | 212,202 | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | graham | ▫️ | 56% | 25.34 | 8.31 | 2.00 | 24.09 | 2.39 | 0.33 | 212,202 | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | lynch | ▫️ | 50% | 25.34 | 8.31 | 2.00 | 24.09 | 2.39 | 0.33 | 212,202 | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | netnet | ▫️ | 50% | 25.34 | 8.31 | 2.00 | 24.09 | 2.39 | 0.33 | 212,202 | — |
+| AMSC | AMERICAN SUPERCONDUCTOR CORP | custom | ▫️ | 0% | 25.34 | 8.31 | 2.00 | 24.09 | 2.39 | 0.33 | 212,202 | — |
+| UCFIW | CN Healthy Food Tech Group C | graham | ▫️ | 56% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | piotroski | ▫️ | 44% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | buffett | ▫️ | 33% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | lynch | ▫️ | 25% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | custom | ▫️ | 0% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| USLM | UNITED STATES LIME & MINERAL | piotroski | ▫️ | 67% | 103 | 21.96 | 4.67 | 21.29 | 19.27 | 0.08 | 69,263 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
