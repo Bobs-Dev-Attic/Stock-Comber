@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,greenblatt,True,3,3,100.0,25.34,8.31,2.00,24.09,2.39,0.33,29.47,"212,202",—
-UCFIW,CN Healthy Food Tech Group Corp.,greenblatt,True,3,3,100.0,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-UCFIW,CN Healthy Food Tech Group Corp.,netnet,True,4,4,100.0,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-USLM,UNITED STATES LIME & MINERALS INC,lynch,True,4,4,100.0,103,21.96,4.67,21.29,19.27,0.08,48.03,"69,263",—
-USLM,UNITED STATES LIME & MINERALS INC,buffett,True,5,6,83.3,103,21.96,4.67,21.29,19.27,0.08,48.03,"69,263",—
-PPC,PILGRIM’S PRIDE CORPORATION,piotroski,True,7,9,77.8,30.09,6.63,1.95,29.41,1.47,1.81,39.71,"199,204",—
-HNRG,HALLADOR ENERGY CO,greenblatt,True,3,3,100.0,10.04,10.46,2.73,26.20,0.81,1.55,8.92,"273,792",—
-HNRG,HALLADOR ENERGY CO,piotroski,True,8,9,88.9,10.04,10.46,2.73,26.20,0.81,1.55,8.92,"273,792",—
-PRI,"Primerica, Inc.",greenblatt,True,3,3,100.0,262,11.43,3.50,30.71,—,5.14,196,"46,100",—
-PRI,"Primerica, Inc.",piotroski,True,8,9,88.9,262,11.43,3.50,30.71,—,5.14,196,"46,100",—
-AX,"AXOS FINANCIAL, INC.",lynch,True,3,4,75.0,80.82,9.53,1.45,15.49,—,8.46,103,"169,921",—
-URBN,"Urban Outfitters, Inc.",piotroski,True,9,9,100.0,67.35,13.31,2.20,16.51,1.51,0.78,59.09,1M,—
-NBR,NABORS INDUSTRIES LTD,piotroski,True,7,9,77.8,79.16,4.55,1.93,48.52,1.56,5.67,127,"55,176",—
-URBN,"Urban Outfitters, Inc.",lynch,True,3,4,75.0,67.35,13.31,2.20,16.51,1.51,0.78,59.09,1M,—
-ANNAW,"AleAnna, Inc.",piotroski,True,7,9,77.8,0.24,6.00,0.17,4.91,1.93,0.73,1.14,"7,762",—
-FICO,Fair Isaac Corp,piotroski,True,8,9,88.9,635,17.49,—,-21.56,0.99,-1.54,—,"167,661",—
-FICO,Fair Isaac Corp,lynch,True,3,4,75.0,635,17.49,—,-21.56,0.99,-1.54,—,"167,661",—
-SBAC,SBA COMMUNICATIONS CORPORATION,piotroski,True,7,9,77.8,193,19.65,—,-21.71,0.29,—,—,"307,335",—
-PLNT,"PLANET FITNESS, INC.",piotroski,True,7,9,77.8,55.18,—,—,-45.38,2.11,—,—,"348,341",—
-GL,GLOBE LIFE INC.,piotroski,True,7,9,77.8,143,10.15,1.97,19.44,—,4.16,151,"319,901",—
-FTDR,"Frontdoor, Inc.",piotroski,True,8,9,88.9,88.98,26.02,27.39,105,1.55,—,15.81,"158,560",—
-FTDR,"Frontdoor, Inc.",buffett,True,5,6,83.3,88.98,26.02,27.39,105,1.55,—,15.81,"158,560",—
-RGA,"REINSURANCE GROUP OF AMERICA, INCORPORATED",piotroski,True,7,9,77.8,250,14.15,1.24,8.78,—,10.63,283,"99,408",—
-RGA,"REINSURANCE GROUP OF AMERICA, INCORPORATED",lynch,True,3,4,75.0,250,14.15,1.24,8.78,—,10.63,283,"99,408",—
-LCII,LCI INDUSTRIES,piotroski,True,8,9,88.9,97.32,12.86,1.78,13.83,2.85,1.33,96.57,"40,707",—
-CURB,Curbline Properties Corp.,piotroski,True,7,9,77.8,29.74,80.38,1.64,2.09,—,0.29,12.29,"520,064",—
-CURB,Curbline Properties Corp.,lynch,True,3,4,75.0,29.74,80.38,1.64,2.09,—,0.29,12.29,"520,064",—
-SPOK,"SPOK HOLDINGS, INC.",piotroski,True,7,9,77.8,10.90,14.53,1.57,10.85,1.18,0.41,10.83,"45,611",—
-ZWS,ZURN ELKAY WATER SOLUTIONS CORPORATION,piotroski,True,9,9,100.0,46.28,40.24,4.94,12.35,3.13,0.67,15.56,"451,088",—
-PGC,PEAPACK-GLADSTONE FINANCIAL CORPORATION,piotroski,True,7,9,77.8,37.13,17.68,1.00,5.67,—,10.43,41.86,"53,303",—
-CCK,"CROWN HOLDINGS, INC.",piotroski,True,8,9,88.9,122,19.14,4.71,24.61,1.03,—,60.99,"454,606",—
-LW,"LAMB WESTON HOLDINGS, INC.",piotroski,True,7,9,77.8,50.11,24.09,3.82,15.89,1.42,—,24.78,"529,804",—
-RRX,REGAL REXNORD CORP,piotroski,True,7,9,77.8,172,40.99,1.68,4.08,2.15,—,98.55,"321,988",—
-MYE,"Myers Industries, Inc.",piotroski,True,7,9,77.8,28.07,30.18,3.58,11.87,1.67,1.89,12.80,"114,056",—
-THO,"THOR Industries, Inc.",piotroski,True,7,9,77.8,67.65,20.01,0.83,4.17,1.77,—,78.52,"384,177",—
-ADT,ADT Inc.,piotroski,True,8,9,88.9,10.00,—,—,15.77,0.93,3.19,—,2M,—
-NVST,Envista Holdings Corp,piotroski,True,8,9,88.9,23.57,84.18,1.28,1.51,2.38,—,10.75,"595,849",—
-TRLV,TRULIEVE CANNABIS CORP.,piotroski,True,8,9,88.9,8.04,—,1.35,-10.70,4.43,1.36,—,2M,—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,buffett,False,4,6,66.7,25.34,8.31,2.00,24.09,2.39,0.33,29.47,"212,202",—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,piotroski,False,6,9,66.7,25.34,8.31,2.00,24.09,2.39,0.33,29.47,"212,202",—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,graham,False,5,9,55.6,25.34,8.31,2.00,24.09,2.39,0.33,29.47,"212,202",—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,lynch,False,2,4,50.0,25.34,8.31,2.00,24.09,2.39,0.33,29.47,"212,202",—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,netnet,False,2,4,50.0,25.34,8.31,2.00,24.09,2.39,0.33,29.47,"212,202",—
-AMSC,AMERICAN SUPERCONDUCTOR CORP /DE/,custom,False,0,0,0.0,25.34,8.31,2.00,24.09,2.39,0.33,29.47,"212,202",—
-UCFIW,CN Healthy Food Tech Group Corp.,graham,False,5,9,55.6,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-UCFIW,CN Healthy Food Tech Group Corp.,piotroski,False,4,9,44.4,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-UCFIW,CN Healthy Food Tech Group Corp.,buffett,False,2,6,33.3,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-UCFIW,CN Healthy Food Tech Group Corp.,lynch,False,1,4,25.0,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-UCFIW,CN Healthy Food Tech Group Corp.,custom,False,0,0,0.0,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-USLM,UNITED STATES LIME & MINERALS INC,piotroski,False,6,9,66.7,103,21.96,4.67,21.29,19.27,0.08,48.03,"69,263",—
+GOOGN,Alphabet Inc.,graham,True,9,9,100.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,"219,648",—
+GOOGN,Alphabet Inc.,buffett,True,6,6,100.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,"219,648",—
+GOOGN,Alphabet Inc.,greenblatt,True,3,3,100.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,"219,648",—
+GOOGN,Alphabet Inc.,lynch,True,4,4,100.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,"219,648",—
+WHD,"Cactus, Inc.",lynch,True,3,4,75.0,57.51,—,—,13.54,5.81,0.36,—,"157,767",—
+ERIE,ERIE INDEMNITY COMPANY,buffett,True,6,6,100.0,254,—,—,24.50,1.27,0.47,—,"47,192",—
+DAKT,"Daktronics, Inc.",piotroski,True,8,9,88.9,14.37,15.61,2.36,15.09,2.31,—,11.23,"122,838",—
+DAKT,"Daktronics, Inc.",lynch,True,3,4,75.0,14.37,15.61,2.36,15.09,2.31,—,11.23,"122,838",—
+AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",piotroski,True,7,9,77.8,294,26.86,5.98,22.27,2.58,0.62,110,"70,671",—
+AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",lynch,True,3,4,75.0,294,26.86,5.98,22.27,2.58,0.62,110,"70,671",—
+KFY,KORN FERRY,piotroski,True,9,9,100.0,68.86,13.19,1.83,14.06,1.94,1.06,66.42,"217,978",—
+KFY,KORN FERRY,lynch,True,3,4,75.0,68.86,13.19,1.83,14.06,1.94,1.06,66.42,"217,978",—
+IT,"Gartner, Inc.",lynch,True,3,4,75.0,175,18.16,41.42,228,1.00,24.27,30.31,"171,307",—
+CSL,CARLISLE COMPANIES INCORPORATED,buffett,True,5,6,83.3,400,23.35,9.62,41.26,3.09,—,127,"133,936",—
+FCFS,"FIRSTCASH HOLDINGS, INC.",piotroski,True,7,9,77.8,179,24.07,3.49,14.51,4.55,1.33,92.39,"110,152",—
+FCFS,"FIRSTCASH HOLDINGS, INC.",lynch,True,3,4,75.0,179,24.07,3.49,14.51,4.55,1.33,92.39,"110,152",—
+MTCH,"Match Group, Inc.",piotroski,True,8,9,88.9,43.28,18.18,—,-242,1.42,—,—,1M,—
+MTCH,"Match Group, Inc.",lynch,True,3,4,75.0,43.28,18.18,—,-242,1.42,—,—,1M,—
+ALLE,Allegion plc,buffett,True,5,6,83.3,183,24.56,7.65,31.14,1.84,1.53,63.22,"151,618",—
+DY,"DYCOM INDUSTRIES, INC.",lynch,True,3,4,75.0,180,18.79,2.84,15.12,2.74,2.22,117,"179,454",—
+AIR,AAR CORP,piotroski,True,7,9,77.8,111,22.92,2.51,11.02,2.84,—,69.66,"128,840",—
+AIR,AAR CORP,lynch,True,3,4,75.0,111,22.92,2.51,11.02,2.84,—,69.66,"128,840",—
+ROL,"ROLLINS, INC.",buffett,True,5,6,83.3,38.67,35.48,13.62,38.32,0.60,1.29,8.34,1M,—
+LNC,LINCOLN NATIONAL CORPORATION,lynch,True,3,4,75.0,39.60,6.79,0.68,10.79,—,37.25,87.69,"719,321",—
+AIZ,"Assurant, Inc.",piotroski,True,8,9,88.9,305,18.04,2.66,14.86,—,5.18,209,"90,556",—
+SIG,SIGNET JEWELERS LIMITED,piotroski,True,8,9,88.9,96.73,13.66,2.05,14.97,1.60,2.03,86.77,"325,705",—
+CW,CURTISS-WRIGHT CORPORATION,piotroski,True,8,9,88.9,510,39.64,7.58,19.11,1.44,1.06,140,"184,030",—
+ESE,ESCO TECHNOLOGIES INC.,piotroski,True,7,9,77.8,226,39.91,3.50,8.78,1.39,0.44,90.77,"50,156",—
+ESE,ESCO TECHNOLOGIES INC.,lynch,True,3,4,75.0,226,39.91,3.50,8.78,1.39,0.44,90.77,"50,156",—
+NDSN,NORDSON CORPORATION,piotroski,True,8,9,88.9,326,31.33,5.53,17.64,1.61,—,118,"229,322",—
+ALLY,Ally Financial Inc.,piotroski,True,7,9,77.8,38.25,16.14,0.77,5.50,—,11.65,51.38,2M,—
+GCO,Genesco Inc,piotroski,True,8,9,88.9,27.66,22.13,0.52,2.34,1.64,1.46,38.74,"147,283",—
+PTON,"Peloton Interactive, Inc.",piotroski,True,8,9,88.9,5.75,41.07,—,-45.24,2.84,-15.72,—,3M,—
+LILA,Liberty Latin America Ltd.,piotroski,True,7,9,77.8,10.66,—,3.83,-110,1.14,20.09,—,"109,454",—
+GOOGN,Alphabet Inc.,piotroski,False,6,9,66.7,43.07,3.98,1.27,31.83,2.01,0.43,90.88,"219,648",—
+GOOGN,Alphabet Inc.,netnet,False,2,4,50.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,"219,648",—
+GOOGN,Alphabet Inc.,custom,False,0,0,0.0,43.07,3.98,1.27,31.83,2.01,0.43,90.88,"219,648",—
+WHD,"Cactus, Inc.",graham,False,6,9,66.7,57.51,—,—,13.54,5.81,0.36,—,"157,767",—
+WHD,"Cactus, Inc.",piotroski,False,5,9,55.6,57.51,—,—,13.54,5.81,0.36,—,"157,767",—
+WHD,"Cactus, Inc.",buffett,False,3,6,50.0,57.51,—,—,13.54,5.81,0.36,—,"157,767",—
+WHD,"Cactus, Inc.",greenblatt,False,1,3,33.3,57.51,—,—,13.54,5.81,0.36,—,"157,767",—
+WHD,"Cactus, Inc.",netnet,False,1,4,25.0,57.51,—,—,13.54,5.81,0.36,—,"157,767",—
+WHD,"Cactus, Inc.",custom,False,0,0,0.0,57.51,—,—,13.54,5.81,0.36,—,"157,767",—
+ERIE,ERIE INDEMNITY COMPANY,greenblatt,False,2,3,66.7,254,—,—,24.50,1.27,0.47,—,"47,192",—
+ERIE,ERIE INDEMNITY COMPANY,graham,False,5,9,55.6,254,—,—,24.50,1.27,0.47,—,"47,192",—
+ERIE,ERIE INDEMNITY COMPANY,lynch,False,2,4,50.0,254,—,—,24.50,1.27,0.47,—,"47,192",—
+ERIE,ERIE INDEMNITY COMPANY,piotroski,False,4,9,44.4,254,—,—,24.50,1.27,0.47,—,"47,192",—
+ERIE,ERIE INDEMNITY COMPANY,netnet,False,1,4,25.0,254,—,—,24.50,1.27,0.47,—,"47,192",—
+ERIE,ERIE INDEMNITY COMPANY,custom,False,0,0,0.0,254,—,—,24.50,1.27,0.47,—,"47,192",—
+EEFT,"EURONET WORLDWIDE, INC.",greenblatt,False,2,3,66.7,71.84,10.50,2.52,23.67,1.11,3.95,66.30,"158,111",—
