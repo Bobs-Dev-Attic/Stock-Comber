@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-29 03:56 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-29 11:51 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **35** strategy matches passed.
+Screened **75** companies · **37** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| GOOGN | Alphabet Inc. | graham | ✅ | 100% | 42.75 | 3.95 | 1.26 | 31.83 | 2.01 | 0.43 | 507,170 | — |
-| GOOGN | Alphabet Inc. | buffett | ✅ | 100% | 42.75 | 3.95 | 1.26 | 31.83 | 2.01 | 0.43 | 507,170 | — |
-| GOOGN | Alphabet Inc. | greenblatt | ✅ | 100% | 42.75 | 3.95 | 1.26 | 31.83 | 2.01 | 0.43 | 507,170 | — |
-| GOOGN | Alphabet Inc. | lynch | ✅ | 100% | 42.75 | 3.95 | 1.26 | 31.83 | 2.01 | 0.43 | 507,170 | — |
-| SUI | SUN COMMUNITIES INC | greenblatt | ✅ | 100% | 125 | 11.52 | 2.24 | 20.33 | — | 0.75 | 582,977 | — |
-| SUI | SUN COMMUNITIES INC | lynch | ✅ | 75% | 125 | 11.52 | 2.24 | 20.33 | — | 0.75 | 582,977 | — |
-| SON | Sonoco Products Company | piotroski | ✅ | 89% | 45.22 | 4.49 | 1.25 | 27.75 | 1.05 | 2.08 | 723,970 | — |
-| SON | Sonoco Products Company | lynch | ✅ | 75% | 45.22 | 4.49 | 1.25 | 27.75 | 1.05 | 2.08 | 723,970 | — |
-| NREF | NexPoint Real Estate Finance | lynch | ✅ | 75% | 10.54 | 3.70 | 1.14 | 31.74 | — | 11.57 | 64,486 | — |
-| RRC | RANGE RESOURCES CORPORATION | piotroski | ✅ | 89% | 46.18 | 16.85 | 2.56 | 15.24 | 0.67 | 0.72 | 3M | — |
-| SFM | Sprouts Farmers Market, Inc. | greenblatt | ✅ | 100% | 49.36 | 9.30 | 3.47 | 37.32 | 0.93 | 1.96 | 1M | — |
-| SFM | Sprouts Farmers Market, Inc. | piotroski | ✅ | 78% | 49.36 | 9.30 | 3.47 | 37.32 | 0.93 | 1.96 | 1M | — |
-| AREC | AMERICAN RESOURCES CORPORATI | greenblatt | ✅ | 100% | 2.09 | 3.32 | 1.92 | 58.44 | 2.19 | 0.80 | 5M | — |
-| FICO | Fair Isaac Corp | piotroski | ✅ | 89% | 640 | 17.63 | — | -21.56 | 0.99 | -1.54 | 397,829 | — |
-| FICO | Fair Isaac Corp | lynch | ✅ | 75% | 640 | 17.63 | — | -21.56 | 0.99 | -1.54 | 397,829 | — |
-| FSS | FEDERAL SIGNAL CORPORATION | lynch | ✅ | 75% | 123 | 30.65 | 5.47 | 17.84 | 3.02 | 0.73 | 195,851 | — |
-| PRIM | Primoris Services Corporatio | piotroski | ✅ | 89% | 75.35 | 15.01 | 2.46 | 16.35 | 1.26 | 1.62 | 547,859 | — |
-| PRIM | Primoris Services Corporatio | lynch | ✅ | 75% | 75.35 | 15.01 | 2.46 | 16.35 | 1.26 | 1.62 | 547,859 | — |
-| HRB | H&R BLOCK INC | greenblatt | ✅ | 100% | 47.46 | 8.39 | 52.06 | 624 | 1.13 | 26.72 | 1M | — |
-| HRB | H&R BLOCK INC | piotroski | ✅ | 89% | 47.46 | 8.39 | 52.06 | 624 | 1.13 | 26.72 | 1M | — |
-| TILE | INTERFACE INC | piotroski | ✅ | 89% | 28.24 | 14.41 | 2.61 | 18.12 | 2.34 | 0.88 | 274,354 | — |
-| ROAD | CONSTRUCTION PARTNERS, INC. | piotroski | ✅ | 78% | 73.48 | 29.04 | 3.67 | 12.62 | 1.60 | 2.48 | 457,571 | — |
-| ROAD | CONSTRUCTION PARTNERS, INC. | lynch | ✅ | 75% | 73.48 | 29.04 | 3.67 | 12.62 | 1.60 | 2.48 | 457,571 | — |
-| XHR | Xenia Hotels & Resorts, Inc. | piotroski | ✅ | 78% | 20.16 | 31.50 | 1.73 | 5.56 | — | 1.43 | 806,847 | — |
-| IMAX | IMAX Corporation | piotroski | ✅ | 78% | 49.19 | 78.08 | 8.09 | 10.32 | — | 1.38 | 410,169 | — |
-| ARMK | Aramark | piotroski | ✅ | 100% | 61.37 | 37.88 | 4.71 | 12.42 | 1.00 | — | 1M | — |
-| APG | APi Group Corporation | piotroski | ✅ | 89% | 46.92 | — | 5.72 | 8.86 | 1.50 | 1.62 | 1M | — |
-| MLKN | MillerKnoll, Inc. | piotroski | ✅ | 100% | 13.47 | 10.20 | 0.70 | 6.82 | 1.58 | 1.93 | 1M | — |
-| KOP | KOPPERS HOLDINGS INC. | piotroski | ✅ | 89% | 30.59 | 11.16 | 1.09 | 9.76 | 2.94 | 2.29 | 148,462 | — |
+| GOOGN | Alphabet Inc. | graham | ✅ | 100% | 42.75 | 3.95 | 1.26 | 31.83 | 2.01 | 0.43 | 507,128 | — |
+| GOOGN | Alphabet Inc. | buffett | ✅ | 100% | 42.75 | 3.95 | 1.26 | 31.83 | 2.01 | 0.43 | 507,128 | — |
+| GOOGN | Alphabet Inc. | greenblatt | ✅ | 100% | 42.75 | 3.95 | 1.26 | 31.83 | 2.01 | 0.43 | 507,128 | — |
+| GOOGN | Alphabet Inc. | lynch | ✅ | 100% | 42.75 | 3.95 | 1.26 | 31.83 | 2.01 | 0.43 | 507,128 | — |
+| GOOGM | Alphabet Inc. | graham | ✅ | 100% | 43.35 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 599,726 | — |
+| GOOGM | Alphabet Inc. | buffett | ✅ | 100% | 43.35 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 599,726 | — |
+| GOOGM | Alphabet Inc. | greenblatt | ✅ | 100% | 43.35 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 599,726 | — |
+| GOOGM | Alphabet Inc. | lynch | ✅ | 100% | 43.35 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 599,726 | — |
+| KMT | KENNAMETAL INC. | graham | ✅ | 100% | 25.61 | 5.79 | 1.26 | 21.81 | 2.62 | 0.99 | 1M | — |
+| KMT | KENNAMETAL INC. | lynch | ✅ | 75% | 25.61 | 5.79 | 1.26 | 21.81 | 2.62 | 0.99 | 1M | — |
+| TREE | LendingTree, Inc. | greenblatt | ✅ | 100% | 35.41 | 3.28 | 1.74 | 52.76 | 1.67 | 1.98 | 251,544 | — |
+| CRS | CARPENTER TECHNOLOGY CORPORA | piotroski | ✅ | 89% | 327 | 31.07 | 7.40 | 23.78 | 3.81 | 0.72 | 1M | — |
+| UHS | UNIVERSAL HEALTH SERVICES, I | piotroski | ✅ | 89% | 198 | 8.59 | 1.76 | 20.46 | 1.05 | — | 643,835 | — |
+| SNA | Snap-on Inc | buffett | ✅ | 83% | 354 | 18.43 | 3.16 | 17.14 | 4.79 | 0.41 | 243,195 | — |
+| IT | Gartner, Inc. | lynch | ✅ | 75% | 175 | 18.10 | 41.27 | 228 | 1.00 | 24.27 | 366,709 | — |
+| ACLS | AXCELIS TECHNOLOGIES INC | lynch | ✅ | 75% | 96.85 | 25.49 | 2.96 | 11.62 | 4.77 | 0.32 | 212,478 | — |
+| HALO | HALOZYME THERAPEUTICS, INC. | buffett | ✅ | 83% | 102 | 39.98 | 260 | 649 | 4.66 | 50.73 | 700,595 | — |
+| BDC | BELDEN INC. | piotroski | ✅ | 89% | 105 | 17.84 | 3.35 | 18.78 | 1.93 | — | 205,747 | — |
+| NHC | NATIONAL HEALTHCARE CORP | piotroski | ✅ | 100% | 185 | 24.10 | 2.71 | 11.23 | 1.82 | 0.42 | 69,324 | — |
+| NHC | NATIONAL HEALTHCARE CORP | lynch | ✅ | 75% | 185 | 24.10 | 2.71 | 11.23 | 1.82 | 0.42 | 69,324 | — |
+| OSW | OneSpaWorld Holdings Limited | piotroski | ✅ | 78% | 29.61 | 42.91 | 5.66 | 13.20 | 1.91 | 0.30 | 752,821 | — |
+| LTH | Life Time Group Holdings, In | piotroski | ✅ | 89% | 44.02 | 26.52 | 3.18 | 11.95 | 0.63 | 1.56 | 2M | — |
+| ENPH | Enphase Energy, Inc. | piotroski | ✅ | 78% | 22.45 | 17.40 | 2.79 | 15.84 | 2.07 | 2.23 | 6M | — |
+| MYRG | MYR GROUP INC. | piotroski | ✅ | 89% | 323 | 42.93 | 7.70 | 17.93 | 1.33 | 1.49 | 228,584 | — |
+| NDSN | NORDSON CORPORATION | piotroski | ✅ | 89% | 324 | 31.05 | 5.48 | 17.64 | 1.61 | — | 240,938 | — |
+| PGC | PEAPACK-GLADSTONE FINANCIAL  | piotroski | ✅ | 78% | 37.11 | 17.67 | 1.00 | 5.67 | — | 10.43 | 159,302 | — |
+| CCK | CROWN HOLDINGS, INC. | piotroski | ✅ | 89% | 122 | 19.19 | 4.72 | 24.61 | 1.03 | — | 442,464 | — |
+| NPKI | NPK International Inc. | piotroski | ✅ | 78% | 8.74 | 19.42 | 2.13 | 11.09 | 1.43 | 0.26 | 678,009 | — |
+| JJSF | J&J SNACK FOODS CORP. | piotroski | ✅ | 78% | 91.73 | 24.27 | 1.90 | 7.84 | 2.29 | — | 175,318 | — |
+| AIOT | POWERFLEET, INC. | piotroski | ✅ | 78% | 1.61 | — | 0.45 | -4.32 | 1.13 | 1.00 | 5M | — |
 | TRU | TransUnion | piotroski | ✅ | 100% | 73.00 | 31.47 | 3.23 | 10.26 | 1.75 | 1.48 | 1M | — |
-| SPH | SUBURBAN PROPANE PARTNERS LP | piotroski | ✅ | 78% | 18.13 | 11.19 | — | — | 0.64 | — | 191,671 | — |
-| WRBY | Warby Parker Inc. | piotroski | ✅ | 78% | 18.33 | 1,833 | 6.24 | 0.45 | 2.35 | 0.96 | 4M | — |
-| AVNW | AVIAT NETWORKS, INC. | piotroski | ✅ | 78% | 18.68 | 98.32 | 0.91 | 0.95 | 1.97 | 1.24 | 61,332 | — |
-| AMN | AMN HEALTHCARE SERVICES, INC | piotroski | ✅ | 78% | 31.30 | — | 1.88 | -14.90 | 0.94 | 2.26 | 401,159 | — |
-| TDAY | USA TODAY CO., INC. | piotroski | ✅ | 78% | 6.22 | 622 | 5.85 | 1.13 | 0.75 | 10.85 | 2M | — |
-| GOOGN | Alphabet Inc. | piotroski | ▫️ | 67% | 42.75 | 3.95 | 1.26 | 31.83 | 2.01 | 0.43 | 507,170 | — |
-| GOOGN | Alphabet Inc. | netnet | ▫️ | 50% | 42.75 | 3.95 | 1.26 | 31.83 | 2.01 | 0.43 | 507,170 | — |
-| GOOGN | Alphabet Inc. | custom | ▫️ | 0% | 42.75 | 3.95 | 1.26 | 31.83 | 2.01 | 0.43 | 507,170 | — |
-| SUI | SUN COMMUNITIES INC | buffett | ▫️ | 67% | 125 | 11.52 | 2.24 | 20.33 | — | 0.75 | 582,977 | — |
-| SUI | SUN COMMUNITIES INC | piotroski | ▫️ | 67% | 125 | 11.52 | 2.24 | 20.33 | — | 0.75 | 582,977 | — |
-| SUI | SUN COMMUNITIES INC | graham | ▫️ | 44% | 125 | 11.52 | 2.24 | 20.33 | — | 0.75 | 582,977 | — |
-| SUI | SUN COMMUNITIES INC | netnet | ▫️ | 25% | 125 | 11.52 | 2.24 | 20.33 | — | 0.75 | 582,977 | — |
-| SUI | SUN COMMUNITIES INC | custom | ▫️ | 0% | 125 | 11.52 | 2.24 | 20.33 | — | 0.75 | 582,977 | — |
-| SON | Sonoco Products Company | graham | ▫️ | 67% | 45.22 | 4.49 | 1.25 | 27.75 | 1.05 | 2.08 | 723,970 | — |
-| SON | Sonoco Products Company | buffett | ▫️ | 67% | 45.22 | 4.49 | 1.25 | 27.75 | 1.05 | 2.08 | 723,970 | — |
-| SON | Sonoco Products Company | greenblatt | ▫️ | 67% | 45.22 | 4.49 | 1.25 | 27.75 | 1.05 | 2.08 | 723,970 | — |
-| SON | Sonoco Products Company | netnet | ▫️ | 25% | 45.22 | 4.49 | 1.25 | 27.75 | 1.05 | 2.08 | 723,970 | — |
-| SON | Sonoco Products Company | custom | ▫️ | 0% | 45.22 | 4.49 | 1.25 | 27.75 | 1.05 | 2.08 | 723,970 | — |
-| NREF | NexPoint Real Estate Finance | graham | ▫️ | 67% | 10.54 | 3.70 | 1.14 | 31.74 | — | 11.57 | 64,486 | — |
-| NREF | NexPoint Real Estate Finance | greenblatt | ▫️ | 67% | 10.54 | 3.70 | 1.14 | 31.74 | — | 11.57 | 64,486 | — |
+| MPAA | Motorcar Parts of America, I | piotroski | ✅ | 78% | 6.69 | 10.79 | 0.50 | 4.66 | 1.46 | 2.83 | 73,216 | — |
+| PRVA | Privia Health Group, Inc. | piotroski | ✅ | 78% | 26.28 | 146 | 4.59 | 3.11 | 1.60 | 0.78 | 857,345 | — |
+| LW | LAMB WESTON HOLDINGS, INC. | piotroski | ✅ | 78% | 50.73 | 24.39 | 3.87 | 15.89 | 1.42 | — | 1M | — |
+| INNV | InnovAge Holding Corp. | piotroski | ✅ | 78% | 9.73 | — | 5.60 | -1.08 | 1.05 | 1.23 | 193,497 | — |
+| PTON | Peloton Interactive, Inc. | piotroski | ✅ | 89% | 5.80 | 41.43 | — | -45.24 | 2.84 | -15.72 | 5M | — |
+| TPC | Tutor Perini Corporation | piotroski | ✅ | 78% | 104 | 68.68 | 4.55 | 6.60 | 1.27 | 3.20 | 427,681 | — |
+| GOOGN | Alphabet Inc. | piotroski | ▫️ | 67% | 42.75 | 3.95 | 1.26 | 31.83 | 2.01 | 0.43 | 507,128 | — |
+| GOOGN | Alphabet Inc. | netnet | ▫️ | 50% | 42.75 | 3.95 | 1.26 | 31.83 | 2.01 | 0.43 | 507,128 | — |
+| GOOGN | Alphabet Inc. | custom | ▫️ | 0% | 42.75 | 3.95 | 1.26 | 31.83 | 2.01 | 0.43 | 507,128 | — |
+| GOOGM | Alphabet Inc. | piotroski | ▫️ | 67% | 43.35 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 599,726 | — |
+| GOOGM | Alphabet Inc. | netnet | ▫️ | 50% | 43.35 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 599,726 | — |
+| GOOGM | Alphabet Inc. | custom | ▫️ | 0% | 43.35 | 4.01 | 1.28 | 31.83 | 2.01 | 0.43 | 599,726 | — |
+| KMT | KENNAMETAL INC. | piotroski | ▫️ | 67% | 25.61 | 5.79 | 1.26 | 21.81 | 2.62 | 0.99 | 1M | — |
+| KMT | KENNAMETAL INC. | greenblatt | ▫️ | 67% | 25.61 | 5.79 | 1.26 | 21.81 | 2.62 | 0.99 | 1M | — |
+| KMT | KENNAMETAL INC. | buffett | ▫️ | 50% | 25.61 | 5.79 | 1.26 | 21.81 | 2.62 | 0.99 | 1M | — |
+| KMT | KENNAMETAL INC. | netnet | ▫️ | 50% | 25.61 | 5.79 | 1.26 | 21.81 | 2.62 | 0.99 | 1M | — |
+| KMT | KENNAMETAL INC. | custom | ▫️ | 0% | 25.61 | 5.79 | 1.26 | 21.81 | 2.62 | 0.99 | 1M | — |
+| SABR | Sabre Corporation | greenblatt | ▫️ | 67% | 1.62 | 1.21 | — | -50.61 | 1.07 | — | 5M | — |
+| SABR | Sabre Corporation | piotroski | ▫️ | 56% | 1.62 | 1.21 | — | -50.61 | 1.07 | — | 5M | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.

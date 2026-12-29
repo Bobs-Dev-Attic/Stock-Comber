@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-GOOGN,Alphabet Inc.,graham,True,9,9,100.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,170",—
-GOOGN,Alphabet Inc.,buffett,True,6,6,100.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,170",—
-GOOGN,Alphabet Inc.,greenblatt,True,3,3,100.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,170",—
-GOOGN,Alphabet Inc.,lynch,True,4,4,100.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,170",—
-SUI,SUN COMMUNITIES INC,greenblatt,True,3,3,100.0,125,11.52,2.24,20.33,—,0.75,117,"582,977",—
-SUI,SUN COMMUNITIES INC,lynch,True,3,4,75.0,125,11.52,2.24,20.33,—,0.75,117,"582,977",—
-SON,Sonoco Products Company,piotroski,True,8,9,88.9,45.22,4.49,1.25,27.75,1.05,2.08,90.68,"723,970",—
-SON,Sonoco Products Company,lynch,True,3,4,75.0,45.22,4.49,1.25,27.75,1.05,2.08,90.68,"723,970",—
-NREF,"NexPoint Real Estate Finance, Inc.",lynch,True,3,4,75.0,10.54,3.70,1.14,31.74,—,11.57,24.34,"64,486",—
-RRC,RANGE RESOURCES CORPORATION,piotroski,True,8,9,88.9,46.18,16.85,2.56,15.24,0.67,0.72,33.32,3M,—
-SFM,"Sprouts Farmers Market, Inc.",greenblatt,True,3,3,100.0,49.36,9.30,3.47,37.32,0.93,1.96,41.21,1M,—
-SFM,"Sprouts Farmers Market, Inc.",piotroski,True,7,9,77.8,49.36,9.30,3.47,37.32,0.93,1.96,41.21,1M,—
-AREC,AMERICAN RESOURCES CORPORATION,greenblatt,True,3,3,100.0,2.09,3.32,1.92,58.44,2.19,0.80,3.92,5M,—
-FICO,Fair Isaac Corp,piotroski,True,8,9,88.9,640,17.63,—,-21.56,0.99,-1.54,—,"397,829",—
-FICO,Fair Isaac Corp,lynch,True,3,4,75.0,640,17.63,—,-21.56,0.99,-1.54,—,"397,829",—
-FSS,FEDERAL SIGNAL CORPORATION,lynch,True,3,4,75.0,123,30.65,5.47,17.84,3.02,0.73,45.03,"195,851",—
-PRIM,Primoris Services Corporation,piotroski,True,8,9,88.9,75.35,15.01,2.46,16.35,1.26,1.62,58.86,"547,859",—
-PRIM,Primoris Services Corporation,lynch,True,3,4,75.0,75.35,15.01,2.46,16.35,1.26,1.62,58.86,"547,859",—
-HRB,H&R BLOCK INC,greenblatt,True,3,3,100.0,47.46,8.39,52.06,624,1.13,26.72,10.78,1M,—
-HRB,H&R BLOCK INC,piotroski,True,8,9,88.9,47.46,8.39,52.06,624,1.13,26.72,10.78,1M,—
-TILE,INTERFACE INC,piotroski,True,8,9,88.9,28.24,14.41,2.61,18.12,2.34,0.88,21.85,"274,354",—
-ROAD,"CONSTRUCTION PARTNERS, INC.",piotroski,True,7,9,77.8,73.48,29.04,3.67,12.62,1.60,2.48,33.76,"457,571",—
-ROAD,"CONSTRUCTION PARTNERS, INC.",lynch,True,3,4,75.0,73.48,29.04,3.67,12.62,1.60,2.48,33.76,"457,571",—
-XHR,"Xenia Hotels & Resorts, Inc.",piotroski,True,7,9,77.8,20.16,31.50,1.73,5.56,—,1.43,12.97,"806,847",—
-IMAX,IMAX Corporation,piotroski,True,7,9,77.8,49.19,78.08,8.09,10.32,—,1.38,9.29,"410,169",—
-ARMK,Aramark,piotroski,True,9,9,100.0,61.37,37.88,4.71,12.42,1.00,—,21.79,1M,—
-APG,APi Group Corporation,piotroski,True,8,9,88.9,46.92,—,5.72,8.86,1.50,1.62,—,1M,—
-MLKN,"MillerKnoll, Inc.",piotroski,True,9,9,100.0,13.47,10.20,0.70,6.82,1.58,1.93,23.98,1M,—
-KOP,KOPPERS HOLDINGS INC.,piotroski,True,8,9,88.9,30.59,11.16,1.09,9.76,2.94,2.29,41.64,"148,462",—
+GOOGN,Alphabet Inc.,graham,True,9,9,100.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,128",—
+GOOGN,Alphabet Inc.,buffett,True,6,6,100.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,128",—
+GOOGN,Alphabet Inc.,greenblatt,True,3,3,100.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,128",—
+GOOGN,Alphabet Inc.,lynch,True,4,4,100.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,128",—
+GOOGM,Alphabet Inc.,graham,True,9,9,100.0,43.35,4.01,1.28,31.83,2.01,0.43,90.88,"599,726",—
+GOOGM,Alphabet Inc.,buffett,True,6,6,100.0,43.35,4.01,1.28,31.83,2.01,0.43,90.88,"599,726",—
+GOOGM,Alphabet Inc.,greenblatt,True,3,3,100.0,43.35,4.01,1.28,31.83,2.01,0.43,90.88,"599,726",—
+GOOGM,Alphabet Inc.,lynch,True,4,4,100.0,43.35,4.01,1.28,31.83,2.01,0.43,90.88,"599,726",—
+KMT,KENNAMETAL INC.,graham,True,9,9,100.0,25.61,5.79,1.26,21.81,2.62,0.99,44.90,1M,—
+KMT,KENNAMETAL INC.,lynch,True,3,4,75.0,25.61,5.79,1.26,21.81,2.62,0.99,44.90,1M,—
+TREE,"LendingTree, Inc.",greenblatt,True,3,3,100.0,35.41,3.28,1.74,52.76,1.67,1.98,70.33,"251,544",—
+CRS,CARPENTER TECHNOLOGY CORPORATION,piotroski,True,8,9,88.9,327,31.07,7.40,23.78,3.81,0.72,102,1M,—
+UHS,"UNIVERSAL HEALTH SERVICES, INC.",piotroski,True,8,9,88.9,198,8.59,1.76,20.46,1.05,—,242,"643,835",—
+SNA,Snap-on Inc,buffett,True,5,6,83.3,354,18.43,3.16,17.14,4.79,0.41,220,"243,195",—
+IT,"Gartner, Inc.",lynch,True,3,4,75.0,175,18.10,41.27,228,1.00,24.27,30.31,"366,709",—
+ACLS,AXCELIS TECHNOLOGIES INC,lynch,True,3,4,75.0,96.85,25.49,2.96,11.62,4.77,0.32,52.85,"212,478",—
+HALO,"HALOZYME THERAPEUTICS, INC.",buffett,True,5,6,83.3,102,39.98,260,649,4.66,50.73,4.76,"700,595",—
+BDC,BELDEN INC.,piotroski,True,8,9,88.9,105,17.84,3.35,18.78,1.93,—,64.66,"205,747",—
+NHC,NATIONAL HEALTHCARE CORP,piotroski,True,9,9,100.0,185,24.10,2.71,11.23,1.82,0.42,109,"69,324",—
+NHC,NATIONAL HEALTHCARE CORP,lynch,True,3,4,75.0,185,24.10,2.71,11.23,1.82,0.42,109,"69,324",—
+OSW,OneSpaWorld Holdings Limited,piotroski,True,7,9,77.8,29.61,42.91,5.66,13.20,1.91,0.30,9.01,"752,821",—
+LTH,"Life Time Group Holdings, Inc.",piotroski,True,8,9,88.9,44.02,26.52,3.18,11.95,0.63,1.56,22.76,2M,—
+ENPH,"Enphase Energy, Inc.",piotroski,True,7,9,77.8,22.45,17.40,2.79,15.84,2.07,2.23,15.29,6M,—
+MYRG,MYR GROUP INC.,piotroski,True,8,9,88.9,323,42.93,7.70,17.93,1.33,1.49,84.34,"228,584",—
+NDSN,NORDSON CORPORATION,piotroski,True,8,9,88.9,324,31.05,5.48,17.64,1.61,—,118,"240,938",—
+PGC,PEAPACK-GLADSTONE FINANCIAL CORPORATION,piotroski,True,7,9,77.8,37.11,17.67,1.00,5.67,—,10.43,41.86,"159,302",—
+CCK,"CROWN HOLDINGS, INC.",piotroski,True,8,9,88.9,122,19.19,4.72,24.61,1.03,—,60.99,"442,464",—
+NPKI,NPK International Inc.,piotroski,True,7,9,77.8,8.74,19.42,2.13,11.09,1.43,0.26,6.44,"678,009",—
+JJSF,J&J SNACK FOODS CORP.,piotroski,True,7,9,77.8,91.73,24.27,1.90,7.84,2.29,—,64.01,"175,318",—
+AIOT,"POWERFLEET, INC.",piotroski,True,7,9,77.8,1.61,—,0.45,-4.32,1.13,1.00,—,5M,—
 TRU,TransUnion,piotroski,True,9,9,100.0,73.00,31.47,3.23,10.26,1.75,1.48,34.33,1M,—
-SPH,SUBURBAN PROPANE PARTNERS LP,piotroski,True,7,9,77.8,18.13,11.19,—,—,0.64,—,—,"191,671",—
-WRBY,Warby Parker Inc.,piotroski,True,7,9,77.8,18.33,"1,833",6.24,0.45,2.35,0.96,0.81,4M,—
-AVNW,"AVIAT NETWORKS, INC.",piotroski,True,7,9,77.8,18.68,98.32,0.91,0.95,1.97,1.24,9.37,"61,332",—
-AMN,"AMN HEALTHCARE SERVICES, INC.",piotroski,True,7,9,77.8,31.30,—,1.88,-14.90,0.94,2.26,—,"401,159",—
-TDAY,"USA TODAY CO., INC.",piotroski,True,7,9,77.8,6.22,622,5.85,1.13,0.75,10.85,0.49,2M,—
-GOOGN,Alphabet Inc.,piotroski,False,6,9,66.7,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,170",—
-GOOGN,Alphabet Inc.,netnet,False,2,4,50.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,170",—
-GOOGN,Alphabet Inc.,custom,False,0,0,0.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,170",—
-SUI,SUN COMMUNITIES INC,buffett,False,4,6,66.7,125,11.52,2.24,20.33,—,0.75,117,"582,977",—
-SUI,SUN COMMUNITIES INC,piotroski,False,6,9,66.7,125,11.52,2.24,20.33,—,0.75,117,"582,977",—
-SUI,SUN COMMUNITIES INC,graham,False,4,9,44.4,125,11.52,2.24,20.33,—,0.75,117,"582,977",—
-SUI,SUN COMMUNITIES INC,netnet,False,1,4,25.0,125,11.52,2.24,20.33,—,0.75,117,"582,977",—
-SUI,SUN COMMUNITIES INC,custom,False,0,0,0.0,125,11.52,2.24,20.33,—,0.75,117,"582,977",—
-SON,Sonoco Products Company,graham,False,6,9,66.7,45.22,4.49,1.25,27.75,1.05,2.08,90.68,"723,970",—
-SON,Sonoco Products Company,buffett,False,4,6,66.7,45.22,4.49,1.25,27.75,1.05,2.08,90.68,"723,970",—
-SON,Sonoco Products Company,greenblatt,False,2,3,66.7,45.22,4.49,1.25,27.75,1.05,2.08,90.68,"723,970",—
-SON,Sonoco Products Company,netnet,False,1,4,25.0,45.22,4.49,1.25,27.75,1.05,2.08,90.68,"723,970",—
-SON,Sonoco Products Company,custom,False,0,0,0.0,45.22,4.49,1.25,27.75,1.05,2.08,90.68,"723,970",—
-NREF,"NexPoint Real Estate Finance, Inc.",graham,False,6,9,66.7,10.54,3.70,1.14,31.74,—,11.57,24.34,"64,486",—
-NREF,"NexPoint Real Estate Finance, Inc.",greenblatt,False,2,3,66.7,10.54,3.70,1.14,31.74,—,11.57,24.34,"64,486",—
+MPAA,"Motorcar Parts of America, Inc.",piotroski,True,7,9,77.8,6.69,10.79,0.50,4.66,1.46,2.83,13.63,"73,216",—
+PRVA,"Privia Health Group, Inc.",piotroski,True,7,9,77.8,26.28,146,4.59,3.11,1.60,0.78,4.81,"857,345",—
+LW,"LAMB WESTON HOLDINGS, INC.",piotroski,True,7,9,77.8,50.73,24.39,3.87,15.89,1.42,—,24.78,1M,—
+INNV,InnovAge Holding Corp.,piotroski,True,7,9,77.8,9.73,—,5.60,-1.08,1.05,1.23,—,"193,497",—
+PTON,"Peloton Interactive, Inc.",piotroski,True,8,9,88.9,5.80,41.43,—,-45.24,2.84,-15.72,—,5M,—
+TPC,Tutor Perini Corporation,piotroski,True,7,9,77.8,104,68.68,4.55,6.60,1.27,3.20,27.84,"427,681",—
+GOOGN,Alphabet Inc.,piotroski,False,6,9,66.7,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,128",—
+GOOGN,Alphabet Inc.,netnet,False,2,4,50.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,128",—
+GOOGN,Alphabet Inc.,custom,False,0,0,0.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,128",—
+GOOGM,Alphabet Inc.,piotroski,False,6,9,66.7,43.35,4.01,1.28,31.83,2.01,0.43,90.88,"599,726",—
+GOOGM,Alphabet Inc.,netnet,False,2,4,50.0,43.35,4.01,1.28,31.83,2.01,0.43,90.88,"599,726",—
+GOOGM,Alphabet Inc.,custom,False,0,0,0.0,43.35,4.01,1.28,31.83,2.01,0.43,90.88,"599,726",—
+KMT,KENNAMETAL INC.,piotroski,False,6,9,66.7,25.61,5.79,1.26,21.81,2.62,0.99,44.90,1M,—
+KMT,KENNAMETAL INC.,greenblatt,False,2,3,66.7,25.61,5.79,1.26,21.81,2.62,0.99,44.90,1M,—
+KMT,KENNAMETAL INC.,buffett,False,3,6,50.0,25.61,5.79,1.26,21.81,2.62,0.99,44.90,1M,—
+KMT,KENNAMETAL INC.,netnet,False,2,4,50.0,25.61,5.79,1.26,21.81,2.62,0.99,44.90,1M,—
+KMT,KENNAMETAL INC.,custom,False,0,0,0.0,25.61,5.79,1.26,21.81,2.62,0.99,44.90,1M,—
+SABR,Sabre Corporation,greenblatt,False,2,3,66.7,1.62,1.21,—,-50.61,1.07,—,—,5M,—
+SABR,Sabre Corporation,piotroski,False,5,9,55.6,1.62,1.21,—,-50.61,1.07,—,—,5M,—
