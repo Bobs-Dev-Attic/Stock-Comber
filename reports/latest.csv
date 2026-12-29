@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-GOOGN,Alphabet Inc.,graham,True,9,9,100.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,128",—
-GOOGN,Alphabet Inc.,buffett,True,6,6,100.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,128",—
-GOOGN,Alphabet Inc.,greenblatt,True,3,3,100.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,128",—
-GOOGN,Alphabet Inc.,lynch,True,4,4,100.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,128",—
-GOOGM,Alphabet Inc.,graham,True,9,9,100.0,43.35,4.01,1.28,31.83,2.01,0.43,90.88,"599,726",—
-GOOGM,Alphabet Inc.,buffett,True,6,6,100.0,43.35,4.01,1.28,31.83,2.01,0.43,90.88,"599,726",—
-GOOGM,Alphabet Inc.,greenblatt,True,3,3,100.0,43.35,4.01,1.28,31.83,2.01,0.43,90.88,"599,726",—
-GOOGM,Alphabet Inc.,lynch,True,4,4,100.0,43.35,4.01,1.28,31.83,2.01,0.43,90.88,"599,726",—
-KMT,KENNAMETAL INC.,graham,True,9,9,100.0,25.61,5.79,1.26,21.81,2.62,0.99,44.90,1M,—
-KMT,KENNAMETAL INC.,lynch,True,3,4,75.0,25.61,5.79,1.26,21.81,2.62,0.99,44.90,1M,—
-TREE,"LendingTree, Inc.",greenblatt,True,3,3,100.0,35.41,3.28,1.74,52.76,1.67,1.98,70.33,"251,544",—
-CRS,CARPENTER TECHNOLOGY CORPORATION,piotroski,True,8,9,88.9,327,31.07,7.40,23.78,3.81,0.72,102,1M,—
-UHS,"UNIVERSAL HEALTH SERVICES, INC.",piotroski,True,8,9,88.9,198,8.59,1.76,20.46,1.05,—,242,"643,835",—
-SNA,Snap-on Inc,buffett,True,5,6,83.3,354,18.43,3.16,17.14,4.79,0.41,220,"243,195",—
-IT,"Gartner, Inc.",lynch,True,3,4,75.0,175,18.10,41.27,228,1.00,24.27,30.31,"366,709",—
-ACLS,AXCELIS TECHNOLOGIES INC,lynch,True,3,4,75.0,96.85,25.49,2.96,11.62,4.77,0.32,52.85,"212,478",—
-HALO,"HALOZYME THERAPEUTICS, INC.",buffett,True,5,6,83.3,102,39.98,260,649,4.66,50.73,4.76,"700,595",—
-BDC,BELDEN INC.,piotroski,True,8,9,88.9,105,17.84,3.35,18.78,1.93,—,64.66,"205,747",—
-NHC,NATIONAL HEALTHCARE CORP,piotroski,True,9,9,100.0,185,24.10,2.71,11.23,1.82,0.42,109,"69,324",—
-NHC,NATIONAL HEALTHCARE CORP,lynch,True,3,4,75.0,185,24.10,2.71,11.23,1.82,0.42,109,"69,324",—
-OSW,OneSpaWorld Holdings Limited,piotroski,True,7,9,77.8,29.61,42.91,5.66,13.20,1.91,0.30,9.01,"752,821",—
-LTH,"Life Time Group Holdings, Inc.",piotroski,True,8,9,88.9,44.02,26.52,3.18,11.95,0.63,1.56,22.76,2M,—
-ENPH,"Enphase Energy, Inc.",piotroski,True,7,9,77.8,22.45,17.40,2.79,15.84,2.07,2.23,15.29,6M,—
-MYRG,MYR GROUP INC.,piotroski,True,8,9,88.9,323,42.93,7.70,17.93,1.33,1.49,84.34,"228,584",—
-NDSN,NORDSON CORPORATION,piotroski,True,8,9,88.9,324,31.05,5.48,17.64,1.61,—,118,"240,938",—
-PGC,PEAPACK-GLADSTONE FINANCIAL CORPORATION,piotroski,True,7,9,77.8,37.11,17.67,1.00,5.67,—,10.43,41.86,"159,302",—
-CCK,"CROWN HOLDINGS, INC.",piotroski,True,8,9,88.9,122,19.19,4.72,24.61,1.03,—,60.99,"442,464",—
-NPKI,NPK International Inc.,piotroski,True,7,9,77.8,8.74,19.42,2.13,11.09,1.43,0.26,6.44,"678,009",—
-JJSF,J&J SNACK FOODS CORP.,piotroski,True,7,9,77.8,91.73,24.27,1.90,7.84,2.29,—,64.01,"175,318",—
-AIOT,"POWERFLEET, INC.",piotroski,True,7,9,77.8,1.61,—,0.45,-4.32,1.13,1.00,—,5M,—
-TRU,TransUnion,piotroski,True,9,9,100.0,73.00,31.47,3.23,10.26,1.75,1.48,34.33,1M,—
-MPAA,"Motorcar Parts of America, Inc.",piotroski,True,7,9,77.8,6.69,10.79,0.50,4.66,1.46,2.83,13.63,"73,216",—
-PRVA,"Privia Health Group, Inc.",piotroski,True,7,9,77.8,26.28,146,4.59,3.11,1.60,0.78,4.81,"857,345",—
-LW,"LAMB WESTON HOLDINGS, INC.",piotroski,True,7,9,77.8,50.73,24.39,3.87,15.89,1.42,—,24.78,1M,—
-INNV,InnovAge Holding Corp.,piotroski,True,7,9,77.8,9.73,—,5.60,-1.08,1.05,1.23,—,"193,497",—
-PTON,"Peloton Interactive, Inc.",piotroski,True,8,9,88.9,5.80,41.43,—,-45.24,2.84,-15.72,—,5M,—
-TPC,Tutor Perini Corporation,piotroski,True,7,9,77.8,104,68.68,4.55,6.60,1.27,3.20,27.84,"427,681",—
-GOOGN,Alphabet Inc.,piotroski,False,6,9,66.7,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,128",—
-GOOGN,Alphabet Inc.,netnet,False,2,4,50.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,128",—
-GOOGN,Alphabet Inc.,custom,False,0,0,0.0,42.75,3.95,1.26,31.83,2.01,0.43,90.88,"507,128",—
-GOOGM,Alphabet Inc.,piotroski,False,6,9,66.7,43.35,4.01,1.28,31.83,2.01,0.43,90.88,"599,726",—
-GOOGM,Alphabet Inc.,netnet,False,2,4,50.0,43.35,4.01,1.28,31.83,2.01,0.43,90.88,"599,726",—
-GOOGM,Alphabet Inc.,custom,False,0,0,0.0,43.35,4.01,1.28,31.83,2.01,0.43,90.88,"599,726",—
-KMT,KENNAMETAL INC.,piotroski,False,6,9,66.7,25.61,5.79,1.26,21.81,2.62,0.99,44.90,1M,—
-KMT,KENNAMETAL INC.,greenblatt,False,2,3,66.7,25.61,5.79,1.26,21.81,2.62,0.99,44.90,1M,—
-KMT,KENNAMETAL INC.,buffett,False,3,6,50.0,25.61,5.79,1.26,21.81,2.62,0.99,44.90,1M,—
-KMT,KENNAMETAL INC.,netnet,False,2,4,50.0,25.61,5.79,1.26,21.81,2.62,0.99,44.90,1M,—
-KMT,KENNAMETAL INC.,custom,False,0,0,0.0,25.61,5.79,1.26,21.81,2.62,0.99,44.90,1M,—
-SABR,Sabre Corporation,greenblatt,False,2,3,66.7,1.62,1.21,—,-50.61,1.07,—,—,5M,—
-SABR,Sabre Corporation,piotroski,False,5,9,55.6,1.62,1.21,—,-50.61,1.07,—,—,5M,—
+BCRX,"BIOCRYST PHARMACEUTICALS, INC.",piotroski,True,7,9,77.8,6.80,5.62,—,-221,2.06,-5.32,—,2M,—
+REX,REX AMERICAN RESOURCES CORPORATION,lynch,True,3,4,75.0,33.85,13.54,1.84,15.57,5.94,—,32.16,"60,747",—
+EZPW,"EZCORP, INC.",graham,True,8,9,88.9,22.43,10.84,1.57,13.91,4.54,0.87,25.76,"699,020",—
+EZPW,"EZCORP, INC.",piotroski,True,8,9,88.9,22.43,10.84,1.57,13.91,4.54,0.87,25.76,"699,020",—
+BKE,"BUCKLE, INC",greenblatt,True,3,3,100.0,39.95,9.65,4.77,49.39,1.89,1.33,27.93,"360,404",—
+BKE,"BUCKLE, INC",buffett,True,5,6,83.3,39.95,9.65,4.77,49.39,1.89,1.33,27.93,"360,404",—
+MTG,MGIC Investment Corp,lynch,True,3,4,75.0,26.18,8.34,1.20,14.34,—,0.29,39.33,"740,756",—
+AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",piotroski,True,7,9,77.8,291,26.62,5.93,22.27,2.58,0.62,110,"54,629",—
+AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",lynch,True,3,4,75.0,291,26.62,5.93,22.27,2.58,0.62,110,"54,629",—
+BELFB,BEL FUSE INC /NJ,piotroski,True,8,9,88.9,201,—,—,14.46,3.02,0.98,—,"107,180",—
+EBF,"ENNIS, INC.",piotroski,True,7,9,77.8,18.60,11.20,1.55,13.81,3.72,0.16,21.19,"197,430",—
+EBF,"ENNIS, INC.",lynch,True,3,4,75.0,18.60,11.20,1.55,13.81,3.72,0.16,21.19,"197,430",—
+TTEK,"TETRA TECH, INC.",piotroski,True,7,9,77.8,34.77,20.57,4.80,23.40,1.26,—,16.59,"493,308",—
+PNR,Pentair plc,buffett,True,5,6,83.3,65.95,16.65,2.82,16.90,1.61,0.78,45.64,"324,101",—
+PNR,Pentair plc,piotroski,True,7,9,77.8,65.95,16.65,2.82,16.90,1.61,0.78,45.64,"324,101",—
+LOGI,LOGITECH INTERNATIONAL S.A.,buffett,True,5,6,83.3,100,20.85,6.71,32.16,2.22,0.74,40.14,"153,949",—
+LOGI,LOGITECH INTERNATIONAL S.A.,piotroski,True,7,9,77.8,100,20.85,6.71,32.16,2.22,0.74,40.14,"153,949",—
+TXT,TEXTRON INC,piotroski,True,8,9,88.9,81.53,15.95,1.87,11.70,—,1.30,70.87,"629,839",—
+TXT,TEXTRON INC,lynch,True,3,4,75.0,81.53,15.95,1.87,11.70,—,1.30,70.87,"629,839",—
+INVH,Invitation Homes Inc.,piotroski,True,7,9,77.8,28.13,29.30,1.81,6.17,—,0.96,18.32,3M,—
+SCSC,"ScanSource, Inc.",graham,True,8,9,88.9,46.25,12.71,1.10,8.66,1.76,1.12,58.64,"37,293",—
+SCSC,"ScanSource, Inc.",piotroski,True,7,9,77.8,46.25,12.71,1.10,8.66,1.76,1.12,58.64,"37,293",—
+SCSC,"ScanSource, Inc.",lynch,True,3,4,75.0,46.25,12.71,1.10,8.66,1.76,1.12,58.64,"37,293",—
+CW,CURTISS-WRIGHT CORPORATION,piotroski,True,8,9,88.9,508,39.46,7.54,19.11,1.44,1.06,140,"194,554",—
+SBH,"SALLY BEAUTY HOLDINGS, INC.",piotroski,True,8,9,88.9,16.50,8.17,1.83,22.51,2.37,2.27,20.22,1M,—
+CNMD,CONMED CORPORATION,lynch,True,3,4,75.0,41.39,27.41,1.25,4.55,2.14,1.25,33.57,"125,035",—
+CFFN,"CAPITOL FEDERAL FINANCIAL, INC.",piotroski,True,7,9,77.8,6.92,10.03,0.86,8.59,—,8.62,11.15,"355,593",—
+EXTR,"EXTREME NETWORKS, INC.",piotroski,True,8,9,88.9,33.84,109,51.55,47.54,0.93,—,2.14,"509,588",—
+CRCT,"Cricut, Inc.",piotroski,True,8,9,88.9,10.49,29.99,6.64,22.33,2.26,0.69,3.53,"610,441",—
+ULS,UL Solutions Inc.,piotroski,True,7,9,77.8,80.69,50.43,12.98,25.75,1.32,1.29,14.96,"212,056",—
+PBI,PITNEY BOWES INC,piotroski,True,7,9,77.8,15.02,17.88,—,-18.03,0.71,-4.95,—,"967,794",—
+PRLB,"Proto Labs, Inc.",piotroski,True,8,9,88.9,75.84,86.18,2.73,3.15,3.49,0.13,23.46,"42,976",—
+HGTY,"HAGERTY, INC.",piotroski,False,6,9,66.7,15.62,—,—,67.43,—,6.09,—,"155,711",—
+HGTY,"HAGERTY, INC.",greenblatt,False,2,3,66.7,15.62,—,—,67.43,—,6.09,—,"155,711",—
+HGTY,"HAGERTY, INC.",buffett,False,3,6,50.0,15.62,—,—,67.43,—,6.09,—,"155,711",—
+HGTY,"HAGERTY, INC.",lynch,False,1,4,25.0,15.62,—,—,67.43,—,6.09,—,"155,711",—
+HGTY,"HAGERTY, INC.",netnet,False,1,4,25.0,15.62,—,—,67.43,—,6.09,—,"155,711",—
+HGTY,"HAGERTY, INC.",graham,False,1,9,11.1,15.62,—,—,67.43,—,6.09,—,"155,711",—
+HGTY,"HAGERTY, INC.",custom,False,0,0,0.0,15.62,—,—,67.43,—,6.09,—,"155,711",—
+BCRX,"BIOCRYST PHARMACEUTICALS, INC.",greenblatt,False,2,3,66.7,6.80,5.62,—,-221,2.06,-5.32,—,2M,—
+BCRX,"BIOCRYST PHARMACEUTICALS, INC.",lynch,False,2,4,50.0,6.80,5.62,—,-221,2.06,-5.32,—,2M,—
+BCRX,"BIOCRYST PHARMACEUTICALS, INC.",graham,False,4,9,44.4,6.80,5.62,—,-221,2.06,-5.32,—,2M,—
+BCRX,"BIOCRYST PHARMACEUTICALS, INC.",buffett,False,2,6,33.3,6.80,5.62,—,-221,2.06,-5.32,—,2M,—
+BCRX,"BIOCRYST PHARMACEUTICALS, INC.",netnet,False,1,4,25.0,6.80,5.62,—,-221,2.06,-5.32,—,2M,—
+BCRX,"BIOCRYST PHARMACEUTICALS, INC.",custom,False,0,0,0.0,6.80,5.62,—,-221,2.06,-5.32,—,2M,—
+REX,REX AMERICAN RESOURCES CORPORATION,graham,False,6,9,66.7,33.85,13.54,1.84,15.57,5.94,—,32.16,"60,747",—
+REX,REX AMERICAN RESOURCES CORPORATION,piotroski,False,6,9,66.7,33.85,13.54,1.84,15.57,5.94,—,32.16,"60,747",—
+REX,REX AMERICAN RESOURCES CORPORATION,greenblatt,False,2,3,66.7,33.85,13.54,1.84,15.57,5.94,—,32.16,"60,747",—
+REX,REX AMERICAN RESOURCES CORPORATION,buffett,False,3,6,50.0,33.85,13.54,1.84,15.57,5.94,—,32.16,"60,747",—
+REX,REX AMERICAN RESOURCES CORPORATION,netnet,False,1,4,25.0,33.85,13.54,1.84,15.57,5.94,—,32.16,"60,747",—
