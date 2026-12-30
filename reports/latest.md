@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-30 00:31 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-30 06:42 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **38** strategy matches passed.
+Screened **75** companies · **40** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| HNRG | HALLADOR ENERGY CO | greenblatt | ✅ | 100% | 9.69 | 10.09 | 2.63 | 26.20 | 0.81 | 1.55 | 646,460 | — |
-| HNRG | HALLADOR ENERGY CO | piotroski | ✅ | 89% | 9.69 | 10.09 | 2.63 | 26.20 | 0.81 | 1.55 | 646,460 | — |
-| REX | REX AMERICAN RESOURCES CORPO | lynch | ✅ | 75% | 33.84 | 13.54 | 1.84 | 15.57 | 5.94 | — | 182,566 | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | greenblatt | ✅ | 100% | 113 | 12.55 | 3.78 | 37.16 | 3.37 | — | 1M | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | piotroski | ✅ | 89% | 113 | 12.55 | 3.78 | 37.16 | 3.37 | — | 1M | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | buffett | ✅ | 83% | 113 | 12.55 | 3.78 | 37.16 | 3.37 | — | 1M | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | lynch | ✅ | 75% | 113 | 12.55 | 3.78 | 37.16 | 3.37 | — | 1M | — |
+| PSIX | POWER SOLUTIONS INTERNATIONA | greenblatt | ✅ | 100% | 36.08 | 7.30 | 4.66 | 63.82 | 3.15 | 1.38 | 182,571 | — |
+| PSIX | POWER SOLUTIONS INTERNATIONA | piotroski | ✅ | 89% | 36.08 | 7.30 | 4.66 | 63.82 | 3.15 | 1.38 | 182,571 | — |
+| USLM | UNITED STATES LIME & MINERAL | lynch | ✅ | 100% | 103 | 22.00 | 4.68 | 21.29 | 19.27 | 0.08 | 64,040 | — |
+| USLM | UNITED STATES LIME & MINERAL | buffett | ✅ | 83% | 103 | 22.00 | 4.68 | 21.29 | 19.27 | 0.08 | 64,040 | — |
+| LPG | DORIAN LPG LTD. | lynch | ✅ | 100% | 51.26 | 11.29 | 1.92 | 17.00 | 2.67 | 0.64 | 717,164 | — |
+| LPG | DORIAN LPG LTD. | piotroski | ✅ | 89% | 51.26 | 11.29 | 1.92 | 17.00 | 2.67 | 0.64 | 717,164 | — |
+| OTTR | OTTER TAIL CORPORATION | lynch | ✅ | 75% | 72.67 | 11.09 | 1.64 | 14.82 | 2.28 | — | 100,548 | — |
 | MTG | MGIC Investment Corp | lynch | ✅ | 75% | 26.34 | 8.39 | 1.20 | 14.34 | — | 0.29 | 2M | — |
-| TREE | LendingTree, Inc. | greenblatt | ✅ | 100% | 36.03 | 3.34 | 1.77 | 52.76 | 1.67 | 1.98 | 148,007 | — |
-| IBP | Installed Building Products, | piotroski | ✅ | 89% | 200 | 20.60 | 7.70 | 37.39 | 3.03 | 1.91 | 273,025 | — |
-| IBP | Installed Building Products, | lynch | ✅ | 75% | 200 | 20.60 | 7.70 | 37.39 | 3.03 | 1.91 | 273,025 | — |
-| OTEX | OPEN TEXT CORP | piotroski | ✅ | 100% | 21.82 | 8.46 | 1.36 | 16.02 | 0.81 | — | 1M | — |
-| OTEX | OPEN TEXT CORP | lynch | ✅ | 75% | 21.82 | 8.46 | 1.36 | 16.02 | 0.81 | — | 1M | — |
-| FICO | Fair Isaac Corp | piotroski | ✅ | 89% | 630 | 17.34 | — | -21.56 | 0.99 | -1.54 | 285,273 | — |
-| FICO | Fair Isaac Corp | lynch | ✅ | 75% | 630 | 17.34 | — | -21.56 | 0.99 | -1.54 | 285,273 | — |
-| PLNT | PLANET FITNESS, INC. | piotroski | ✅ | 78% | 54.80 | — | — | -45.38 | 2.11 | — | 844,533 | — |
-| FSS | FEDERAL SIGNAL CORPORATION | lynch | ✅ | 75% | 122 | 30.53 | 5.45 | 17.84 | 3.02 | 0.73 | 187,607 | — |
-| CSTM | Constellium SE | piotroski | ✅ | 100% | 20.99 | 10.93 | 3.13 | 28.68 | 1.29 | 4.60 | 1M | — |
-| LOGI | LOGITECH INTERNATIONAL S.A. | buffett | ✅ | 83% | 100 | 20.84 | 6.70 | 32.16 | 2.22 | 0.74 | 293,242 | — |
-| LOGI | LOGITECH INTERNATIONAL S.A. | piotroski | ✅ | 78% | 100 | 20.84 | 6.70 | 32.16 | 2.22 | 0.74 | 293,242 | — |
-| KALU | KAISER ALUMINUM CORPORATION | piotroski | ✅ | 78% | 107 | 15.81 | 2.15 | 13.62 | 2.95 | 2.10 | 86,851 | — |
-| KALU | KAISER ALUMINUM CORPORATION | lynch | ✅ | 75% | 107 | 15.81 | 2.15 | 13.62 | 2.95 | 2.10 | 86,851 | — |
-| TXT | TEXTRON INC | piotroski | ✅ | 89% | 81.39 | 15.93 | 1.86 | 11.70 | — | 1.30 | 2M | — |
-| TXT | TEXTRON INC | lynch | ✅ | 75% | 81.39 | 15.93 | 1.86 | 11.70 | — | 1.30 | 2M | — |
-| ECG | Everus Construction Group, I | lynch | ✅ | 75% | 92.39 | 23.39 | 7.50 | 32.04 | 1.76 | 1.74 | 335,502 | — |
-| FHN | FIRST HORIZON CORP | piotroski | ✅ | 78% | 20.35 | 10.88 | 1.18 | 11.10 | — | 8.45 | 4M | — |
-| SWX | Southwest Gas Holdings, Inc. | piotroski | ✅ | 78% | 82.84 | 13.62 | 1.51 | 11.10 | 1.28 | — | 314,552 | — |
-| PLUS | ePlus inc. | piotroski | ✅ | 78% | 108 | 21.45 | 2.66 | 12.41 | 2.24 | 0.68 | 178,192 | — |
-| WCC | WESCO International, Inc. | lynch | ✅ | 75% | 322 | 24.67 | 3.17 | 12.72 | 2.20 | 2.28 | 266,968 | — |
-| NBIX | NEUROCRINE BIOSCIENCES, INC. | piotroski | ✅ | 78% | 163 | 34.96 | 5.14 | 14.71 | 3.39 | 0.42 | 594,202 | — |
-| DRS | Leonardo DRS, Inc. | piotroski | ✅ | 89% | 37.82 | 36.72 | 3.72 | 10.18 | 1.89 | — | 1M | — |
-| WOR | WORTHINGTON ENTERPRISES, INC | piotroski | ✅ | 89% | 66.33 | 21.12 | 3.21 | 15.20 | 2.37 | 0.80 | 136,148 | — |
-| JJSF | J&J SNACK FOODS CORP. | piotroski | ✅ | 78% | 89.88 | 23.78 | 1.87 | 7.84 | 2.29 | — | 144,767 | — |
-| AMCX | AMC Global Media Inc. | piotroski | ✅ | 78% | 9.34 | 5.63 | 0.54 | 9.11 | 1.67 | 2.98 | 303,685 | — |
-| AIOT | POWERFLEET, INC. | piotroski | ✅ | 78% | 1.51 | — | 0.42 | -4.32 | 1.13 | 1.00 | 2M | — |
-| CHRW | C.H. Robinson Worldwide, Inc | piotroski | ✅ | 78% | 146 | 30.32 | 9.64 | 31.81 | 1.53 | 1.74 | 718,015 | — |
-| HII | HUNTINGTON INGALLS INDUSTRIE | piotroski | ✅ | 100% | 323 | 21.02 | 2.51 | 11.93 | 1.13 | 1.51 | 321,328 | — |
-| CGNX | COGNEX CORP | piotroski | ✅ | 89% | 48.99 | 72.04 | 5.56 | 7.67 | 3.80 | 0.35 | 1M | — |
-| DKNG | DRAFTKINGS INC. | piotroski | ✅ | 89% | 17.90 | — | 14.06 | 0.59 | 1.03 | 6.18 | 6M | — |
-| CALX | Calix, Inc | piotroski | ✅ | 78% | 36.81 | 142 | 2.97 | 2.08 | 4.24 | 0.23 | 456,132 | — |
-| PRLB | Proto Labs, Inc. | piotroski | ✅ | 89% | 75.71 | 86.03 | 2.72 | 3.15 | 3.49 | 0.13 | 107,546 | — |
-| ADT | ADT Inc. | piotroski | ✅ | 89% | 9.99 | — | — | 15.77 | 0.93 | 3.19 | 3M | — |
-| HNRG | HALLADOR ENERGY CO | lynch | ▫️ | 25% | 9.69 | 10.09 | 2.63 | 26.20 | 0.81 | 1.55 | 646,460 | — |
-| HNRG | HALLADOR ENERGY CO | netnet | ▫️ | 25% | 9.69 | 10.09 | 2.63 | 26.20 | 0.81 | 1.55 | 646,460 | — |
-| HNRG | HALLADOR ENERGY CO | graham | ▫️ | 22% | 9.69 | 10.09 | 2.63 | 26.20 | 0.81 | 1.55 | 646,460 | — |
-| HNRG | HALLADOR ENERGY CO | buffett | ▫️ | 17% | 9.69 | 10.09 | 2.63 | 26.20 | 0.81 | 1.55 | 646,460 | — |
-| HNRG | HALLADOR ENERGY CO | custom | ▫️ | 0% | 9.69 | 10.09 | 2.63 | 26.20 | 0.81 | 1.55 | 646,460 | — |
-| REX | REX AMERICAN RESOURCES CORPO | graham | ▫️ | 67% | 33.84 | 13.54 | 1.84 | 15.57 | 5.94 | — | 182,566 | — |
-| REX | REX AMERICAN RESOURCES CORPO | piotroski | ▫️ | 67% | 33.84 | 13.54 | 1.84 | 15.57 | 5.94 | — | 182,566 | — |
-| REX | REX AMERICAN RESOURCES CORPO | greenblatt | ▫️ | 67% | 33.84 | 13.54 | 1.84 | 15.57 | 5.94 | — | 182,566 | — |
-| REX | REX AMERICAN RESOURCES CORPO | buffett | ▫️ | 50% | 33.84 | 13.54 | 1.84 | 15.57 | 5.94 | — | 182,566 | — |
-| REX | REX AMERICAN RESOURCES CORPO | netnet | ▫️ | 25% | 33.84 | 13.54 | 1.84 | 15.57 | 5.94 | — | 182,566 | — |
-| REX | REX AMERICAN RESOURCES CORPO | custom | ▫️ | 0% | 33.84 | 13.54 | 1.84 | 15.57 | 5.94 | — | 182,566 | — |
-| MTG | MGIC Investment Corp | graham | ▫️ | 78% | 26.34 | 8.39 | 1.20 | 14.34 | — | 0.29 | 2M | — |
+| IPAR | INTERPARFUMS, INC. | buffett | ✅ | 83% | 123 | 23.44 | 4.48 | 19.12 | 2.99 | — | 109,249 | — |
+| IPAR | INTERPARFUMS, INC. | lynch | ✅ | 75% | 123 | 23.44 | 4.48 | 19.12 | 2.99 | — | 109,249 | — |
+| AREC | AMERICAN RESOURCES CORPORATI | greenblatt | ✅ | 100% | 1.81 | 2.87 | 1.67 | 58.44 | 2.19 | 0.80 | 5M | — |
+| INOD | INNODATA INC. | lynch | ✅ | 75% | 29.81 | 32.40 | 9.74 | 30.03 | 2.68 | 0.57 | 717,797 | — |
+| UHS | UNIVERSAL HEALTH SERVICES, I | piotroski | ✅ | 89% | 198 | 8.58 | 1.76 | 20.46 | 1.05 | — | 716,506 | — |
+| LII | LENNOX INTERNATIONAL INC | lynch | ✅ | 75% | 353 | 15.50 | 10.75 | 69.28 | 1.60 | 2.51 | 388,351 | — |
+| WLDN | WILLDAN GROUP, INC. | piotroski | ✅ | 78% | 74.21 | 21.26 | 3.67 | 17.24 | 1.56 | 0.79 | 142,441 | — |
+| IT | Gartner, Inc. | lynch | ✅ | 75% | 177 | 18.33 | 41.81 | 228 | 1.00 | 24.27 | 364,668 | — |
+| AGX | ARGAN INC | lynch | ✅ | 75% | 362 | 37.21 | 11.09 | 29.80 | 1.59 | 1.57 | 207,020 | — |
+| WWD | WOODWARD, INC. | piotroski | ✅ | 78% | 369 | 38.92 | 9.25 | 23.77 | 2.04 | 1.19 | 333,212 | — |
+| DRVN | Driven Brands Holdings Inc. | piotroski | ✅ | 78% | 11.96 | 14.07 | 2.55 | 18.27 | 0.75 | 4.42 | 1M | — |
+| EHC | Encompass Health Corporation | piotroski | ✅ | 100% | 127 | 22.89 | 5.31 | 23.22 | 1.08 | 1.56 | 822,474 | — |
+| HLIO | HELIOS TECHNOLOGIES, INC. | piotroski | ✅ | 100% | 45.36 | 31.28 | 1.62 | 5.20 | 2.90 | 0.63 | 242,672 | — |
+| HLIO | HELIOS TECHNOLOGIES, INC. | lynch | ✅ | 75% | 45.36 | 31.28 | 1.62 | 5.20 | 2.90 | 0.63 | 242,672 | — |
+| CFFN | CAPITOL FEDERAL FINANCIAL, I | piotroski | ✅ | 78% | 6.93 | 10.04 | 0.86 | 8.59 | — | 8.62 | 972,753 | — |
+| EXTR | EXTREME NETWORKS, INC. | piotroski | ✅ | 89% | 34.62 | 112 | 52.74 | 47.54 | 0.93 | — | 2M | — |
+| NMRK | NEWMARK GROUP, INC. | piotroski | ✅ | 89% | 10.87 | 15.99 | 1.88 | 8.63 | 1.05 | 2.24 | 1M | — |
+| III | Information Services Group I | piotroski | ✅ | 78% | 6.23 | 32.79 | 3.31 | 9.87 | 2.34 | 1.23 | 85,582 | — |
+| IEX | IDEX CORP | piotroski | ✅ | 78% | 232 | 36.15 | 4.33 | 12.00 | 2.86 | 0.72 | 612,517 | — |
+| VVX | V2X, Inc. | piotroski | ✅ | 100% | 76.97 | 31.42 | 2.26 | 7.18 | 1.22 | 2.02 | 229,915 | — |
+| SCI | SERVICE CORPORATION INTERNAT | piotroski | ✅ | 78% | 75.29 | 19.81 | 6.56 | 33.12 | 0.55 | — | 745,910 | — |
+| ARLO | ARLO TECHNOLOGIES, INC. | piotroski | ✅ | 78% | 14.67 | 105 | 12.64 | 11.68 | 1.51 | 1.43 | 702,406 | — |
+| SGRY | Surgery Partners, Inc. | piotroski | ✅ | 78% | 27.69 | — | 2.06 | -4.55 | 1.87 | — | 1M | — |
+| ENR | ENERGIZER HOLDINGS, INC. | piotroski | ✅ | 78% | 27.12 | 16.24 | 7.03 | 43.30 | 2.24 | 15.52 | 516,682 | — |
+| HRL | Hormel Foods Corporation | piotroski | ✅ | 78% | 18.81 | 20.45 | 1.31 | 6.41 | 1.97 | 0.69 | 4M | — |
+| PBI | PITNEY BOWES INC | piotroski | ✅ | 78% | 14.96 | 17.81 | — | -18.03 | 0.71 | -4.95 | 1M | — |
+| ARKO | ARKO Corp. | piotroski | ✅ | 78% | 3.45 | 23.00 | 1.48 | 8.51 | 1.66 | 11.85 | 613,207 | — |
+| CTRI | Centuri Holdings, Inc. | piotroski | ✅ | 78% | 25.18 | 101 | 2.60 | 2.57 | 1.78 | 1.75 | 3M | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | graham | ▫️ | 67% | 113 | 12.55 | 3.78 | 37.16 | 3.37 | — | 1M | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | netnet | ▫️ | 25% | 113 | 12.55 | 3.78 | 37.16 | 3.37 | — | 1M | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | custom | ▫️ | 0% | 113 | 12.55 | 3.78 | 37.16 | 3.37 | — | 1M | — |
+| PSIX | POWER SOLUTIONS INTERNATIONA | graham | ▫️ | 56% | 36.08 | 7.30 | 4.66 | 63.82 | 3.15 | 1.38 | 182,571 | — |
+| PSIX | POWER SOLUTIONS INTERNATIONA | netnet | ▫️ | 50% | 36.08 | 7.30 | 4.66 | 63.82 | 3.15 | 1.38 | 182,571 | — |
+| PSIX | POWER SOLUTIONS INTERNATIONA | buffett | ▫️ | 33% | 36.08 | 7.30 | 4.66 | 63.82 | 3.15 | 1.38 | 182,571 | — |
+| PSIX | POWER SOLUTIONS INTERNATIONA | lynch | ▫️ | 25% | 36.08 | 7.30 | 4.66 | 63.82 | 3.15 | 1.38 | 182,571 | — |
+| PSIX | POWER SOLUTIONS INTERNATIONA | custom | ▫️ | 0% | 36.08 | 7.30 | 4.66 | 63.82 | 3.15 | 1.38 | 182,571 | — |
+| USLM | UNITED STATES LIME & MINERAL | piotroski | ▫️ | 67% | 103 | 22.00 | 4.68 | 21.29 | 19.27 | 0.08 | 64,040 | — |
+| USLM | UNITED STATES LIME & MINERAL | greenblatt | ▫️ | 67% | 103 | 22.00 | 4.68 | 21.29 | 19.27 | 0.08 | 64,040 | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
