@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-30 14:51 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-30 21:02 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **31** strategy matches passed.
+Screened **75** companies · **37** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | greenblatt | ✅ | 100% | 25.46 | 8.35 | 2.01 | 24.09 | 2.39 | 0.33 | 23,014 | — |
-| KRP | Kimbell Royalty Partners, LP | piotroski | ✅ | 78% | 13.36 | — | — | — | 8.64 | — | 29,514 | — |
-| ERIE | ERIE INDEMNITY COMPANY | buffett | ✅ | 100% | 255 | — | — | 24.50 | 1.27 | 0.47 | 94,238 | — |
-| LPG | DORIAN LPG LTD. | lynch | ✅ | 100% | 51.30 | 11.30 | 1.92 | 17.00 | 2.67 | 0.64 | 21,742 | — |
-| LPG | DORIAN LPG LTD. | piotroski | ✅ | 89% | 51.30 | 11.30 | 1.92 | 17.00 | 2.67 | 0.64 | 21,742 | — |
-| RUSHA | RUSH ENTERPRISES, INC | lynch | ✅ | 75% | 42.98 | 13.14 | 1.57 | 11.97 | 1.40 | — | 5,779 | — |
-| CG | Carlyle Group Inc. | lynch | ✅ | 75% | 36.94 | 16.94 | 1.94 | 11.46 | — | 3.13 | 48,711 | — |
-| ECG | Everus Construction Group, I | lynch | ✅ | 75% | 93.06 | 23.56 | 7.55 | 32.04 | 1.76 | 1.74 | 12,552 | — |
-| M | Macy's, Inc. | piotroski | ✅ | 89% | 17.84 | 7.69 | 1.01 | 13.21 | 1.49 | — | 7M | — |
-| EGP | EastGroup Properties, Inc. | piotroski | ✅ | 78% | 202 | 41.51 | 3.05 | 7.36 | — | 0.55 | 271,201 | — |
-| EGP | EastGroup Properties, Inc. | lynch | ✅ | 75% | 202 | 41.51 | 3.05 | 7.36 | — | 0.55 | 271,201 | — |
-| SIG | SIGNET JEWELERS LIMITED | piotroski | ✅ | 89% | 92.80 | 13.11 | 1.96 | 14.97 | 1.60 | 2.03 | 50,945 | — |
-| NBIX | NEUROCRINE BIOSCIENCES, INC. | piotroski | ✅ | 78% | 163 | 34.97 | 5.15 | 14.71 | 3.39 | 0.42 | 21,834 | — |
-| BCO | BRINK’S CO | piotroski | ✅ | 78% | 134 | 28.53 | 20.48 | 71.91 | 1.51 | 24.96 | 18,124 | — |
-| RNST | RENASANT CORP | lynch | ✅ | 75% | 33.23 | 16.05 | 0.75 | 4.67 | — | 5.89 | 10,149 | — |
-| EXTR | EXTREME NETWORKS, INC. | piotroski | ✅ | 89% | 35.34 | 114 | 53.84 | 47.54 | 0.93 | — | 140,494 | — |
-| QTWO | Q2 Holdings, Inc. | piotroski | ✅ | 78% | 60.00 | 75.00 | 5.90 | 7.86 | 1.02 | 0.93 | 5,367 | — |
-| DSP | Viant Technology Inc. | piotroski | ✅ | 78% | 9.41 | 26.14 | 7.67 | 10.17 | 2.40 | 2.26 | 287,130 | — |
-| ASYS | AMTECH SYSTEMS, INC. | piotroski | ✅ | 78% | 13.57 | 54.30 | 1.84 | 3.45 | 5.31 | 0.35 | 11,388 | — |
-| ASYS | AMTECH SYSTEMS, INC. | lynch | ✅ | 75% | 13.57 | 54.30 | 1.84 | 3.45 | 5.31 | 0.35 | 11,388 | — |
-| SONO | SONOS, INC. | piotroski | ✅ | 78% | 20.05 | 27.47 | 6.33 | 23.12 | 1.50 | 1.42 | 1M | — |
-| SLGN | SILGAN HOLDINGS INC | piotroski | ✅ | 78% | 37.99 | 14.07 | 1.78 | 12.68 | 1.22 | — | 4,925 | — |
-| ARKO | ARKO Corp. | piotroski | ✅ | 78% | 3.39 | 22.60 | 1.46 | 8.51 | 1.66 | 11.85 | 8,107 | — |
-| PRLB | Proto Labs, Inc. | piotroski | ✅ | 89% | 76.19 | 86.59 | 2.74 | 3.15 | 3.49 | 0.13 | 3,464 | — |
-| TRLV | TRULIEVE CANNABIS CORP. | piotroski | ✅ | 89% | 8.17 | — | 1.37 | -10.70 | 4.43 | 1.36 | 3M | — |
-| CTRI | Centuri Holdings, Inc. | piotroski | ✅ | 78% | 25.01 | 100 | 2.59 | 2.57 | 1.78 | 1.75 | 9,350 | — |
-| Z | ZILLOW GROUP, INC. | piotroski | ✅ | 89% | 26.83 | 298 | 1.40 | 0.47 | 3.13 | 0.16 | 206,603 | — |
-| LILA | Liberty Latin America Ltd. | piotroski | ✅ | 78% | 10.48 | — | 3.76 | -110 | 1.14 | 20.09 | 180,268 | — |
-| ORN | ORION GROUP HOLDINGS, INC. | piotroski | ✅ | 78% | 7.29 | 122 | 1.82 | 1.56 | 1.36 | 1.61 | 4,156 | — |
-| MNRO | MONRO, INC. | piotroski | ✅ | 78% | 7.31 | 244 | 0.37 | 0.37 | 0.46 | 1.65 | 1M | — |
-| TDAY | USA TODAY CO., INC. | piotroski | ✅ | 78% | 6.03 | 603 | 5.67 | 1.13 | 0.75 | 10.85 | 1M | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | buffett | ▫️ | 67% | 25.46 | 8.35 | 2.01 | 24.09 | 2.39 | 0.33 | 23,014 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | piotroski | ▫️ | 67% | 25.46 | 8.35 | 2.01 | 24.09 | 2.39 | 0.33 | 23,014 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | graham | ▫️ | 56% | 25.46 | 8.35 | 2.01 | 24.09 | 2.39 | 0.33 | 23,014 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | lynch | ▫️ | 50% | 25.46 | 8.35 | 2.01 | 24.09 | 2.39 | 0.33 | 23,014 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | netnet | ▫️ | 50% | 25.46 | 8.35 | 2.01 | 24.09 | 2.39 | 0.33 | 23,014 | — |
-| AMSC | AMERICAN SUPERCONDUCTOR CORP | custom | ▫️ | 0% | 25.46 | 8.35 | 2.01 | 24.09 | 2.39 | 0.33 | 23,014 | — |
-| KRP | Kimbell Royalty Partners, LP | graham | ▫️ | 33% | 13.36 | — | — | — | 8.64 | — | 29,514 | — |
-| KRP | Kimbell Royalty Partners, LP | greenblatt | ▫️ | 33% | 13.36 | — | — | — | 8.64 | — | 29,514 | — |
-| KRP | Kimbell Royalty Partners, LP | lynch | ▫️ | 25% | 13.36 | — | — | — | 8.64 | — | 29,514 | — |
-| KRP | Kimbell Royalty Partners, LP | netnet | ▫️ | 25% | 13.36 | — | — | — | 8.64 | — | 29,514 | — |
-| KRP | Kimbell Royalty Partners, LP | buffett | ▫️ | 17% | 13.36 | — | — | — | 8.64 | — | 29,514 | — |
-| KRP | Kimbell Royalty Partners, LP | custom | ▫️ | 0% | 13.36 | — | — | — | 8.64 | — | 29,514 | — |
-| ERIE | ERIE INDEMNITY COMPANY | greenblatt | ▫️ | 67% | 255 | — | — | 24.50 | 1.27 | 0.47 | 94,238 | — |
-| ERIE | ERIE INDEMNITY COMPANY | graham | ▫️ | 56% | 255 | — | — | 24.50 | 1.27 | 0.47 | 94,238 | — |
-| ERIE | ERIE INDEMNITY COMPANY | lynch | ▫️ | 50% | 255 | — | — | 24.50 | 1.27 | 0.47 | 94,238 | — |
-| ERIE | ERIE INDEMNITY COMPANY | piotroski | ▫️ | 44% | 255 | — | — | 24.50 | 1.27 | 0.47 | 94,238 | — |
-| ERIE | ERIE INDEMNITY COMPANY | netnet | ▫️ | 25% | 255 | — | — | 24.50 | 1.27 | 0.47 | 94,238 | — |
-| ERIE | ERIE INDEMNITY COMPANY | custom | ▫️ | 0% | 255 | — | — | 24.50 | 1.27 | 0.47 | 94,238 | — |
-| LPG | DORIAN LPG LTD. | graham | ▫️ | 67% | 51.30 | 11.30 | 1.92 | 17.00 | 2.67 | 0.64 | 21,742 | — |
+| UCFIW | CN Healthy Food Tech Group C | greenblatt | ✅ | 100% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | netnet | ✅ | 100% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| SBC | SBC Medical Group Holdings I | lynch | ✅ | 75% | 6.01 | 12.02 | 2.49 | 20.54 | 3.78 | 0.47 | 128,182 | — |
+| XPEL | XPEL, INC. | buffett | ✅ | 100% | 35.03 | 18.94 | 3.46 | 18.28 | 3.25 | 0.35 | 219,518 | — |
+| XPEL | XPEL, INC. | lynch | ✅ | 100% | 35.03 | 18.94 | 3.46 | 18.28 | 3.25 | 0.35 | 219,518 | — |
+| BMI | BADGER METER, INC. | buffett | ✅ | 83% | 159 | 33.16 | 6.59 | 19.86 | 3.36 | — | 152,199 | — |
+| AMG | AFFILIATED MANAGERS GROUP, I | buffett | ✅ | 83% | 373 | 16.38 | 3.80 | 22.13 | — | 1.48 | 179,938 | — |
+| AMG | AFFILIATED MANAGERS GROUP, I | piotroski | ✅ | 78% | 373 | 16.38 | 3.80 | 22.13 | — | 1.48 | 179,938 | — |
+| AMG | AFFILIATED MANAGERS GROUP, I | lynch | ✅ | 75% | 373 | 16.38 | 3.80 | 22.13 | — | 1.48 | 179,938 | — |
+| HBANP | Huntington Bancshares Incorp | lynch | ✅ | 75% | 14.80 | 10.65 | 0.91 | 9.08 | — | 8.25 | 99,816 | — |
+| KTB | KONTOOR BRANDS, INC. | lynch | ✅ | 75% | 69.99 | 17.28 | 6.95 | 40.27 | 1.82 | 3.57 | 776,452 | — |
+| LEVI | LEVI STRAUSS & CO | piotroski | ✅ | 78% | 21.53 | 14.85 | 3.78 | 25.37 | 1.55 | 2.01 | 2M | — |
+| VISN | Vistance Networks, Inc. | greenblatt | ✅ | 100% | 4.67 | 0.48 | — | -227 | 3.88 | -9.06 | 3M | — |
+| FTDR | Frontdoor, Inc. | piotroski | ✅ | 89% | 86.97 | 25.43 | 26.77 | 105 | 1.55 | — | 329,431 | — |
+| FTDR | Frontdoor, Inc. | buffett | ✅ | 83% | 86.97 | 25.43 | 26.77 | 105 | 1.55 | — | 329,431 | — |
+| AGX | ARGAN INC | lynch | ✅ | 75% | 362 | 37.21 | 11.09 | 29.80 | 1.59 | 1.57 | 207,020 | — |
+| CG | Carlyle Group Inc. | lynch | ✅ | 75% | 36.30 | 16.65 | 1.91 | 11.46 | — | 3.13 | 2M | — |
+| TRN | TRINITY INDUSTRIES INC | greenblatt | ✅ | 100% | 28.16 | 9.23 | 2.17 | 23.50 | — | 6.76 | 500,052 | — |
+| TRN | TRINITY INDUSTRIES INC | piotroski | ✅ | 78% | 28.16 | 9.23 | 2.17 | 23.50 | — | 6.76 | 500,052 | — |
+| LNC | LINCOLN NATIONAL CORPORATION | lynch | ✅ | 75% | 38.94 | 6.68 | 0.66 | 10.79 | — | 37.25 | 792,989 | — |
+| INVH | Invitation Homes Inc. | piotroski | ✅ | 78% | 27.53 | 28.68 | 1.77 | 6.17 | — | 0.96 | 4M | — |
+| OSW | OneSpaWorld Holdings Limited | piotroski | ✅ | 78% | 30.00 | 43.48 | 5.73 | 13.20 | 1.91 | 0.30 | 551,449 | — |
+| SSRM | SSR MINING INC. | piotroski | ✅ | 78% | 22.66 | 12.25 | 1.40 | 11.28 | 2.08 | 0.51 | 1M | — |
+| SIG | SIGNET JEWELERS LIMITED | piotroski | ✅ | 89% | 92.66 | 13.09 | 1.96 | 14.97 | 1.60 | 2.03 | 557,890 | — |
+| GRC | The Gorman-Rupp Company | piotroski | ✅ | 89% | 67.61 | 33.47 | 4.29 | 12.78 | 2.37 | 1.07 | 43,583 | — |
+| ACTG | ACACIA RESEARCH CORP | piotroski | ✅ | 89% | 4.00 | 18.18 | 0.72 | 3.99 | 9.18 | 0.34 | 133,281 | — |
+| SCI | SERVICE CORPORATION INTERNAT | piotroski | ✅ | 78% | 74.90 | 19.71 | 6.52 | 33.12 | 0.55 | — | 531,849 | — |
+| KOP | KOPPERS HOLDINGS INC. | piotroski | ✅ | 89% | 30.87 | 11.27 | 1.10 | 9.76 | 2.94 | 2.29 | 190,214 | — |
+| TRU | TransUnion | piotroski | ✅ | 100% | 71.89 | 30.99 | 3.18 | 10.26 | 1.75 | 1.48 | 1M | — |
+| FLS | FLOWSERVE CORP | piotroski | ✅ | 78% | 82.40 | 31.21 | 4.93 | 15.80 | 2.03 | — | 436,350 | — |
+| ARLO | ARLO TECHNOLOGIES, INC. | piotroski | ✅ | 78% | 14.71 | 105 | 12.68 | 11.68 | 1.51 | 1.43 | 398,340 | — |
+| FUL | FULLER H B CO | piotroski | ✅ | 78% | 46.71 | 16.99 | 1.29 | 7.59 | 1.70 | 1.59 | 849,180 | — |
+| MCS | MARCUS CORP | piotroski | ✅ | 78% | 25.00 | 61.62 | 1.71 | 2.77 | 0.40 | — | 96,844 | — |
+| SPH | SUBURBAN PROPANE PARTNERS LP | piotroski | ✅ | 78% | 18.34 | 11.32 | — | — | 0.64 | — | 188,560 | — |
+| RRX | REGAL REXNORD CORP | piotroski | ✅ | 78% | 170 | 40.56 | 1.66 | 4.08 | 2.15 | — | 683,847 | — |
+| CTRI | Centuri Holdings, Inc. | piotroski | ✅ | 78% | 25.18 | 101 | 2.60 | 2.57 | 1.78 | 1.75 | 3M | — |
+| ADNT | Adient plc | piotroski | ✅ | 78% | 14.16 | — | 0.67 | -1.04 | 1.09 | — | 611,874 | — |
+| UCFIW | CN Healthy Food Tech Group C | graham | ▫️ | 56% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | piotroski | ▫️ | 44% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | buffett | ▫️ | 33% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | lynch | ▫️ | 25% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| UCFIW | CN Healthy Food Tech Group C | custom | ▫️ | 0% | 0.09 | 0.53 | 0.22 | 42.33 | 1.50 | 1.25 | 147,751 | — |
+| SBC | SBC Medical Group Holdings I | buffett | ▫️ | 67% | 6.01 | 12.02 | 2.49 | 20.54 | 3.78 | 0.47 | 128,182 | — |
+| SBC | SBC Medical Group Holdings I | greenblatt | ▫️ | 67% | 6.01 | 12.02 | 2.49 | 20.54 | 3.78 | 0.47 | 128,182 | — |
+| SBC | SBC Medical Group Holdings I | graham | ▫️ | 56% | 6.01 | 12.02 | 2.49 | 20.54 | 3.78 | 0.47 | 128,182 | — |
+| SBC | SBC Medical Group Holdings I | netnet | ▫️ | 50% | 6.01 | 12.02 | 2.49 | 20.54 | 3.78 | 0.47 | 128,182 | — |
+| SBC | SBC Medical Group Holdings I | piotroski | ▫️ | 44% | 6.01 | 12.02 | 2.49 | 20.54 | 3.78 | 0.47 | 128,182 | — |
+| SBC | SBC Medical Group Holdings I | custom | ▫️ | 0% | 6.01 | 12.02 | 2.49 | 20.54 | 3.78 | 0.47 | 128,182 | — |
+| MGY | Magnolia Oil & Gas Corp | piotroski | ▫️ | 67% | 22.36 | 12.76 | 2.08 | 16.27 | 1.54 | — | 1M | — |
+| MGY | Magnolia Oil & Gas Corp | buffett | ▫️ | 50% | 22.36 | 12.76 | 2.08 | 16.27 | 1.54 | — | 1M | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
