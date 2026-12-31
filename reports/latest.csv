@@ -1,51 +1,51 @@
 ticker,name,strategy,passed,score,max_score,score_pct,price,pe_ratio,pb_ratio,roe_pct,current_ratio,debt_to_equity,graham_number,avg_volume,backtest_edge_pct
-UCFIW,CN Healthy Food Tech Group Corp.,greenblatt,True,3,3,100.0,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-UCFIW,CN Healthy Food Tech Group Corp.,netnet,True,4,4,100.0,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-SBC,SBC Medical Group Holdings Incorporated,lynch,True,3,4,75.0,6.01,12.02,2.49,20.54,3.78,0.47,5.21,"128,182",—
-XPEL,"XPEL, INC.",buffett,True,6,6,100.0,35.03,18.94,3.46,18.28,3.25,0.35,20.53,"219,518",—
-XPEL,"XPEL, INC.",lynch,True,4,4,100.0,35.03,18.94,3.46,18.28,3.25,0.35,20.53,"219,518",—
-BMI,"BADGER METER, INC.",buffett,True,5,6,83.3,159,33.16,6.59,19.86,3.36,—,50.99,"152,199",—
-AMG,"AFFILIATED MANAGERS GROUP, INC.",buffett,True,5,6,83.3,373,16.38,3.80,22.13,—,1.48,224,"179,938",—
-AMG,"AFFILIATED MANAGERS GROUP, INC.",piotroski,True,7,9,77.8,373,16.38,3.80,22.13,—,1.48,224,"179,938",—
-AMG,"AFFILIATED MANAGERS GROUP, INC.",lynch,True,3,4,75.0,373,16.38,3.80,22.13,—,1.48,224,"179,938",—
-HBANP,Huntington Bancshares Incorporated,lynch,True,3,4,75.0,14.80,10.65,0.91,9.08,—,8.25,22.49,"99,816",—
-KTB,"KONTOOR BRANDS, INC.",lynch,True,3,4,75.0,69.99,17.28,6.95,40.27,1.82,3.57,30.29,"776,452",—
-LEVI,LEVI STRAUSS & CO,piotroski,True,7,9,77.8,21.53,14.85,3.78,25.37,1.55,2.01,13.64,2M,—
-VISN,"Vistance Networks, Inc.",greenblatt,True,3,3,100.0,4.67,0.48,—,-227,3.88,-9.06,—,3M,—
-FTDR,"Frontdoor, Inc.",piotroski,True,8,9,88.9,86.97,25.43,26.77,105,1.55,—,15.81,"329,431",—
-FTDR,"Frontdoor, Inc.",buffett,True,5,6,83.3,86.97,25.43,26.77,105,1.55,—,15.81,"329,431",—
-AGX,ARGAN INC,lynch,True,3,4,75.0,362,37.21,11.09,29.80,1.59,1.57,84.62,"207,020",—
-CG,Carlyle Group Inc.,lynch,True,3,4,75.0,36.30,16.65,1.91,11.46,—,3.13,30.55,2M,—
-TRN,TRINITY INDUSTRIES INC,greenblatt,True,3,3,100.0,28.16,9.23,2.17,23.50,—,6.76,29.86,"500,052",—
-TRN,TRINITY INDUSTRIES INC,piotroski,True,7,9,77.8,28.16,9.23,2.17,23.50,—,6.76,29.86,"500,052",—
-LNC,LINCOLN NATIONAL CORPORATION,lynch,True,3,4,75.0,38.94,6.68,0.66,10.79,—,37.25,87.69,"792,989",—
-INVH,Invitation Homes Inc.,piotroski,True,7,9,77.8,27.53,28.68,1.77,6.17,—,0.96,18.32,4M,—
-OSW,OneSpaWorld Holdings Limited,piotroski,True,7,9,77.8,30.00,43.48,5.73,13.20,1.91,0.30,9.01,"551,449",—
-SSRM,SSR MINING INC.,piotroski,True,7,9,77.8,22.66,12.25,1.40,11.28,2.08,0.51,25.94,1M,—
-SIG,SIGNET JEWELERS LIMITED,piotroski,True,8,9,88.9,92.66,13.09,1.96,14.97,1.60,2.03,86.77,"557,890",—
-GRC,The Gorman-Rupp Company,piotroski,True,8,9,88.9,67.61,33.47,4.29,12.78,2.37,1.07,26.77,"43,583",—
-ACTG,ACACIA RESEARCH CORP,piotroski,True,8,9,88.9,4.00,18.18,0.72,3.99,9.18,0.34,5.26,"133,281",—
-SCI,SERVICE CORPORATION INTERNATIONAL,piotroski,True,7,9,77.8,74.90,19.71,6.52,33.12,0.55,—,31.33,"531,849",—
-KOP,KOPPERS HOLDINGS INC.,piotroski,True,8,9,88.9,30.87,11.27,1.10,9.76,2.94,2.29,41.64,"190,214",—
-TRU,TransUnion,piotroski,True,9,9,100.0,71.89,30.99,3.18,10.26,1.75,1.48,34.33,1M,—
-FLS,FLOWSERVE CORP,piotroski,True,7,9,77.8,82.40,31.21,4.93,15.80,2.03,—,31.52,"436,350",—
-ARLO,"ARLO TECHNOLOGIES, INC.",piotroski,True,7,9,77.8,14.71,105,12.68,11.68,1.51,1.43,1.91,"398,340",—
-FUL,FULLER H B CO,piotroski,True,7,9,77.8,46.71,16.99,1.29,7.59,1.70,1.59,47.32,"849,180",—
-MCS,MARCUS CORP,piotroski,True,7,9,77.8,25.00,61.62,1.71,2.77,0.40,—,11.55,"96,844",—
-SPH,SUBURBAN PROPANE PARTNERS LP,piotroski,True,7,9,77.8,18.34,11.32,—,—,0.64,—,—,"188,560",—
-RRX,REGAL REXNORD CORP,piotroski,True,7,9,77.8,170,40.56,1.66,4.08,2.15,—,98.55,"683,847",—
-CTRI,"Centuri Holdings, Inc.",piotroski,True,7,9,77.8,25.18,101,2.60,2.57,1.78,1.75,7.37,3M,—
-ADNT,Adient plc,piotroski,True,7,9,77.8,14.16,—,0.67,-1.04,1.09,—,—,"611,874",—
-UCFIW,CN Healthy Food Tech Group Corp.,graham,False,5,9,55.6,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-UCFIW,CN Healthy Food Tech Group Corp.,piotroski,False,4,9,44.4,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-UCFIW,CN Healthy Food Tech Group Corp.,buffett,False,2,6,33.3,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-UCFIW,CN Healthy Food Tech Group Corp.,lynch,False,1,4,25.0,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-UCFIW,CN Healthy Food Tech Group Corp.,custom,False,0,0,0.0,0.09,0.53,0.22,42.33,1.50,1.25,1.25,"147,751",—
-SBC,SBC Medical Group Holdings Incorporated,buffett,False,4,6,66.7,6.01,12.02,2.49,20.54,3.78,0.47,5.21,"128,182",—
-SBC,SBC Medical Group Holdings Incorporated,greenblatt,False,2,3,66.7,6.01,12.02,2.49,20.54,3.78,0.47,5.21,"128,182",—
-SBC,SBC Medical Group Holdings Incorporated,graham,False,5,9,55.6,6.01,12.02,2.49,20.54,3.78,0.47,5.21,"128,182",—
-SBC,SBC Medical Group Holdings Incorporated,netnet,False,2,4,50.0,6.01,12.02,2.49,20.54,3.78,0.47,5.21,"128,182",—
-SBC,SBC Medical Group Holdings Incorporated,piotroski,False,4,9,44.4,6.01,12.02,2.49,20.54,3.78,0.47,5.21,"128,182",—
-SBC,SBC Medical Group Holdings Incorporated,custom,False,0,0,0.0,6.01,12.02,2.49,20.54,3.78,0.47,5.21,"128,182",—
-MGY,Magnolia Oil & Gas Corp,piotroski,False,6,9,66.7,22.36,12.76,2.08,16.27,1.54,—,20.61,1M,—
-MGY,Magnolia Oil & Gas Corp,buffett,False,3,6,50.0,22.36,12.76,2.08,16.27,1.54,—,20.61,1M,—
+AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",piotroski,True,7,9,77.8,289,26.41,5.88,22.27,2.58,0.62,110,"248,989",—
+AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",lynch,True,3,4,75.0,289,26.41,5.88,22.27,2.58,0.62,110,"248,989",—
+GGG,GRACO INC.,piotroski,True,8,9,88.9,70.15,22.78,4.47,19.66,3.15,—,32.97,2M,—
+GGG,GRACO INC.,buffett,True,5,6,83.3,70.15,22.78,4.47,19.66,3.15,—,32.97,2M,—
+WLDN,"WILLDAN GROUP, INC.",piotroski,True,7,9,77.8,73.04,20.93,3.61,17.24,1.56,0.79,39.85,"103,076",—
+JKHY,"JACK HENRY & ASSOCIATES, INC.",buffett,True,5,6,83.3,155,22.19,5.44,24.50,1.17,0.53,66.88,"558,428",—
+JKHY,"JACK HENRY & ASSOCIATES, INC.",piotroski,True,7,9,77.8,155,22.19,5.44,24.50,1.17,0.53,66.88,"558,428",—
+GPK,Graphic Packaging Holding Co,lynch,True,3,4,75.0,10.56,7.14,0.95,13.31,1.30,—,19.25,6M,—
+JOE,The St. Joe Company,piotroski,True,8,9,88.9,62.38,31.35,4.72,15.09,—,0.97,24.33,"125,285",—
+HOMB,"HOME BANCSHARES, INC.",lynch,True,3,4,75.0,25.25,10.48,1.16,11.06,—,4.33,34.33,1M,—
+MEDP,"Medpace Holdings, Inc.",buffett,True,5,6,83.3,647,42.31,41.59,98.27,0.74,3.30,73.11,"127,773",—
+MEDP,"Medpace Holdings, Inc.",piotroski,True,7,9,77.8,647,42.31,41.59,98.27,0.74,3.30,73.11,"127,773",—
+NYT,THE NEW YORK TIMES COMPANY,piotroski,True,9,9,100.0,78.73,37.67,6.36,16.85,1.54,—,24.12,"895,972",—
+OPY,OPPENHEIMER HOLDINGS INC.,piotroski,True,7,9,77.8,79.65,6.11,0.92,15.08,—,2.77,159,"61,534",—
+KRT,Karat Packaging Inc.,piotroski,True,7,9,77.8,35.03,22.46,4.73,21.07,2.30,0.88,16.12,"60,144",—
+PCTY,Paylocity Holding Corporation,piotroski,True,8,9,88.9,183,37.13,8.19,22.08,1.09,3.00,49.69,"255,399",—
+AM,ANTERO MIDSTREAM CORPORATION,piotroski,True,7,9,77.8,21.25,24.71,5.20,20.95,3.41,1.98,8.90,2M,—
+CDRE,"CADRE HOLDINGS, INC.",lynch,True,3,4,75.0,31.50,30.88,4.30,13.89,3.50,1.42,12.96,"222,540",—
+GBX,GREENBRIER COMPANIES INC,lynch,True,3,4,75.0,32.44,13.03,0.66,5.02,—,—,52.67,"254,278",—
+RH,RH,greenblatt,True,3,3,100.0,52.31,8.29,17.08,206,1.19,78.80,20.85,2M,—
+RH,RH,piotroski,True,8,9,88.9,52.31,8.29,17.08,206,1.19,78.80,20.85,2M,—
+PACS,"PACS Group, Inc.",piotroski,True,8,9,88.9,50.53,41.42,8.36,20.23,1.07,4.89,12.88,"315,209",—
+ACTG,ACACIA RESEARCH CORP,piotroski,True,8,9,88.9,4.00,18.18,0.72,3.99,9.18,0.34,5.26,"136,958",—
+FIGS,"FIGS, Inc.",piotroski,True,8,9,88.9,20.79,109,8.53,7.83,4.94,0.33,3.23,9M,—
+SITE,"SiteOne Landscape Supply, Inc.",piotroski,True,8,9,88.9,110,32.74,3.00,9.15,2.47,0.93,52.83,"306,747",—
+ARLO,"ARLO TECHNOLOGIES, INC.",piotroski,True,7,9,77.8,14.72,105,12.68,11.68,1.51,1.43,1.91,"528,259",—
+SPHR,SPHERE ENTERTAINMENT CO.,piotroski,True,7,9,77.8,142,191,2.87,1.50,1.09,0.89,28.65,"650,073",—
+DKNG,DRAFTKINGS INC.,piotroski,True,8,9,88.9,17.35,—,13.63,0.59,1.03,6.18,—,8M,—
+BNED,"BARNES & NOBLE EDUCATION, INC.",piotroski,True,8,9,88.9,16.21,33.08,1.91,5.73,1.71,1.51,9.68,"507,609",—
+SHC,SOTERA HEALTH COMPANY,piotroski,True,7,9,77.8,17.16,63.56,8.11,12.86,2.46,4.38,3.59,1M,—
+SWK,"STANLEY BLACK & DECKER, INC.",piotroski,True,8,9,88.9,99.36,37.49,1.67,4.44,1.14,—,59.62,1M,—
+SMTC,SEMTECH CORP,piotroski,True,7,9,77.8,107,—,17.17,-7.34,2.37,—,—,"822,233",—
+ORN,"ORION GROUP HOLDINGS, INC.",piotroski,True,7,9,77.8,7.21,120,1.80,1.56,1.36,1.61,2.33,"198,837",—
+WLFC,WILLIS LEASE FINANCE CORP,graham,False,7,9,77.8,40.64,2.64,0.43,17.18,—,4.85,181,"248,481",—
+WLFC,WILLIS LEASE FINANCE CORP,buffett,False,4,6,66.7,40.64,2.64,0.43,17.18,—,4.85,181,"248,481",—
+WLFC,WILLIS LEASE FINANCE CORP,greenblatt,False,2,3,66.7,40.64,2.64,0.43,17.18,—,4.85,181,"248,481",—
+WLFC,WILLIS LEASE FINANCE CORP,piotroski,False,5,9,55.6,40.64,2.64,0.43,17.18,—,4.85,181,"248,481",—
+WLFC,WILLIS LEASE FINANCE CORP,lynch,False,2,4,50.0,40.64,2.64,0.43,17.18,—,4.85,181,"248,481",—
+WLFC,WILLIS LEASE FINANCE CORP,netnet,False,1,4,25.0,40.64,2.64,0.43,17.18,—,4.85,181,"248,481",—
+WLFC,WILLIS LEASE FINANCE CORP,custom,False,0,0,0.0,40.64,2.64,0.43,17.18,—,4.85,181,"248,481",—
+AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",graham,False,6,9,66.7,289,26.41,5.88,22.27,2.58,0.62,110,"248,989",—
+AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",buffett,False,4,6,66.7,289,26.41,5.88,22.27,2.58,0.62,110,"248,989",—
+AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",netnet,False,2,4,50.0,289,26.41,5.88,22.27,2.58,0.62,110,"248,989",—
+AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",greenblatt,False,1,3,33.3,289,26.41,5.88,22.27,2.58,0.62,110,"248,989",—
+AIT,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",custom,False,0,0,0.0,289,26.41,5.88,22.27,2.58,0.62,110,"248,989",—
+CRC,California Resources Corp,graham,False,6,9,66.7,40.82,9.84,0.97,9.88,0.89,—,62.65,"796,100",—
+CRC,California Resources Corp,greenblatt,False,2,3,66.7,40.82,9.84,0.97,9.88,0.89,—,62.65,"796,100",—
+CRC,California Resources Corp,piotroski,False,4,9,44.4,40.82,9.84,0.97,9.88,0.89,—,62.65,"796,100",—
+CRC,California Resources Corp,buffett,False,2,6,33.3,40.82,9.84,0.97,9.88,0.89,—,62.65,"796,100",—
+CRC,California Resources Corp,lynch,False,1,4,25.0,40.82,9.84,0.97,9.88,0.89,—,62.65,"796,100",—
