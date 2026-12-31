@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-31 08:18 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-31 16:22 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **20** strategy matches passed.
+Screened **75** companies · **42** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| AWI | ARMSTRONG WORLD INDUSTRIES,  | piotroski | ✅ | 100% | 177 | 24.93 | 8.54 | 34.27 | 1.46 | — | 215,687 | — |
-| SFM | Sprouts Farmers Market, Inc. | greenblatt | ✅ | 100% | 48.52 | 9.14 | 3.41 | 37.32 | 0.93 | 1.96 | 2M | — |
-| SFM | Sprouts Farmers Market, Inc. | piotroski | ✅ | 78% | 48.52 | 9.14 | 3.41 | 37.32 | 0.93 | 1.96 | 2M | — |
-| MAT | MATTEL INC /DE/ | lynch | ✅ | 75% | 13.72 | 11.06 | 1.98 | 17.80 | 2.15 | — | 4M | — |
-| STRL | STERLING INFRASTRUCTURE, INC | buffett | ✅ | 83% | 286 | 30.45 | 7.97 | 26.17 | 1.01 | 1.38 | 714,433 | — |
-| STRL | STERLING INFRASTRUCTURE, INC | lynch | ✅ | 75% | 286 | 30.45 | 7.97 | 26.17 | 1.01 | 1.38 | 714,433 | — |
-| BYND | BEYOND MEAT, INC. | greenblatt | ✅ | 100% | 5.29 | — | — | -21,968 | 4.56 | — | 2M | — |
-| FIVE | Five Below, Inc. | piotroski | ✅ | 100% | 165 | 25.54 | 4.18 | 16.35 | 2.01 | 1.25 | 869,154 | — |
-| NYT | THE NEW YORK TIMES COMPANY | piotroski | ✅ | 100% | 78.73 | 37.67 | 6.36 | 16.85 | 1.54 | — | 895,972 | — |
-| STRA | Strategic Education, Inc. | graham | ✅ | 89% | 49.81 | 9.21 | 0.71 | 7.69 | 1.27 | 0.24 | 129,658 | — |
-| STRA | Strategic Education, Inc. | piotroski | ✅ | 89% | 49.81 | 9.21 | 0.71 | 7.69 | 1.27 | 0.24 | 129,658 | — |
-| CAVA | CAVA Group, Inc. | lynch | ✅ | 75% | 54.48 | 101 | 8.26 | 8.18 | 2.65 | 0.74 | 2M | — |
-| PGC | PEAPACK-GLADSTONE FINANCIAL  | piotroski | ✅ | 78% | 36.22 | 17.25 | 0.98 | 5.67 | — | 10.43 | 169,776 | — |
-| CCK | CROWN HOLDINGS, INC. | piotroski | ✅ | 89% | 121 | 18.93 | 4.66 | 24.61 | 1.03 | — | 508,574 | — |
-| VMD | Viemed Healthcare, Inc. | piotroski | ✅ | 78% | 9.18 | 24.81 | 2.65 | 10.55 | 1.18 | 0.39 | 121,787 | — |
-| AMCR | Amcor plc | piotroski | ✅ | 89% | 40.72 | 17.11 | 1.60 | 9.38 | 1.25 | 2.15 | 2M | — |
-| MYE | Myers Industries, Inc. | piotroski | ✅ | 78% | 27.69 | 29.77 | 3.53 | 11.87 | 1.67 | 1.89 | 208,212 | — |
-| VFC | V. F. CORPORATION | piotroski | ✅ | 89% | 17.33 | 27.08 | 3.71 | 13.78 | 1.84 | 4.02 | 6M | — |
-| DAR | DARLING INGREDIENTS INC. | piotroski | ✅ | 78% | 48.17 | 124 | 1.63 | 1.33 | 1.50 | 1.16 | 2M | — |
-| MNRO | MONRO, INC. | piotroski | ✅ | 78% | 7.16 | 239 | 0.36 | 0.37 | 0.46 | 1.65 | 1M | — |
-| UROY | URANIUM ROYALTY CORP. | graham | ▫️ | 67% | 2.23 | 7.69 | 0.99 | 12.87 | 5.94 | 0.19 | 5M | — |
-| UROY | URANIUM ROYALTY CORP. | greenblatt | ▫️ | 67% | 2.23 | 7.69 | 0.99 | 12.87 | 5.94 | 0.19 | 5M | — |
-| UROY | URANIUM ROYALTY CORP. | lynch | ▫️ | 50% | 2.23 | 7.69 | 0.99 | 12.87 | 5.94 | 0.19 | 5M | — |
-| UROY | URANIUM ROYALTY CORP. | netnet | ▫️ | 50% | 2.23 | 7.69 | 0.99 | 12.87 | 5.94 | 0.19 | 5M | — |
-| UROY | URANIUM ROYALTY CORP. | buffett | ▫️ | 33% | 2.23 | 7.69 | 0.99 | 12.87 | 5.94 | 0.19 | 5M | — |
-| UROY | URANIUM ROYALTY CORP. | piotroski | ▫️ | 33% | 2.23 | 7.69 | 0.99 | 12.87 | 5.94 | 0.19 | 5M | — |
-| UROY | URANIUM ROYALTY CORP. | custom | ▫️ | 0% | 2.23 | 7.69 | 0.99 | 12.87 | 5.94 | 0.19 | 5M | — |
-| JCAP | Jefferson Capital, Inc. / DE | greenblatt | ▫️ | 67% | 19.13 | 3.39 | 1.21 | 39.48 | — | 3.38 | 383,701 | — |
-| JCAP | Jefferson Capital, Inc. / DE | graham | ▫️ | 44% | 19.13 | 3.39 | 1.21 | 39.48 | — | 3.38 | 383,701 | — |
-| JCAP | Jefferson Capital, Inc. / DE | buffett | ▫️ | 33% | 19.13 | 3.39 | 1.21 | 39.48 | — | 3.38 | 383,701 | — |
-| JCAP | Jefferson Capital, Inc. / DE | piotroski | ▫️ | 33% | 19.13 | 3.39 | 1.21 | 39.48 | — | 3.38 | 383,701 | — |
-| JCAP | Jefferson Capital, Inc. / DE | lynch | ▫️ | 25% | 19.13 | 3.39 | 1.21 | 39.48 | — | 3.38 | 383,701 | — |
-| JCAP | Jefferson Capital, Inc. / DE | netnet | ▫️ | 25% | 19.13 | 3.39 | 1.21 | 39.48 | — | 3.38 | 383,701 | — |
-| JCAP | Jefferson Capital, Inc. / DE | custom | ▫️ | 0% | 19.13 | 3.39 | 1.21 | 39.48 | — | 3.38 | 383,701 | — |
-| AWI | ARMSTRONG WORLD INDUSTRIES,  | buffett | ▫️ | 67% | 177 | 24.93 | 8.54 | 34.27 | 1.46 | — | 215,687 | — |
-| AWI | ARMSTRONG WORLD INDUSTRIES,  | greenblatt | ▫️ | 67% | 177 | 24.93 | 8.54 | 34.27 | 1.46 | — | 215,687 | — |
-| AWI | ARMSTRONG WORLD INDUSTRIES,  | graham | ▫️ | 33% | 177 | 24.93 | 8.54 | 34.27 | 1.46 | — | 215,687 | — |
-| AWI | ARMSTRONG WORLD INDUSTRIES,  | lynch | ▫️ | 25% | 177 | 24.93 | 8.54 | 34.27 | 1.46 | — | 215,687 | — |
-| AWI | ARMSTRONG WORLD INDUSTRIES,  | netnet | ▫️ | 25% | 177 | 24.93 | 8.54 | 34.27 | 1.46 | — | 215,687 | — |
-| AWI | ARMSTRONG WORLD INDUSTRIES,  | custom | ▫️ | 0% | 177 | 24.93 | 8.54 | 34.27 | 1.46 | — | 215,687 | — |
-| APOS | APOLLO GLOBAL MANAGEMENT, IN | greenblatt | ▫️ | 67% | 24.52 | 4.43 | 0.62 | 14.96 | — | 17.93 | 74,223 | — |
-| APOS | APOLLO GLOBAL MANAGEMENT, IN | graham | ▫️ | 56% | 24.52 | 4.43 | 0.62 | 14.96 | — | 17.93 | 74,223 | — |
-| APOS | APOLLO GLOBAL MANAGEMENT, IN | piotroski | ▫️ | 56% | 24.52 | 4.43 | 0.62 | 14.96 | — | 17.93 | 74,223 | — |
-| APOS | APOLLO GLOBAL MANAGEMENT, IN | lynch | ▫️ | 25% | 24.52 | 4.43 | 0.62 | 14.96 | — | 17.93 | 74,223 | — |
-| APOS | APOLLO GLOBAL MANAGEMENT, IN | netnet | ▫️ | 25% | 24.52 | 4.43 | 0.62 | 14.96 | — | 17.93 | 74,223 | — |
-| APOS | APOLLO GLOBAL MANAGEMENT, IN | buffett | ▫️ | 17% | 24.52 | 4.43 | 0.62 | 14.96 | — | 17.93 | 74,223 | — |
-| APOS | APOLLO GLOBAL MANAGEMENT, IN | custom | ▫️ | 0% | 24.52 | 4.43 | 0.62 | 14.96 | — | 17.93 | 74,223 | — |
-| SFM | Sprouts Farmers Market, Inc. | buffett | ▫️ | 67% | 48.52 | 9.14 | 3.41 | 37.32 | 0.93 | 1.96 | 2M | — |
-| SFM | Sprouts Farmers Market, Inc. | graham | ▫️ | 56% | 48.52 | 9.14 | 3.41 | 37.32 | 0.93 | 1.96 | 2M | — |
-| SFM | Sprouts Farmers Market, Inc. | lynch | ▫️ | 50% | 48.52 | 9.14 | 3.41 | 37.32 | 0.93 | 1.96 | 2M | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | greenblatt | ✅ | 100% | 111 | 12.40 | 3.73 | 37.16 | 3.37 | — | 308,479 | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | piotroski | ✅ | 89% | 111 | 12.40 | 3.73 | 37.16 | 3.37 | — | 308,479 | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | buffett | ✅ | 83% | 111 | 12.40 | 3.73 | 37.16 | 3.37 | — | 308,479 | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | lynch | ✅ | 75% | 111 | 12.40 | 3.73 | 37.16 | 3.37 | — | 308,479 | — |
+| PPC | PILGRIM’S PRIDE CORPORATION | piotroski | ✅ | 78% | 31.28 | 6.89 | 2.03 | 29.41 | 1.47 | 1.81 | 1M | — |
+| SON | Sonoco Products Company | piotroski | ✅ | 89% | 44.43 | 4.41 | 1.22 | 27.75 | 1.05 | 2.08 | 738,042 | — |
+| SON | Sonoco Products Company | lynch | ✅ | 75% | 44.43 | 4.41 | 1.22 | 27.75 | 1.05 | 2.08 | 738,042 | — |
+| EXEL | EXELIXIS, INC. | lynch | ✅ | 100% | 67.08 | 24.13 | 8.75 | 36.21 | 3.56 | 0.32 | 1M | — |
+| EXEL | EXELIXIS, INC. | piotroski | ✅ | 89% | 67.08 | 24.13 | 8.75 | 36.21 | 3.56 | 0.32 | 1M | — |
+| EXEL | EXELIXIS, INC. | buffett | ✅ | 83% | 67.08 | 24.13 | 8.75 | 36.21 | 3.56 | 0.32 | 1M | — |
+| REX | REX AMERICAN RESOURCES CORPO | lynch | ✅ | 75% | 33.68 | 13.47 | 1.83 | 15.57 | 5.94 | — | 219,605 | — |
+| ESNT | ESSENT GROUP LTD. | lynch | ✅ | 75% | 63.73 | 9.24 | 1.11 | 11.99 | — | 0.29 | 31,316 | — |
+| ALSN | ALLISON TRANSMISSION HOLDING | buffett | ✅ | 83% | 122 | 16.68 | 5.57 | 33.37 | 4.85 | 2.26 | 50,148 | — |
+| MHO | M/I HOMES, INC. | lynch | ✅ | 75% | 111 | 7.54 | 0.96 | 12.73 | — | 0.51 | 168,686 | — |
+| EBF | ENNIS, INC. | piotroski | ✅ | 78% | 18.66 | 11.24 | 1.55 | 13.81 | 3.72 | 0.16 | 185,321 | — |
+| EBF | ENNIS, INC. | lynch | ✅ | 75% | 18.66 | 11.24 | 1.55 | 13.81 | 3.72 | 0.16 | 185,321 | — |
+| FTDR | Frontdoor, Inc. | piotroski | ✅ | 89% | 85.63 | 25.04 | 26.36 | 105 | 1.55 | — | 159,107 | — |
+| FTDR | Frontdoor, Inc. | buffett | ✅ | 83% | 85.63 | 25.04 | 26.36 | 105 | 1.55 | — | 159,107 | — |
+| PRIM | Primoris Services Corporatio | piotroski | ✅ | 89% | 73.87 | 14.72 | 2.41 | 16.35 | 1.26 | 1.62 | 126,931 | — |
+| PRIM | Primoris Services Corporatio | lynch | ✅ | 75% | 73.87 | 14.72 | 2.41 | 16.35 | 1.26 | 1.62 | 126,931 | — |
+| BURL | BURLINGTON STORES, INC. | piotroski | ✅ | 78% | 215 | 22.66 | 7.65 | 33.76 | 1.23 | — | 111,025 | — |
+| CNA | CNA FINANCIAL CORPORATION | piotroski | ✅ | 78% | 46.51 | 9.92 | 1.09 | 11.00 | — | 4.98 | 19,551 | — |
+| CG | Carlyle Group Inc. | lynch | ✅ | 75% | 35.66 | 16.36 | 1.87 | 11.46 | — | 3.13 | 302,684 | — |
+| BDC | BELDEN INC. | piotroski | ✅ | 89% | 102 | 17.19 | 3.23 | 18.78 | 1.93 | — | 298,549 | — |
+| DY | DYCOM INDUSTRIES, INC. | lynch | ✅ | 75% | 172 | 17.99 | 2.72 | 15.12 | 2.74 | 2.22 | 30,951 | — |
+| ORI | OLD REPUBLIC INTERNATIONAL C | piotroski | ✅ | 78% | 38.60 | 10.38 | 1.64 | 15.82 | — | 4.05 | 2M | — |
+| UMBF | UMB FINANCIAL CORP | lynch | ✅ | 75% | 112 | 12.10 | 1.08 | 9.13 | — | 8.50 | 64,896 | — |
+| DCI | DONALDSON COMPANY, INC. | buffett | ✅ | 83% | 85.66 | 22.25 | 5.72 | 25.72 | 2.08 | 1.26 | 52,421 | — |
+| KRT | Karat Packaging Inc. | piotroski | ✅ | 78% | 34.57 | 22.16 | 4.67 | 21.07 | 2.30 | 0.88 | 10,557 | — |
+| PKE | PARK AEROSPACE CORP. | piotroski | ✅ | 100% | 23.88 | 42.64 | 3.70 | 8.67 | 18.24 | 0.09 | 26,269 | — |
+| PKE | PARK AEROSPACE CORP. | lynch | ✅ | 75% | 23.88 | 42.64 | 3.70 | 8.67 | 18.24 | 0.09 | 26,269 | — |
+| APEI | AMERICAN PUBLIC EDUCATION, I | piotroski | ✅ | 78% | 46.27 | 34.03 | 2.93 | 10.71 | 3.46 | 0.77 | 12,015 | — |
+| DPZ | Domino’s Pizza, Inc. | piotroski | ✅ | 89% | 378 | 21.53 | — | -15.42 | 1.65 | -1.44 | 281,760 | — |
+| PFH | PRUDENTIAL FINANCIAL INC | piotroski | ✅ | 78% | 14.71 | 1.47 | 0.16 | 11.02 | — | 22.76 | 49,386 | — |
+| IEX | IDEX CORP | piotroski | ✅ | 78% | 229 | 35.75 | 4.28 | 12.00 | 2.86 | 0.72 | 306,271 | — |
+| CPRI | CAPRI HOLDINGS LIMITED | greenblatt | ✅ | 100% | 13.28 | 11.65 | 19.89 | 171 | 1.21 | 39.38 | 649,707 | — |
+| CPRI | CAPRI HOLDINGS LIMITED | piotroski | ✅ | 78% | 13.28 | 11.65 | 19.89 | 171 | 1.21 | 39.38 | 649,707 | — |
+| TRU | TransUnion | piotroski | ✅ | 100% | 70.64 | 30.45 | 3.13 | 10.26 | 1.75 | 1.48 | 2M | — |
+| KN | Knowles Corporation | piotroski | ✅ | 78% | 33.36 | 66.72 | 3.78 | 5.70 | 2.75 | — | 47,322 | — |
+| INGM | Ingram Micro Holding Corp | lynch | ✅ | 75% | 26.48 | 19.05 | 1.47 | 7.72 | 1.33 | 4.00 | 144,116 | — |
+| SGRY | Surgery Partners, Inc. | piotroski | ✅ | 78% | 27.60 | — | 2.05 | -4.55 | 1.87 | — | 786,719 | — |
+| TLYS | TILLY’S, INC. | piotroski | ✅ | 78% | 2.73 | — | 0.96 | -20.50 | 1.25 | 2.65 | 11,030 | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | graham | ▫️ | 67% | 111 | 12.40 | 3.73 | 37.16 | 3.37 | — | 308,479 | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | netnet | ▫️ | 25% | 111 | 12.40 | 3.73 | 37.16 | 3.37 | — | 308,479 | — |
+| CF | CF INDUSTRIES HOLDINGS, INC. | custom | ▫️ | 0% | 111 | 12.40 | 3.73 | 37.16 | 3.37 | — | 308,479 | — |
+| PPC | PILGRIM’S PRIDE CORPORATION | graham | ▫️ | 67% | 31.28 | 6.89 | 2.03 | 29.41 | 1.47 | 1.81 | 1M | — |
+| PPC | PILGRIM’S PRIDE CORPORATION | greenblatt | ▫️ | 67% | 31.28 | 6.89 | 2.03 | 29.41 | 1.47 | 1.81 | 1M | — |
+| PPC | PILGRIM’S PRIDE CORPORATION | buffett | ▫️ | 50% | 31.28 | 6.89 | 2.03 | 29.41 | 1.47 | 1.81 | 1M | — |
+| PPC | PILGRIM’S PRIDE CORPORATION | lynch | ▫️ | 50% | 31.28 | 6.89 | 2.03 | 29.41 | 1.47 | 1.81 | 1M | — |
+| PPC | PILGRIM’S PRIDE CORPORATION | netnet | ▫️ | 25% | 31.28 | 6.89 | 2.03 | 29.41 | 1.47 | 1.81 | 1M | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
