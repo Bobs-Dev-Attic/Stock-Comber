@@ -66,6 +66,9 @@ with tooling, never by hand; re-test; push.
 - **CSS `[hidden]` can be overridden** by an author `display:` rule. When hiding
   an element by attribute, also assert computed `display:none` (a past banner bug:
   `.banner{display:flex}` beat `[hidden]`; fixed with `.banner[hidden]{display:none}`).
+- **Hosted scheduling is off** (`schedule.HOSTED_SCHEDULING`). Don't re-add cron triggers unless asked.
+- **The database is small (1 GB) and has filled up before.** Anything written per run or per request
+  needs a bound in `storage.prune`. See ARCHITECTURE.md → "Storage lifecycle".
 - `should_run_now(stored, now, last_run=None)` expects `{"schedule": {...}}`, not a bare schedule
   dict. It's **catch-up**: it fires on the first heartbeat at/after a scheduled slot and de-dupes on
   `last_run` (the last scheduled run's time, from `storage.last_scheduled_run_at()`) — because GitHub

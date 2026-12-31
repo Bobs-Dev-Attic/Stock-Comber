@@ -1,20 +1,13 @@
 name: Scheduled screen
 
-# Combs free data sources and commits the fresh reports. Each scheduled fire runs
-# the nightly "hidden gems" screen, then every saved custom job (`run-jobs`), then
-# the thesis re-check. The *stored* schedule
-# (Jobs tab → Scheduled report, saved to the database) decides when this fires:
-# the cron below is a 5-minute heartbeat, and the `schedule-gate` step checks the
-# stored schedule each tick and only proceeds when the configured time matches
-# (to a 5-minute resolution — GitHub's minimum). When no schedule is stored (or
-# no DATABASE_URL is set), it defaults to 06:30 UTC on weekdays — the original
-# behaviour. A manual dispatch always runs.
+# Combs free data sources, stores the run in the database and refreshes the
+# dashboard's static copy: the nightly "hidden gems" screen, then every saved
+# custom job (`run-jobs`), then the thesis re-check.
+#
+# On demand only: scheduling is turned off. To bring it back, set
+# HOSTED_SCHEDULING in stock_comber/schedule.py and add a `schedule:` trigger
+# below ("*/5 * * * *" is the heartbeat the schedule gate expects).
 on:
-  schedule:
-    # Every 5 minutes (GitHub's finest schedule resolution) — schedule-gate
-    # decides whether this tick actually runs. Keep in sync with
-    # stock_comber/schedule.py HEARTBEAT_MINUTES.
-    - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
       nightly:
@@ -49,8 +42,8 @@ jobs:
           # [storage] pulls psycopg so runs persist when DATABASE_URL is set.
           pip install -e ".[storage]"
 
-      # Consult the stored schedule. On a manual dispatch we always run; on the
-      # hourly heartbeat we run only when the stored schedule matches this hour.
+      # Consult the stored schedule. On a manual dispatch we always run; on a
+      # scheduled heartbeat only when hosted scheduling is on and a slot is due.
       - name: Schedule gate
         id: gate
         env:
@@ -92,23 +85,28 @@ jobs:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
         run: stock-comber --config config/default.yaml --verbose check-theses
 
+      # The full dated reports are a short-lived artifact, not git history.
+      - name: Upload reports
+        if: steps.gate.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: reports/
+          retention-days: 14
+
       - name: Publish latest report to the dashboard
         if: steps.gate.outputs.run == 'true'
         run: |
           mkdir -p public/data
-          cp reports/latest.json public/data/latest.json
+          python -m json.tool --compact reports/latest.json public/data/latest.json
           # Publish the nightly RSS digest at a clean /feed.xml path.
           cp reports/latest.xml public/feed.xml 2>/dev/null || true
-
-      - name: Commit reports
-        if: steps.gate.outputs.run == 'true'
-        run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add reports/latest.* reports/screen-*.* public/data/latest.json public/feed.xml 2>/dev/null || true
+          git add public/data/latest.json public/feed.xml
           if git diff --cached --quiet; then
             echo "No report changes to commit."
           else
-            git commit -m "chore(reports): scheduled screen $(date -u +%Y-%m-%d)"
+            git commit -m "chore(reports): screen $(date -u +%Y-%m-%d)"
             git push
           fi

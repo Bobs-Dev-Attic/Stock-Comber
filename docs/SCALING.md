@@ -27,7 +27,8 @@ that is the signal to evaluate the upgrade below — not to quietly break the ca
 | Function duration | up to 60 s | `screen`/`analyze` are set to 60 s; heavy runs must stay within it. |
 | Function memory | 1024 MB used | `screen`/`analyze` request 1024 MB; the P2 streaming work keeps peak memory down. |
 | Deployment / bandwidth | Fair-use | Fine for a personal dashboard; a public launch could change this. |
-| Cron jobs | Limited | We drive scheduling from GitHub Actions (`schedule.py`), not Vercel Cron, so this isn't a blocker. |
+| Cron jobs | Limited | Not used. Runs are on demand from GitHub Actions; hosted scheduling is off (`schedule.py`). |
+| Neon storage | **1 GB** | Reached on 2026-12-31. Bounded by `storage.retention`; check with `stock-comber storage-report`. |
 
 ## Triggers to upgrade to Pro
 

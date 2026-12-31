@@ -4,6 +4,30 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.101.0] - 2026-12-31
+
+### Changed
+- **Scheduled runs are turned off.** `screen.yml` and `analyze.yml` have no `schedule:` trigger and
+  run on demand only; `schedule.HOSTED_SCHEDULING` is the master switch. The dashboard says so
+  instead of counting down, no longer queues every search for a worker that isn't coming, and no
+  longer polls forever on a pending queue item.
+- **One raw snapshot per ticker** in `raw_fundamentals` instead of one per ticker per run (plus the
+  last snapshot carrying news sentiment). The Analytics sentiment chart now counts each company once.
+- **Reports are a 14-day workflow artifact**, not git history. Only `public/data/latest.json` (now
+  compact) and `public/feed.xml` are committed.
+- The database schema script runs once per process instead of on every storage call.
+- A price source that answers 429 is skipped for the rest of the run.
+
+### Added
+- **Retention policy** (`storage.retention`) with `stock-comber storage-report` and `storage-prune`
+  (dry run unless `--yes`; `--compact` returns the space; `--reset-raw` rescues a completely full
+  database), also available from the Maintenance workflow. `storage.auto_prune` (default off)
+  applies it after each run. The newest result per (ticker, strategy) is always kept.
+- CI job running the retention SQL against a real Postgres.
+
+### Fixed
+- A full database no longer risks failing every endpoint on the schema check.
+
 ## [0.100.0] - 2026-08-24
 
 ### Changed

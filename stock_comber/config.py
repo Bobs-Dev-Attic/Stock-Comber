@@ -112,6 +112,22 @@ DEFAULT_CONFIG: dict[str, Any] = {
     "storage": {
         "dsn": None,
         "persist_runs": True,   # store each completed screen run
+        # The two settings below are read from this file / the YAML config only.
+        # Values saved through /api/settings are ignored, because that endpoint
+        # takes anonymous writes and these control deletion.
+        #
+        # Apply the retention policy after each CLI/worker run. Off by default:
+        # pruning is a deliberate `storage-prune` until you opt in.
+        "auto_prune": False,
+        # What pruning keeps. The newest result per (ticker, strategy) always
+        # survives, so the Full list never loses a company.
+        "retention": {
+            "runs_days": 30,      # full per-run result history
+            "min_runs": 40,       # ...but never fewer than this many recent runs
+            "audit_days": 14,     # API access log
+            "searches_days": 90,  # ad-hoc search log
+            "queue_days": 30,     # finished analysis-queue items
+        },
     },
     # Graham "defensive investor" thresholds. All adjustable.
     "graham": {
@@ -312,7 +328,21 @@ def validate_config(cfg: dict[str, Any]) -> list[str]:
     problems.extend(_validate_jobs(cfg.get("jobs", []), valid_strategies))
     problems.extend(_validate_portfolios(cfg.get("portfolios", []), valid_strategies))
     problems.extend(_validate_api(cfg.get("api", {})))
+    problems.extend(_validate_storage(cfg.get("storage", {})))
     return problems
+
+
+def _validate_storage(storage: Any) -> list[str]:
+    """Validate the retention policy (positive whole numbers only — a zero or
+    negative window would silently mean "delete everything")."""
+    if not isinstance(storage, dict):
+        return ["storage must be an object"]
+    retention = storage.get("retention", {})
+    if not isinstance(retention, dict):
+        return ["storage.retention must be an object"]
+    return [f"storage.retention.{k} must be a whole number >= 1"
+            for k, v in retention.items()
+            if isinstance(v, bool) or not isinstance(v, int) or v < 1]
 
 
 def _validate_portfolios(portfolios: Any, valid_strategies: set) -> list[str]:

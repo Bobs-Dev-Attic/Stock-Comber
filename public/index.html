@@ -615,7 +615,7 @@ try{var _t=localStorage.getItem("theme");if(_t==="dark"||_t==="light")document.d
             <thead><tr><th>When</th><th>Item</th><th>Kind</th><th>Strategies / detail</th><th class="r">Passing</th></tr></thead>
             <tbody id="h-activity"></tbody>
           </table></div>
-          <p class="hint">One timeline: the next scheduled runs (the nightly “hidden gems” screen + saved custom jobs) sit on top, then tickers queued for a full deep-dive by the worker that runs every ~20 min while active, then completed screens, jobs &amp; manual searches. Click a single-ticker row to open its full analysis. Edit the schedule under <a href="#" id="upc-edit-sched">Jobs → Scheduled report</a>.</p>
+          <p class="hint">One timeline: any upcoming runs sit on top, then tickers queued for a full deep-dive by the analysis worker, then completed screens, jobs &amp; manual searches. Click a single-ticker row to open its full analysis. Edit the schedule under <a href="#" id="upc-edit-sched">Jobs → Scheduled report</a>.</p>
         </div>
         <div class="histcard">
           <h3>Searches</h3>
@@ -1978,6 +1978,10 @@ function fmtDur(ms) {
   return parts.join(" ");
 }
 const DOW3 = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+// Whether hosted scheduling is on at all (schedule.HOSTED_SCHEDULING on the
+// server). Assume off until /api/settings says otherwise.
+let hostedSchedule = false;
+const SCHED_OFF = "Scheduled runs are turned off. Run on demand from GitHub → Actions → Scheduled screen → Run workflow.";
 let schedCron = "30 6 * * 1-5", schedEnabled = true, countdownTarget = null, countdownTimer = null;
 let schedStrategies = [];
 async function loadCountdown() {
@@ -1985,6 +1989,7 @@ async function loadCountdown() {
     const d = await (await fetch("/api/settings")).json();
     const sc = (d.config && d.config.schedule) || {};
     const configured = !!d.schedule_configured;
+    hostedSchedule = !!d.hosted_schedule;
     schedEnabled = configured ? !!sc.enabled : true;
     schedCron = (configured && sc.cron) ? sc.cron : "30 6 * * 1-5";
   } catch (e) { schedEnabled = false; }
@@ -1994,7 +1999,9 @@ async function loadCountdown() {
 function tickCountdown() {
   const els = document.querySelectorAll(".next-run"); if (!els.length) return;
   let text;
-  if (!schedEnabled) {
+  if (!hostedSchedule) {
+    text = "⏱ " + SCHED_OFF;
+  } else if (!schedEnabled) {
     text = "⏱ Scheduled run is off — enable it under Jobs → Scheduled report.";
   } else {
     const now = new Date();
@@ -2295,6 +2302,7 @@ async function loadSchedule() {
     const sc = (d.config && d.config.schedule) || {};
     // When nothing is stored yet, show the hosted default (enabled, 06:30
     // weekdays) so the form reflects what the nightly run actually does.
+    hostedSchedule = !!d.hosted_schedule;
     const configured = !!d.schedule_configured;
     const cron = configured && sc.cron ? sc.cron : "30 6 * * 1-5";
     $("#sched-enabled").checked = configured ? !!sc.enabled : true;
@@ -2310,7 +2318,8 @@ async function loadSchedule() {
       $("#sched-days").value = opt ? f.days : "1-5";
       syncSchedFreq();
     }
-    if (!d.storage_enabled) schedHint("Connect a database (Settings) to save a schedule.");
+    if (!hostedSchedule) schedHint(SCHED_OFF + " The timing below is kept but nothing fires on it; the strategies and universe still apply to on-demand runs.");
+    else if (!d.storage_enabled) schedHint("Connect a database (Settings) to save a schedule.");
     else if (!configured) schedHint("Using the default nightly run (06:30 UTC, weekdays). Adjust and Save to change when it runs.");
     else schedHint(sc.enabled
       ? "This schedule drives the hosted nightly run — a job checks it every 5 minutes and runs at the configured time (GitHub's finest schedule resolution)."
@@ -2326,7 +2335,8 @@ async function loadSchedule() {
     const summary = $("#sched-summary");
     if (summary) {
       const stratTxt = strats.length ? " · " + strats.map(stratLabel).join(", ") : "";
-      summary.textContent = enabled
+      summary.textContent = !hostedSchedule ? "Off — on-demand only" + stratTxt
+        : enabled
         ? `Enabled · ${schedFormSummary(g)}${configured ? "" : " (default)"}${stratTxt}`
         : "Disabled — the nightly run won't fire until you enable it." + (stratTxt ? " Strategies:" + stratTxt.replace(" ·", "") : "");
     }
@@ -2507,7 +2517,8 @@ $("#save-sched").onclick = async () => {
       { method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ schedule, ...collectSchedUniverse() }) });
     const d = await res.json().catch(() => ({}));
-    schedHint(res.ok ? `Saved — the hosted nightly run is now ${schedule.enabled ? "enabled: " + when : "disabled"} (${schedule.cron}). The 5-minute heartbeat picks this up automatically.`
+    schedHint(res.ok && !hostedSchedule ? "Saved. " + SCHED_OFF
+      : res.ok ? `Saved — the hosted nightly run is now ${schedule.enabled ? "enabled: " + when : "disabled"} (${schedule.cron}). The 5-minute heartbeat picks this up automatically.`
       : "Save failed: " + (d.error || res.status) + (d.problems ? " — " + d.problems.join("; ") : ""), !res.ok);
     if (res.ok) { loadCountdown(); loadSchedule(); setTimeout(closeJobDialog, 900); }  // refresh countdown + summary
   } catch (e) { schedHint("Save failed: " + e.message, true); }
@@ -2608,7 +2619,7 @@ function renderActivity(runs, queue, cfg, configured) {
   ].sort((a, b) => b.t - a.t).map(x => x.html);
 
   const html = upcoming.concat(active.map(queueRow)).concat(timeline).join("");
-  $("#h-activity").innerHTML = html || `<tr><td colspan="5" class="hint">No activity yet — run a job (Jobs tab) or wait for the nightly run.</td></tr>`;
+  $("#h-activity").innerHTML = html || `<tr><td colspan="5" class="hint">No activity yet — run a job (Jobs tab) or analyze a ticker.</td></tr>`;
   wireHistRows("#h-activity");
   const bits = [];
   const schedCount = upcoming.filter(r => r.indexOf("⏰ scheduled") >= 0).length;
@@ -2668,6 +2679,7 @@ function jobScreens(job) {
 function upcomingRows(cfg, configured) {
   const sc = (cfg && cfg.schedule) || {};
   const enabled = configured ? !!sc.enabled : true;
+  if (!hostedSchedule) return [`<tr class="norow upcoming-row"><td colspan="5" class="hint">⏰ ${SCHED_OFF}</td></tr>`];
   // Keep the schedule visible even when off, so Activity never reads as blank.
   if (!enabled) return [`<tr class="norow upcoming-row"><td colspan="5" class="hint">⏰ Scheduled nightly run is off — enable it under Jobs → Scheduled report.</td></tr>`];
   const cron = (configured && sc.cron) ? sc.cron : "30 6 * * 1-5";
@@ -2702,7 +2714,7 @@ async function loadHistory(force) {
     renderHistFundAnalyses();
     renderHistPortfolioAnalyses();
     let cfg = {}, configured = false;
-    try { const sd = await sRes.json(); cfg = sd.config || {}; configured = !!sd.schedule_configured; }
+    try { const sd = await sRes.json(); cfg = sd.config || {}; configured = !!sd.schedule_configured; hostedSchedule = !!sd.hosted_schedule; }
     catch (e) { /* leave schedule out on a settings hiccup */ }
     let queue = [];
     try { queue = (await qRes.json()).queue || []; } catch(e){ queue = []; }
@@ -2710,8 +2722,9 @@ async function loadHistory(force) {
     $("#hist-status").textContent = rd.storage_enabled
       ? `${queueActive(queue)} active · ${(rd.runs||[]).length} runs · ${(rd.searches||[]).length} searches`
       : "No database configured — set DATABASE_URL in Vercel to record history.";
-    // Keep the list live while anything is still queued or running.
-    if (queueActive(queue) > 0) startHistPoll(); else stopHistPoll();
+    // Keep the list live while anything is running — or queued, if a worker is
+    // coming for it. Without one a queued item would keep us polling forever.
+    if (hostedSchedule ? queueActive(queue) > 0 : queue.some(q => q.status === "processing")) startHistPoll(); else stopHistPoll();
   } catch (e) { $("#hist-status").textContent = "Failed to load history: " + e.message; }
 }
 // Poll the queue every ~12s while jobs are active, so finished analyses appear
@@ -3029,7 +3042,10 @@ async function analyzeNow() {
 $("#job-tickers").addEventListener("keydown", e => { if (e.key === "Enter") runJob(); });
 
 /* queue searched tickers for a deeper (news + sentiment) analysis */
-async function enqueueForAnalysis(raw) {
+// `asked`: the user pressed a queue button. Automatic queueing after a search is
+// skipped while no worker is scheduled, so the queue doesn't fill unprocessed.
+async function enqueueForAnalysis(raw, asked) {
+  if (!hostedSchedule && !asked) return;
   const tickers = raw.split(",").map(t => t.trim().toUpperCase()).filter(Boolean);
   if (!tickers.length) return;
   try {
@@ -3039,7 +3055,8 @@ async function enqueueForAnalysis(raw) {
       const d = await r.json();
       if (d.queued) {
         $("#status").textContent += ` · queued ${d.queued} for full analysis`;
-        showBanner(`Queued ${d.queued} ticker(s) for a full analysis — the worker runs every ~20 min.`, "queued");
+        showBanner(`Queued ${d.queued} ticker(s) for a full analysis — `
+          + (hostedSchedule ? "the worker runs every ~20 min." : "start it from GitHub → Actions → Analysis queue worker."), "queued");
       }
     }
   } catch (e) { /* best-effort; ignore */ }
@@ -3708,7 +3725,7 @@ function renderFundAnalysis(fa){
     + (sugg ? `<div class="histcard" style="margin-top:.6rem"><h3>Diversity &amp; balance</h3><ul class="pf-sugg">${sugg}</ul></div>` : "")
     + `<div class="hint" style="margin-top:.5rem">Overall = 65% fund-weighted strategy quality + 35% diversification (sector spread &amp; position evenness). Bundled holdings are approximate top-holding snapshots. Educational only — <b>not investment advice.</b></div>`;
   const qb = $("#fund-queue");
-  if (qb) qb.onclick = () => { enqueueForAnalysis((fa.pending || []).join(",")); qb.disabled = true; qb.textContent = "Queued — re-analyze in a few minutes"; };
+  if (qb) qb.onclick = () => { enqueueForAnalysis((fa.pending || []).join(","), true); qb.disabled = true; qb.textContent = hostedSchedule ? "Queued — re-analyze in a few minutes" : "Queued — run the worker, then re-analyze"; };
   const fundSlug = () => (fa.symbol || "custom").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "custom";
   const eb = $("#fund-export");
   if (eb) eb.onclick = () => download(`stock-comber-fund-${fundSlug()}-${stamp()}.csv`, fundToCSV(fa), "text/csv");

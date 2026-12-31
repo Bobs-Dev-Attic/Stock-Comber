@@ -24,6 +24,12 @@ from __future__ import annotations
 import datetime
 from typing import Optional, Tuple
 
+# Master switch for hosted (GitHub Actions) scheduling. Off: neither workflow has
+# a ``schedule:`` trigger, everything runs on demand, and the dashboard says so
+# instead of counting down to a run that won't happen. To turn it back on, set
+# this to True *and* restore the cron triggers in screen.yml / analyze.yml.
+HOSTED_SCHEDULING = False
+
 # Must match the workflow heartbeat (screen.yml: cron "*/5 * * * *").
 HEARTBEAT_MINUTES = 5
 

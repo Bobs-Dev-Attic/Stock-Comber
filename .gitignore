@@ -14,7 +14,8 @@ htmlcov/
 *.log
 .DS_Store
 # Generated screening reports (keep the dir, ignore artifacts). The Actions
-# workflow commits reports/latest.* explicitly.
+# workflow uploads them as a run artifact and commits only public/data/latest.json.
+reports/latest.*
 reports/screen-*.json
 reports/screen-*.csv
 reports/screen-*.md

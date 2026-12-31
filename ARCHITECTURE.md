@@ -9,7 +9,7 @@ subsystem, update the relevant section here in the same PR.
 Stock-Comber is a Python package (`stock_comber/`) that screens public companies
 against value-investing lenses, plus a **static single-page dashboard**
 (`public/`) backed by **serverless functions** (`api/*.py`) on Vercel, plus a
-**GitHub Actions** heartbeat that runs the nightly screen. State lives in a
+**GitHub Actions** workflow that runs the full screen on demand. State lives in a
 **Neon Postgres** database (optional — the app degrades to a no-op backend
 without one).
 
@@ -25,7 +25,7 @@ stock_comber/  (the library: screening, metrics, backtest, storage, schedule…)
    ├── datasources/  → SEC EDGAR, Stooq, Yahoo, Finnhub (free, mostly key-less)
    └── storage.py    → Neon Postgres (or Null no-op backend)
 
-GitHub Actions (screen.yml, */5 * * * *) → schedule.should_run_now() → nightly run
+GitHub Actions (screen.yml, manual dispatch) → nightly screen + jobs + theses
 ```
 
 ## The 12-function cap — the hard constraint
@@ -80,7 +80,9 @@ Vercel Pro — a deliberate milestone, not an accident.
   `recently_screened` cooldown filter.
 - **`backtest.py`** — `backtest_strategy` / `backtest_all` / `overall_edge`:
   point-in-time "did a PASS precede better forward returns?" (educational only).
-- **`schedule.py`** — `should_run_now(config, now)` matches the stored 5-field
+- **`schedule.py`** — `HOSTED_SCHEDULING` is the master switch, currently **off**: the
+  workflows have no cron trigger and the dashboard reads the flag from
+  `/api/settings` (`hosted_schedule`). When on, `should_run_now(config, now)` matches the stored 5-field
   cron against a 5-minute heartbeat (`HEARTBEAT_MINUTES`); `_match_field`
   supports `*/n`. `rotation_tick(now) = ordinal*24 + hour`.
 - **`storage.py`** — Postgres backend + `Null` no-op; `save_run`, `latest_run`,
@@ -114,6 +116,26 @@ Vercel Pro — a deliberate milestone, not an accident.
   `@media (prefers-color-scheme: dark) :root:not([data-theme="light"])` **and**
   `:root[data-theme="dark"]`. A `<head>` pre-paint script reads `localStorage.theme`
   to avoid a flash. Keep all three in sync when touching colors.
+
+## Storage lifecycle
+
+The free Neon database is capped at 1 GB and once filled up, so storage is
+bounded by design:
+
+| Data | Kept |
+|---|---|
+| `screen_results` | newest per (ticker, strategy) forever; full runs for `runs_days`, min. `min_runs` |
+| `raw_fundamentals` | latest snapshot per ticker (+ last one with sentiment), enforced on write |
+| `api_audit` / `searches` / `analysis_queue` | `audit_days` / `searches_days` / `queue_days` |
+| settings, theses, universe | never pruned |
+| report files | 14-day Actions artifact; only `public/data/latest.json` + `feed.xml` in git |
+
+- Pruning is explicit (`storage-prune`, or the Maintenance workflow) unless
+  `storage.auto_prune` is on. Retention is read from the **config file only**:
+  `/api/settings` takes anonymous writes, which must never control deletion.
+- **A full database must keep serving reads.** `_ensure_schema` tolerates
+  SQLSTATE 53100. Adding a table or index to `SCHEMA` won't take effect until
+  there is room, so code using a new object must cope with it being absent.
 
 ## Data & config model
 - **Settings** are a single JSONB blob (the settings singleton) with sections:

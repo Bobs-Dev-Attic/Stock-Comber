@@ -6,7 +6,7 @@ value-investing criteria — using only free, key-less online data sources.**
 Stock-Comber combs SEC EDGAR (company fundamentals) and Stooq (prices),
 computes the classic value ratios, and scores every company against two
 well-known strategies. Every threshold is adjustable, and the whole thing runs
-on a schedule so you get a fresh shortlist without lifting a finger.
+on demand whenever you want a fresh shortlist.
 
 > ⚠️ **Educational tool only — not investment advice.** Data from free sources
 > can be delayed, incomplete, or wrong. Always do your own research.
@@ -29,7 +29,7 @@ around three things they don't:
   night, a capped, sector-diversified, rotating scan surfaces overlooked
   small-and-mid-cap names across industries and geographies.
 
-All of it runs key-less on free data, on a schedule, and stays comfortably inside
+All of it runs key-less on free data, on demand, and stays comfortably inside
 a single free Vercel Hobby project.
 
 ---
@@ -165,10 +165,10 @@ source later by implementing the same small interface.
 
 ## Scheduling
 
-**Hosted (recommended):** the included GitHub Actions workflow
-[`.github/workflows/screen.yml`](.github/workflows/screen.yml) runs the screen
-on a cron (weekdays 06:30 UTC by default) and commits fresh reports. Edit the
-`cron:` line to change cadence, or trigger it by hand from the Actions tab.
+**Hosted:** scheduling is currently **turned off**. Run
+[`.github/workflows/screen.yml`](.github/workflows/screen.yml) by hand from the
+Actions tab. To schedule it again, set `HOSTED_SCHEDULING = True` in
+`stock_comber/schedule.py` and restore the workflow's `schedule:` trigger.
 
 **Local:** with APScheduler installed,
 
@@ -212,15 +212,24 @@ turn on the extras — the app runs without any of them:
 | `FINNHUB_API_KEY` | Use [Finnhub](https://finnhub.io) as an extra price + metrics source. |
 | `STOCK_COMBER_API_KEY` | Protect `/api/export`; pass it as `?key=` or the `X-API-Key` header. |
 
-When `DATABASE_URL` is set, the scheduled job persists every run into the
-`screen_runs`, `screen_results` and `raw_fundamentals` tables (schema created
-automatically), and `/api/export` serves them.
+When `DATABASE_URL` is set, every run is stored in `screen_runs` and
+`screen_results` (schema created automatically), and `/api/export` serves them.
+`raw_fundamentals` holds the latest raw snapshot per ticker.
 
-The scheduled GitHub Actions job publishes each run to
+Storage is bounded by `storage.retention` (see
+[Architecture](ARCHITECTURE.md#storage-lifecycle)):
+
+```bash
+stock-comber storage-report                  # what is using space
+stock-comber storage-prune                   # dry run: what would be deleted
+stock-comber storage-prune --yes --compact   # delete it and return the space
+```
+
+The GitHub Actions screen publishes each run to
 `public/data/latest.json`, so the deployed dashboard refreshes automatically.
 Live `/api/screen` calls reach SEC EDGAR + Stooq at request time and are capped
 to keep within the serverless time budget; full-universe sweeps belong in the
-scheduled job.
+GitHub Actions screen.
 
 ## Architecture
 
@@ -245,7 +254,7 @@ api/
   latest.py         # serverless: serve latest committed report
 public/
   index.html        # dashboard
-  data/latest.json  # latest report (refreshed by the scheduled job)
+  data/latest.json  # latest report (refreshed by the Actions screen)
 ```
 
 ## Development

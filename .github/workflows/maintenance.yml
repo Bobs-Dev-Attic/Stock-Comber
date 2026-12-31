@@ -4,20 +4,32 @@ name: Maintenance
 on:
   workflow_dispatch:
     inputs:
-      purge_strategy:
-        description: "Permanently delete every stored result for this strategy (e.g. custom)"
+      task:
+        description: "What to do. 'report' and 'prune-dry-run' change nothing."
+        type: choice
         required: true
+        default: report
+        options:
+          - report
+          - prune-dry-run
+          - prune-and-compact
+          - prune-and-compact-reset-raw
+          - purge-strategy
+      purge_strategy:
+        description: "purge-strategy only: permanently delete every stored result for this strategy (e.g. custom)"
+        required: false
         default: ""
 
 permissions:
   contents: read
 
+# Never vacuum while a screen is writing.
 concurrency:
-  group: maintenance
+  group: scheduled-screen
   cancel-in-progress: false
 
 jobs:
-  purge:
+  maintain:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -28,14 +40,22 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -e ".[storage]"
-      - name: Purge strategy results
+      - name: Run task
         env:
+          TASK: ${{ github.event.inputs.task }}
           PURGE_STRATEGY: ${{ github.event.inputs.purge_strategy }}
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
         run: |
-          if [ -z "$PURGE_STRATEGY" ]; then
-            echo "No purge_strategy provided; nothing to do."
-            exit 0
-          fi
-          stock-comber --config config/default.yaml --verbose \
-            purge-strategy --strategy "$PURGE_STRATEGY" --yes
+          sc() { stock-comber --config config/default.yaml --verbose "$@"; }
+          case "$TASK" in
+            report)                      sc storage-report ;;
+            prune-dry-run)               sc storage-prune ;;
+            prune-and-compact)           sc storage-prune --yes --compact ;;
+            prune-and-compact-reset-raw) sc storage-prune --yes --compact --reset-raw ;;
+            purge-strategy)
+              if [ -z "$PURGE_STRATEGY" ]; then
+                echo "purge-strategy needs the purge_strategy input."; exit 1
+              fi
+              sc purge-strategy --strategy "$PURGE_STRATEGY" --yes ;;
+            *) echo "Unknown task: $TASK"; exit 1 ;;
+          esac

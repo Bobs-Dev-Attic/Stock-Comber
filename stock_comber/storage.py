@@ -35,6 +35,26 @@ try:
 except (TypeError, ValueError):
     _SETTINGS_TTL = 30.0
 
+# DSNs whose schema this process has already ensured. ``get_storage()`` builds a
+# new object on every call, so without this each request re-ran the whole DDL
+# script several times over.
+_SCHEMA_READY: "set[str]" = set()
+
+# How much history to keep. Mirrors ``config.storage.retention``; the newest
+# result per (ticker, strategy) is always kept, whatever its age.
+DEFAULT_RETENTION = {
+    "runs_days": 30,
+    "min_runs": 40,      # /api/signals and the History tab look this far back
+    "audit_days": 14,
+    "searches_days": 90,
+    "queue_days": 30,
+}
+
+# Every table that grows with use, cheapest to rewrite first: on a full database
+# each rewrite frees the headroom the next one needs.
+_GROWING_TABLES = ("searches", "analysis_queue", "api_audit",
+                   "raw_fundamentals", "screen_runs", "screen_results")
+
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS screen_runs (
     id            BIGSERIAL PRIMARY KEY,
@@ -142,6 +162,17 @@ CREATE TABLE IF NOT EXISTS api_audit (
 CREATE INDEX IF NOT EXISTS idx_audit_ts ON api_audit(ts DESC);
 CREATE INDEX IF NOT EXISTS idx_audit_client ON api_audit(client, ts DESC);
 """
+
+
+def retention_policy(config: Optional[dict] = None) -> dict:
+    """The effective retention policy: defaults overlaid with config values."""
+    raw = ((config or {}).get("storage") or {}).get("retention") or {}
+    return {k: int(raw.get(k, v)) for k, v in DEFAULT_RETENTION.items()}
+
+
+def _is_disk_full(exc: BaseException) -> bool:
+    """SQLSTATE 53100 — how Neon reports "project size limit exceeded"."""
+    return getattr(exc, "sqlstate", None) == "53100"
 
 
 def _result_row(run_id: Any, r: ScreenResult) -> tuple:
@@ -271,6 +302,19 @@ class NullStorage:
     def recently_screened(self, days: int) -> set:
         return set()
 
+    # -- maintenance (no-op) --
+    def storage_report(self) -> dict:
+        return {"database_bytes": 0, "tables": []}
+
+    def prune(self, policy: Optional[dict] = None, dry_run: bool = True) -> dict:
+        return {}
+
+    def compact(self) -> list[dict]:
+        return []
+
+    def reset_raw(self) -> None:
+        return None
+
 
 class PostgresStorage:
     """Postgres-backed persistence (psycopg 3). Connections are per-operation,
@@ -287,12 +331,22 @@ class PostgresStorage:
         return psycopg.connect(self.dsn, connect_timeout=10)
 
     def _ensure_schema(self, conn) -> None:
-        if self._schema_ready:
+        if self._schema_ready or self.dsn in _SCHEMA_READY:
             return
-        with conn.cursor() as cur:
-            cur.execute(SCHEMA)
-        conn.commit()
+        try:
+            with conn.cursor() as cur:
+                cur.execute(SCHEMA)
+            conn.commit()
+        except Exception as exc:
+            if not _is_disk_full(exc):
+                raise
+            # A full database can't create objects but can still serve reads and
+            # deletes, so don't let DDL take every endpoint down with it.
+            conn.rollback()
+            log.error("database is full; schema not updated: %s", exc)
+            return
         self._schema_ready = True
+        _SCHEMA_READY.add(self.dsn)
 
     def save_run(self, results: list[ScreenResult],
                  companies: Optional[dict] = None,
@@ -319,6 +373,15 @@ class PostgresStorage:
                         [_result_row(run_id, r) for r in results],
                     )
                 if companies:
+                    # Keep one raw snapshot per ticker, not one per run: replace
+                    # the superseded rows. A snapshot without Finnhub data must
+                    # not evict the ticker's last news-sentiment snapshot.
+                    enriched = [c.ticker for c in companies.values()
+                                if getattr(c, "extra", None)]
+                    cur.execute(
+                        "DELETE FROM raw_fundamentals WHERE ticker = ANY(%s) "
+                        "AND (finnhub IS NULL OR ticker = ANY(%s))",
+                        ([c.ticker for c in companies.values()], enriched))
                     cur.executemany(
                         "INSERT INTO raw_fundamentals (run_id, ticker, cik, "
                         "annuals, quote, finnhub) VALUES (%s,%s,%s,%s,%s,%s)",
@@ -685,6 +748,139 @@ class PostgresStorage:
                     "AND COALESCE(run.meta->>'source','') NOT IN ('manual','queue')",
                     (float(days),))
                 return {r[0].upper() for r in cur.fetchall() if r[0]}
+
+    # -- maintenance -----------------------------------------------------
+    def storage_report(self) -> dict:
+        """On-disk size (incl. indexes + TOAST) and row count of every table that
+        grows with use. Read-only: works on a full database."""
+        tables = []
+        with self._connect() as conn:
+            with conn.cursor() as cur:
+                cur.execute("SELECT pg_database_size(current_database())")
+                total = cur.fetchone()[0]
+                for t in _GROWING_TABLES:
+                    size = self._table_size(cur, t)
+                    if size is None:   # table doesn't exist yet
+                        continue
+                    cur.execute(f"SELECT count(*) FROM {t}")  # constant name
+                    tables.append({"table": t, "bytes": size,
+                                   "rows": cur.fetchone()[0]})
+        return {"database_bytes": total, "tables": tables}
+
+    def prune(self, policy: Optional[dict] = None, dry_run: bool = True) -> dict:
+        """Delete history outside the retention policy; returns rows per table.
+
+        Always kept: the newest result per (ticker, strategy) — so the Full list
+        and Fund X-ray never lose a company — the newest ``min_runs`` runs, the
+        newest raw snapshot per ticker, and unfinished queue items. Settings,
+        theses and the universe catalog are never touched. ``dry_run`` performs
+        the same deletes and rolls them back, so its counts are exact.
+        """
+        p = {**DEFAULT_RETENTION, **(policy or {})}
+        old_runs = (
+            "SELECT id FROM screen_runs "
+            "WHERE created_at < now() - make_interval(days => %(runs_days)s) "
+            "AND id NOT IN (SELECT id FROM screen_runs "
+            "               ORDER BY created_at DESC, id DESC LIMIT %(min_runs)s)")
+        steps = [
+            ("screen_results",
+             "DELETE FROM screen_results WHERE id IN (SELECT id FROM ("
+             "  SELECT sr.id, sr.run_id, row_number() OVER ("
+             "    PARTITION BY sr.ticker, sr.strategy "
+             "    ORDER BY r.created_at DESC, sr.id DESC) AS rn "
+             "  FROM screen_results sr JOIN screen_runs r ON r.id = sr.run_id) x "
+             f"WHERE x.rn > 1 AND x.run_id IN ({old_runs}))"),
+            ("raw_fundamentals",
+             "DELETE FROM raw_fundamentals WHERE id IN (SELECT id FROM ("
+             "  SELECT id, row_number() OVER ("
+             "    PARTITION BY ticker, (finnhub IS NULL) ORDER BY id DESC) AS rn "
+             "  FROM raw_fundamentals) x WHERE x.rn > 1)"),
+            ("screen_runs",
+             f"DELETE FROM screen_runs WHERE id IN ({old_runs}) "
+             "AND id NOT IN (SELECT run_id FROM screen_results) "
+             "AND id NOT IN (SELECT run_id FROM raw_fundamentals)"),
+            ("api_audit",
+             "DELETE FROM api_audit "
+             "WHERE ts < now() - make_interval(days => %(audit_days)s)"),
+            ("searches",
+             "DELETE FROM searches "
+             "WHERE created_at < now() - make_interval(days => %(searches_days)s)"),
+            ("analysis_queue",
+             "DELETE FROM analysis_queue WHERE status IN ('done', 'error') "
+             "AND updated_at < now() - make_interval(days => %(queue_days)s)"),
+        ]
+        deleted: dict[str, int] = {}
+        with self._connect() as conn:
+            self._ensure_schema(conn)
+            with conn.cursor() as cur:
+                for table, sql in steps:
+                    cur.execute(sql, p)
+                    deleted[table] = cur.rowcount
+            if dry_run:
+                conn.rollback()
+            else:
+                conn.commit()
+        return deleted
+
+    def compact(self) -> list[dict]:
+        """Return deleted rows' space to the database (``VACUUM FULL``).
+
+        A rewrite briefly needs room for the table's live rows. Where a full
+        database has none, fall back to a plain ``VACUUM`` (``mode`` "plain"): its
+        free space becomes reusable, so writes resume. On a completely full disk
+        even that can fail ("skipped"); such tables are retried after the others,
+        in case those freed enough room."""
+        out: dict[str, dict] = {}
+        with self._connect() as conn:
+            conn.autocommit = True   # VACUUM can't run inside a transaction
+            with conn.cursor() as cur:
+                for t in _GROWING_TABLES:
+                    before = self._table_size(cur, t)
+                    if before is not None:
+                        out[t] = {"table": t, "mode": "skipped", "before": before}
+                for _ in range(2):
+                    for t, item in out.items():
+                        if item["mode"] == "full":
+                            continue
+                        for mode, options in (("full", "FULL, ANALYZE"),
+                                              ("plain", "ANALYZE")):
+                            try:
+                                cur.execute(f"VACUUM ({options}) {t}")  # constants
+                                item["mode"] = mode
+                                break
+                            except Exception as exc:
+                                if not _is_disk_full(exc):
+                                    raise
+                for t, item in out.items():
+                    item["after"] = self._table_size(cur, t)
+        return list(out.values())
+
+    @staticmethod
+    def _table_size(cur, table: str) -> Optional[int]:
+        cur.execute("SELECT pg_total_relation_size(to_regclass(%s))", (table,))
+        return cur.fetchone()[0]
+
+    def reset_raw(self, attempts: int = 10, wait: float = 3.0) -> None:
+        """Drop and recreate ``raw_fundamentals`` — the escape hatch when the
+        database is too full for :meth:`compact` to rewrite anything. DROP needs
+        no free space. The data is re-fetched the next time a ticker is analysed;
+        until then only the Analytics news-sentiment chart is emptier."""
+        with self._connect() as conn:
+            with conn.cursor() as cur:
+                cur.execute("DROP TABLE IF EXISTS raw_fundamentals")
+            conn.commit()
+            self._schema_ready = False
+            _SCHEMA_READY.discard(self.dsn)
+            # A hosted database can take a moment to notice the freed space.
+            for i in range(attempts):
+                self._ensure_schema(conn)
+                if self._schema_ready:
+                    return
+                if i < attempts - 1:
+                    time.sleep(wait)
+        raise RuntimeError(
+            "raw_fundamentals was dropped but the database still reports it is "
+            "full; the table is recreated automatically once there is room")
 
     # -- settings --------------------------------------------------------
     def get_settings(self) -> dict:

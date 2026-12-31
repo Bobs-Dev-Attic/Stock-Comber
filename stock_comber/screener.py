@@ -92,6 +92,7 @@ class Screener:
             ]
             if self.finnhub is not None:
                 self.price_sources.append(self.finnhub)
+        self._throttled: "set[int]" = set()   # sources that returned 429
         # Back-compat alias.
         self.stooq = stooq or (self.price_sources[-1] if self.price_sources else None)
         # Companies fetched during the most recent run(), for persistence. When
@@ -110,9 +111,18 @@ class Screener:
             return Quote(ticker=str(ticker)[:10].upper())
         last = Quote(ticker=ticker.upper())
         for src in self.price_sources:
+            if id(src) in self._throttled:
+                continue
             try:
                 quote = src.fetch_quote(ticker)
             except Exception as exc:
+                # Out of quota: every further call this run would fail too, so
+                # stop asking and let the next source take over.
+                if getattr(getattr(exc, "response", None), "status_code", None) == 429:
+                    self._throttled.add(id(src))
+                    log.warning("price source %s is rate limited; skipping it for "
+                                "the rest of this run", type(src).__name__)
+                    continue
                 log.warning("price source %s failed for %s: %s",
                             type(src).__name__, ticker, exc)
                 continue

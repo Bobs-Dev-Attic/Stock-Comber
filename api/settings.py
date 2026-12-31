@@ -80,6 +80,7 @@ def _status(cfg: dict | None = None):
 
 
 from stock_comber.apiguard import guard  # noqa: E402
+from stock_comber.schedule import HOSTED_SCHEDULING  # noqa: E402
 
 
 class handler(BaseHTTPRequestHandler):
@@ -98,6 +99,7 @@ class handler(BaseHTTPRequestHandler):
             schedule_configured = False
         # Compute key status from the real config, then hide secret values.
         self._json(200, {"config": _redact(cfg), "schedule_configured": schedule_configured,
+                         "hosted_schedule": HOSTED_SCHEDULING,
                          **_status(cfg)})
 
     def do_POST(self):

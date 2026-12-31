@@ -1,5 +1,22 @@
 # Release notes
 
+## v0.101.0 — On-demand runs and bounded storage (2026-12-31)
+
+The database reached its 1 GB limit on 2026-12-31, after which runs were computed but not saved.
+This release turns scheduled runs off and stops storage growing without limit.
+
+**After deploying, free the space once:** GitHub → Actions → **Maintenance** → Run workflow:
+1. `report` — see what is using space.
+2. `prune-dry-run` — see exactly what would be deleted.
+3. `prune-and-compact` — delete it and return the space. If it reports that the database is too full
+   to compact, run `prune-and-compact-reset-raw`.
+
+Kept: the newest result for every company and strategy, every run from the last 30 days (at least
+the newest 40), and all settings, jobs, portfolios and theses. Older runs keep only results that are
+still the newest for their company, so exporting an old run by id can return a partial run or none.
+
+To run a screen, use Actions → **Scheduled screen** → Run workflow.
+
 ## v0.100.0 — Every Analysis-history row opens an analysis (2026-08-24)
 
 Follow-up to v0.99.0: history rows saved before that release have no stored read-out, and were

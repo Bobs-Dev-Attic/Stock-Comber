@@ -76,3 +76,29 @@ def test_price_chain_all_fail_returns_priceless_quote(config):
     q = _screener([_Src(None), _Boom()], config).fetch_price("AAPL")
     assert q.price is None
     assert q.ticker == "AAPL"
+
+
+def test_rate_limited_price_source_is_skipped_for_the_rest_of_the_run(config):
+    """A 429 means the quota is spent: ask once, then use the fallback."""
+    from stock_comber.models import Quote
+    from stock_comber.screener import Screener
+
+    class TooMany(Exception):
+        class response:
+            status_code = 429
+
+    class Limited:
+        calls = 0
+
+        def fetch_quote(self, ticker):
+            self.calls += 1
+            raise TooMany()
+
+    class Fallback:
+        def fetch_quote(self, ticker):
+            return Quote(ticker=ticker, price=5.0)
+
+    limited = Limited()
+    s = Screener(config, price_sources=[limited, Fallback()])
+    assert [s.fetch_price(t).price for t in ("AAA", "BBB", "CCC")] == [5.0] * 3
+    assert limited.calls == 1

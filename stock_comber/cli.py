@@ -78,6 +78,17 @@ def _build_parser() -> argparse.ArgumentParser:
                     help="Strategy whose results to delete (e.g. 'custom').")
     pp.add_argument("--yes", action="store_true",
                     help="Confirm the destructive purge (required).")
+
+    sub.add_parser("storage-report", help="Show what is using database space (read-only).")
+
+    psp = sub.add_parser("storage-prune",
+                         help="Delete history outside storage.retention. Dry run without --yes.")
+    psp.add_argument("--yes", action="store_true", help="Actually delete.")
+    psp.add_argument("--compact", action="store_true",
+                     help="With --yes: also return the freed space to the database.")
+    psp.add_argument("--reset-raw", action="store_true",
+                     help="With --yes: first drop all raw fundamentals snapshots "
+                          "(re-fetchable) to make room on a completely full database.")
     return p
 
 
@@ -223,6 +234,8 @@ def cmd_screen(args) -> int:
             except Exception as exc:  # persistence must never fail the screen
                 print(f"Warning: could not store run: {exc}", file=sys.stderr)
 
+    _auto_prune(args, store)
+
     # The heavy Company objects (annuals, quotes, raw payloads) are no longer
     # needed once the run is persisted and the edge attached — release them so
     # report rendering doesn't hold them alongside the results.
@@ -277,7 +290,7 @@ def cmd_schedule_gate(args) -> int:
     workflow can branch on the ``run`` output rather than on failure."""
     import datetime
     import os
-    from .schedule import should_run_now
+    from .schedule import HOSTED_SCHEDULING, should_run_now
     from .storage import get_storage
     cfg = load_config(args.config)
     store = get_storage(cfg)
@@ -297,6 +310,8 @@ def cmd_schedule_gate(args) -> int:
         last_run = None
     now = datetime.datetime.now(datetime.timezone.utc)
     run, reason = should_run_now(stored, now, last_run)
+    if not HOSTED_SCHEDULING:
+        run, reason = False, "hosted scheduling is turned off (schedule.HOSTED_SCHEDULING)"
     print(f"schedule-gate: run={str(run).lower()} — {reason}")
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
@@ -338,6 +353,7 @@ def cmd_analyze_queue(args) -> int:
             print(f"  {item['ticker']}: error — {item['error']}")
         else:
             print(f"  {item['ticker']}: analysed → run #{item['run_id']}")
+    _auto_prune(args, store)
     return 0
 
 
@@ -359,6 +375,86 @@ def cmd_purge_strategy(args) -> int:
     out = store.delete_results_by_strategy(strat)
     print(f"Purged {out['results_deleted']} {strat!r} result(s); "
           f"removed {out['empty_runs_deleted']} now-empty run(s).")
+    return 0
+
+
+def _auto_prune(args, store) -> None:
+    """Apply the retention policy after a run, when opted in. Never raises.
+
+    Reads the config file alone, not the DB-merged settings: /api/settings takes
+    anonymous writes, which must not be able to trigger or widen a deletion."""
+    cfg = load_config(getattr(args, "config", None))
+    if not cfg["storage"].get("auto_prune") or not getattr(store, "enabled", False):
+        return
+    from .storage import retention_policy
+    try:
+        removed = sum(store.prune(retention_policy(cfg), dry_run=False).values())
+        print(f"Auto-prune: removed {removed} expired row(s).")
+    except Exception as exc:
+        print(f"Warning: auto-prune failed: {exc}", file=sys.stderr)
+
+
+def _mb(n: int) -> str:
+    return f"{n / 1048576:,.1f} MB"
+
+
+def _print_storage_report(store) -> None:
+    rep = store.storage_report()
+    print(f"Database size: {_mb(rep['database_bytes'])}")
+    for t in sorted(rep["tables"], key=lambda t: -t["bytes"]):
+        print(f"  {t['table']:<18}{_mb(t['bytes']):>12}{t['rows']:>12,} rows")
+
+
+def cmd_storage_report(args) -> int:
+    from .storage import get_storage
+    store = get_storage(load_config(args.config))
+    if not getattr(store, "enabled", False):
+        print("No database configured (set DATABASE_URL).", file=sys.stderr)
+        return 0
+    _print_storage_report(store)
+    return 0
+
+
+def cmd_storage_prune(args) -> int:
+    from .config import _validate_storage
+    from .storage import get_storage, retention_policy
+    if (args.compact or args.reset_raw) and not args.yes:
+        print("--compact and --reset-raw need --yes.", file=sys.stderr)
+        return 2
+    cfg = load_config(args.config)   # file only — see _auto_prune
+    problems = _validate_storage(cfg.get("storage"))
+    if problems:
+        print("Refusing to prune: " + "; ".join(problems), file=sys.stderr)
+        return 2
+    store = get_storage(cfg)
+    if not getattr(store, "enabled", False):
+        print("No database configured (set DATABASE_URL); nothing to prune.",
+              file=sys.stderr)
+        return 0
+    policy = retention_policy(cfg)
+    print("Retention: " + ", ".join(f"{k}={v}" for k, v in policy.items()))
+    _print_storage_report(store)
+    if args.reset_raw:
+        store.reset_raw()
+        print("Dropped and recreated raw_fundamentals.")
+    deleted = store.prune(policy, dry_run=not args.yes)
+    print("Deleted:" if args.yes else "Dry run — would delete:")
+    for table, n in deleted.items():
+        print(f"  {table:<18}{n:>12,} rows")
+    if args.compact:
+        print("Compacted:")
+        notes = {"full": "", "plain": "  (no room to rewrite; space is reusable)",
+                 "skipped": "  (SKIPPED: no free space at all)"}
+        done = store.compact()
+        for c in done:
+            print(f"  {c['table']:<18}{_mb(c['before']):>12} → {_mb(c['after'])}{notes[c['mode']]}")
+        if any(c["mode"] == "skipped" for c in done):
+            print("The database is too full to compact. Rerun with --reset-raw.",
+                  file=sys.stderr)
+            _print_storage_report(store)
+            return 1
+    if args.yes:
+        _print_storage_report(store)
     return 0
 
 
@@ -476,6 +572,7 @@ def cmd_run_jobs(args) -> int:
         except Exception as exc:  # never let one job sink the rest
             print(f"  job {job.get('name')!r} failed: {exc}", file=sys.stderr)
     print(f"Ran {ran} of {len(jobs)} saved custom job(s).")
+    _auto_prune(args, store)
     return 0
 
 
@@ -490,6 +587,8 @@ COMMANDS = {
     "check-theses": cmd_check_theses,
     "run-jobs": cmd_run_jobs,
     "purge-strategy": cmd_purge_strategy,
+    "storage-report": cmd_storage_report,
+    "storage-prune": cmd_storage_prune,
 }
 
 
