@@ -1,60 +1,60 @@
 # Stock-Comber screening report
 
-_Generated 2026-12-31 01:38 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
+_Generated 2026-12-31 08:18 UTC_ · strategies: **graham, buffett, piotroski, greenblatt, lynch, netnet, custom**
 
-Screened **75** companies · **33** strategy matches passed.
+Screened **75** companies · **20** strategy matches passed.
 
 | Ticker | Company | Strategy | Pass | Score | Price | P/E | P/B | ROE% | Curr | D/E | Vol | Edge% |
 |--------|---------|----------|:----:|------:|------:|----:|----:|-----:|-----:|----:|----:|------:|
-| AIT | APPLIED INDUSTRIAL TECHNOLOG | piotroski | ✅ | 78% | 289 | 26.41 | 5.88 | 22.27 | 2.58 | 0.62 | 248,989 | — |
-| AIT | APPLIED INDUSTRIAL TECHNOLOG | lynch | ✅ | 75% | 289 | 26.41 | 5.88 | 22.27 | 2.58 | 0.62 | 248,989 | — |
-| GGG | GRACO INC. | piotroski | ✅ | 89% | 70.15 | 22.78 | 4.47 | 19.66 | 3.15 | — | 2M | — |
-| GGG | GRACO INC. | buffett | ✅ | 83% | 70.15 | 22.78 | 4.47 | 19.66 | 3.15 | — | 2M | — |
-| WLDN | WILLDAN GROUP, INC. | piotroski | ✅ | 78% | 73.04 | 20.93 | 3.61 | 17.24 | 1.56 | 0.79 | 103,076 | — |
-| JKHY | JACK HENRY & ASSOCIATES, INC | buffett | ✅ | 83% | 155 | 22.19 | 5.44 | 24.50 | 1.17 | 0.53 | 558,428 | — |
-| JKHY | JACK HENRY & ASSOCIATES, INC | piotroski | ✅ | 78% | 155 | 22.19 | 5.44 | 24.50 | 1.17 | 0.53 | 558,428 | — |
-| GPK | Graphic Packaging Holding Co | lynch | ✅ | 75% | 10.56 | 7.14 | 0.95 | 13.31 | 1.30 | — | 6M | — |
-| JOE | The St. Joe Company | piotroski | ✅ | 89% | 62.38 | 31.35 | 4.72 | 15.09 | — | 0.97 | 125,285 | — |
-| HOMB | HOME BANCSHARES, INC. | lynch | ✅ | 75% | 25.25 | 10.48 | 1.16 | 11.06 | — | 4.33 | 1M | — |
-| MEDP | Medpace Holdings, Inc. | buffett | ✅ | 83% | 647 | 42.31 | 41.59 | 98.27 | 0.74 | 3.30 | 127,773 | — |
-| MEDP | Medpace Holdings, Inc. | piotroski | ✅ | 78% | 647 | 42.31 | 41.59 | 98.27 | 0.74 | 3.30 | 127,773 | — |
+| AWI | ARMSTRONG WORLD INDUSTRIES,  | piotroski | ✅ | 100% | 177 | 24.93 | 8.54 | 34.27 | 1.46 | — | 215,687 | — |
+| SFM | Sprouts Farmers Market, Inc. | greenblatt | ✅ | 100% | 48.52 | 9.14 | 3.41 | 37.32 | 0.93 | 1.96 | 2M | — |
+| SFM | Sprouts Farmers Market, Inc. | piotroski | ✅ | 78% | 48.52 | 9.14 | 3.41 | 37.32 | 0.93 | 1.96 | 2M | — |
+| MAT | MATTEL INC /DE/ | lynch | ✅ | 75% | 13.72 | 11.06 | 1.98 | 17.80 | 2.15 | — | 4M | — |
+| STRL | STERLING INFRASTRUCTURE, INC | buffett | ✅ | 83% | 286 | 30.45 | 7.97 | 26.17 | 1.01 | 1.38 | 714,433 | — |
+| STRL | STERLING INFRASTRUCTURE, INC | lynch | ✅ | 75% | 286 | 30.45 | 7.97 | 26.17 | 1.01 | 1.38 | 714,433 | — |
+| BYND | BEYOND MEAT, INC. | greenblatt | ✅ | 100% | 5.29 | — | — | -21,968 | 4.56 | — | 2M | — |
+| FIVE | Five Below, Inc. | piotroski | ✅ | 100% | 165 | 25.54 | 4.18 | 16.35 | 2.01 | 1.25 | 869,154 | — |
 | NYT | THE NEW YORK TIMES COMPANY | piotroski | ✅ | 100% | 78.73 | 37.67 | 6.36 | 16.85 | 1.54 | — | 895,972 | — |
-| OPY | OPPENHEIMER HOLDINGS INC. | piotroski | ✅ | 78% | 79.65 | 6.11 | 0.92 | 15.08 | — | 2.77 | 61,534 | — |
-| KRT | Karat Packaging Inc. | piotroski | ✅ | 78% | 35.03 | 22.46 | 4.73 | 21.07 | 2.30 | 0.88 | 60,144 | — |
-| PCTY | Paylocity Holding Corporatio | piotroski | ✅ | 89% | 183 | 37.13 | 8.19 | 22.08 | 1.09 | 3.00 | 255,399 | — |
-| AM | ANTERO MIDSTREAM CORPORATION | piotroski | ✅ | 78% | 21.25 | 24.71 | 5.20 | 20.95 | 3.41 | 1.98 | 2M | — |
-| CDRE | CADRE HOLDINGS, INC. | lynch | ✅ | 75% | 31.50 | 30.88 | 4.30 | 13.89 | 3.50 | 1.42 | 222,540 | — |
-| GBX | GREENBRIER COMPANIES INC | lynch | ✅ | 75% | 32.44 | 13.03 | 0.66 | 5.02 | — | — | 254,278 | — |
-| RH | RH | greenblatt | ✅ | 100% | 52.31 | 8.29 | 17.08 | 206 | 1.19 | 78.80 | 2M | — |
-| RH | RH | piotroski | ✅ | 89% | 52.31 | 8.29 | 17.08 | 206 | 1.19 | 78.80 | 2M | — |
-| PACS | PACS Group, Inc. | piotroski | ✅ | 89% | 50.53 | 41.42 | 8.36 | 20.23 | 1.07 | 4.89 | 315,209 | — |
-| ACTG | ACACIA RESEARCH CORP | piotroski | ✅ | 89% | 4.00 | 18.18 | 0.72 | 3.99 | 9.18 | 0.34 | 136,958 | — |
-| FIGS | FIGS, Inc. | piotroski | ✅ | 89% | 20.79 | 109 | 8.53 | 7.83 | 4.94 | 0.33 | 9M | — |
-| SITE | SiteOne Landscape Supply, In | piotroski | ✅ | 89% | 110 | 32.74 | 3.00 | 9.15 | 2.47 | 0.93 | 306,747 | — |
-| ARLO | ARLO TECHNOLOGIES, INC. | piotroski | ✅ | 78% | 14.72 | 105 | 12.68 | 11.68 | 1.51 | 1.43 | 528,259 | — |
-| SPHR | SPHERE ENTERTAINMENT CO. | piotroski | ✅ | 78% | 142 | 191 | 2.87 | 1.50 | 1.09 | 0.89 | 650,073 | — |
-| DKNG | DRAFTKINGS INC. | piotroski | ✅ | 89% | 17.35 | — | 13.63 | 0.59 | 1.03 | 6.18 | 8M | — |
-| BNED | BARNES & NOBLE EDUCATION, IN | piotroski | ✅ | 89% | 16.21 | 33.08 | 1.91 | 5.73 | 1.71 | 1.51 | 507,609 | — |
-| SHC | SOTERA HEALTH COMPANY | piotroski | ✅ | 78% | 17.16 | 63.56 | 8.11 | 12.86 | 2.46 | 4.38 | 1M | — |
-| SWK | STANLEY BLACK & DECKER, INC. | piotroski | ✅ | 89% | 99.36 | 37.49 | 1.67 | 4.44 | 1.14 | — | 1M | — |
-| SMTC | SEMTECH CORP | piotroski | ✅ | 78% | 107 | — | 17.17 | -7.34 | 2.37 | — | 822,233 | — |
-| ORN | ORION GROUP HOLDINGS, INC. | piotroski | ✅ | 78% | 7.21 | 120 | 1.80 | 1.56 | 1.36 | 1.61 | 198,837 | — |
-| WLFC | WILLIS LEASE FINANCE CORP | graham | ▫️ | 78% | 40.64 | 2.64 | 0.43 | 17.18 | — | 4.85 | 248,481 | — |
-| WLFC | WILLIS LEASE FINANCE CORP | buffett | ▫️ | 67% | 40.64 | 2.64 | 0.43 | 17.18 | — | 4.85 | 248,481 | — |
-| WLFC | WILLIS LEASE FINANCE CORP | greenblatt | ▫️ | 67% | 40.64 | 2.64 | 0.43 | 17.18 | — | 4.85 | 248,481 | — |
-| WLFC | WILLIS LEASE FINANCE CORP | piotroski | ▫️ | 56% | 40.64 | 2.64 | 0.43 | 17.18 | — | 4.85 | 248,481 | — |
-| WLFC | WILLIS LEASE FINANCE CORP | lynch | ▫️ | 50% | 40.64 | 2.64 | 0.43 | 17.18 | — | 4.85 | 248,481 | — |
-| WLFC | WILLIS LEASE FINANCE CORP | netnet | ▫️ | 25% | 40.64 | 2.64 | 0.43 | 17.18 | — | 4.85 | 248,481 | — |
-| WLFC | WILLIS LEASE FINANCE CORP | custom | ▫️ | 0% | 40.64 | 2.64 | 0.43 | 17.18 | — | 4.85 | 248,481 | — |
-| AIT | APPLIED INDUSTRIAL TECHNOLOG | graham | ▫️ | 67% | 289 | 26.41 | 5.88 | 22.27 | 2.58 | 0.62 | 248,989 | — |
-| AIT | APPLIED INDUSTRIAL TECHNOLOG | buffett | ▫️ | 67% | 289 | 26.41 | 5.88 | 22.27 | 2.58 | 0.62 | 248,989 | — |
-| AIT | APPLIED INDUSTRIAL TECHNOLOG | netnet | ▫️ | 50% | 289 | 26.41 | 5.88 | 22.27 | 2.58 | 0.62 | 248,989 | — |
-| AIT | APPLIED INDUSTRIAL TECHNOLOG | greenblatt | ▫️ | 33% | 289 | 26.41 | 5.88 | 22.27 | 2.58 | 0.62 | 248,989 | — |
-| AIT | APPLIED INDUSTRIAL TECHNOLOG | custom | ▫️ | 0% | 289 | 26.41 | 5.88 | 22.27 | 2.58 | 0.62 | 248,989 | — |
-| CRC | California Resources Corp | graham | ▫️ | 67% | 40.82 | 9.84 | 0.97 | 9.88 | 0.89 | — | 796,100 | — |
-| CRC | California Resources Corp | greenblatt | ▫️ | 67% | 40.82 | 9.84 | 0.97 | 9.88 | 0.89 | — | 796,100 | — |
-| CRC | California Resources Corp | piotroski | ▫️ | 44% | 40.82 | 9.84 | 0.97 | 9.88 | 0.89 | — | 796,100 | — |
-| CRC | California Resources Corp | buffett | ▫️ | 33% | 40.82 | 9.84 | 0.97 | 9.88 | 0.89 | — | 796,100 | — |
-| CRC | California Resources Corp | lynch | ▫️ | 25% | 40.82 | 9.84 | 0.97 | 9.88 | 0.89 | — | 796,100 | — |
+| STRA | Strategic Education, Inc. | graham | ✅ | 89% | 49.81 | 9.21 | 0.71 | 7.69 | 1.27 | 0.24 | 129,658 | — |
+| STRA | Strategic Education, Inc. | piotroski | ✅ | 89% | 49.81 | 9.21 | 0.71 | 7.69 | 1.27 | 0.24 | 129,658 | — |
+| CAVA | CAVA Group, Inc. | lynch | ✅ | 75% | 54.48 | 101 | 8.26 | 8.18 | 2.65 | 0.74 | 2M | — |
+| PGC | PEAPACK-GLADSTONE FINANCIAL  | piotroski | ✅ | 78% | 36.22 | 17.25 | 0.98 | 5.67 | — | 10.43 | 169,776 | — |
+| CCK | CROWN HOLDINGS, INC. | piotroski | ✅ | 89% | 121 | 18.93 | 4.66 | 24.61 | 1.03 | — | 508,574 | — |
+| VMD | Viemed Healthcare, Inc. | piotroski | ✅ | 78% | 9.18 | 24.81 | 2.65 | 10.55 | 1.18 | 0.39 | 121,787 | — |
+| AMCR | Amcor plc | piotroski | ✅ | 89% | 40.72 | 17.11 | 1.60 | 9.38 | 1.25 | 2.15 | 2M | — |
+| MYE | Myers Industries, Inc. | piotroski | ✅ | 78% | 27.69 | 29.77 | 3.53 | 11.87 | 1.67 | 1.89 | 208,212 | — |
+| VFC | V. F. CORPORATION | piotroski | ✅ | 89% | 17.33 | 27.08 | 3.71 | 13.78 | 1.84 | 4.02 | 6M | — |
+| DAR | DARLING INGREDIENTS INC. | piotroski | ✅ | 78% | 48.17 | 124 | 1.63 | 1.33 | 1.50 | 1.16 | 2M | — |
+| MNRO | MONRO, INC. | piotroski | ✅ | 78% | 7.16 | 239 | 0.36 | 0.37 | 0.46 | 1.65 | 1M | — |
+| UROY | URANIUM ROYALTY CORP. | graham | ▫️ | 67% | 2.23 | 7.69 | 0.99 | 12.87 | 5.94 | 0.19 | 5M | — |
+| UROY | URANIUM ROYALTY CORP. | greenblatt | ▫️ | 67% | 2.23 | 7.69 | 0.99 | 12.87 | 5.94 | 0.19 | 5M | — |
+| UROY | URANIUM ROYALTY CORP. | lynch | ▫️ | 50% | 2.23 | 7.69 | 0.99 | 12.87 | 5.94 | 0.19 | 5M | — |
+| UROY | URANIUM ROYALTY CORP. | netnet | ▫️ | 50% | 2.23 | 7.69 | 0.99 | 12.87 | 5.94 | 0.19 | 5M | — |
+| UROY | URANIUM ROYALTY CORP. | buffett | ▫️ | 33% | 2.23 | 7.69 | 0.99 | 12.87 | 5.94 | 0.19 | 5M | — |
+| UROY | URANIUM ROYALTY CORP. | piotroski | ▫️ | 33% | 2.23 | 7.69 | 0.99 | 12.87 | 5.94 | 0.19 | 5M | — |
+| UROY | URANIUM ROYALTY CORP. | custom | ▫️ | 0% | 2.23 | 7.69 | 0.99 | 12.87 | 5.94 | 0.19 | 5M | — |
+| JCAP | Jefferson Capital, Inc. / DE | greenblatt | ▫️ | 67% | 19.13 | 3.39 | 1.21 | 39.48 | — | 3.38 | 383,701 | — |
+| JCAP | Jefferson Capital, Inc. / DE | graham | ▫️ | 44% | 19.13 | 3.39 | 1.21 | 39.48 | — | 3.38 | 383,701 | — |
+| JCAP | Jefferson Capital, Inc. / DE | buffett | ▫️ | 33% | 19.13 | 3.39 | 1.21 | 39.48 | — | 3.38 | 383,701 | — |
+| JCAP | Jefferson Capital, Inc. / DE | piotroski | ▫️ | 33% | 19.13 | 3.39 | 1.21 | 39.48 | — | 3.38 | 383,701 | — |
+| JCAP | Jefferson Capital, Inc. / DE | lynch | ▫️ | 25% | 19.13 | 3.39 | 1.21 | 39.48 | — | 3.38 | 383,701 | — |
+| JCAP | Jefferson Capital, Inc. / DE | netnet | ▫️ | 25% | 19.13 | 3.39 | 1.21 | 39.48 | — | 3.38 | 383,701 | — |
+| JCAP | Jefferson Capital, Inc. / DE | custom | ▫️ | 0% | 19.13 | 3.39 | 1.21 | 39.48 | — | 3.38 | 383,701 | — |
+| AWI | ARMSTRONG WORLD INDUSTRIES,  | buffett | ▫️ | 67% | 177 | 24.93 | 8.54 | 34.27 | 1.46 | — | 215,687 | — |
+| AWI | ARMSTRONG WORLD INDUSTRIES,  | greenblatt | ▫️ | 67% | 177 | 24.93 | 8.54 | 34.27 | 1.46 | — | 215,687 | — |
+| AWI | ARMSTRONG WORLD INDUSTRIES,  | graham | ▫️ | 33% | 177 | 24.93 | 8.54 | 34.27 | 1.46 | — | 215,687 | — |
+| AWI | ARMSTRONG WORLD INDUSTRIES,  | lynch | ▫️ | 25% | 177 | 24.93 | 8.54 | 34.27 | 1.46 | — | 215,687 | — |
+| AWI | ARMSTRONG WORLD INDUSTRIES,  | netnet | ▫️ | 25% | 177 | 24.93 | 8.54 | 34.27 | 1.46 | — | 215,687 | — |
+| AWI | ARMSTRONG WORLD INDUSTRIES,  | custom | ▫️ | 0% | 177 | 24.93 | 8.54 | 34.27 | 1.46 | — | 215,687 | — |
+| APOS | APOLLO GLOBAL MANAGEMENT, IN | greenblatt | ▫️ | 67% | 24.52 | 4.43 | 0.62 | 14.96 | — | 17.93 | 74,223 | — |
+| APOS | APOLLO GLOBAL MANAGEMENT, IN | graham | ▫️ | 56% | 24.52 | 4.43 | 0.62 | 14.96 | — | 17.93 | 74,223 | — |
+| APOS | APOLLO GLOBAL MANAGEMENT, IN | piotroski | ▫️ | 56% | 24.52 | 4.43 | 0.62 | 14.96 | — | 17.93 | 74,223 | — |
+| APOS | APOLLO GLOBAL MANAGEMENT, IN | lynch | ▫️ | 25% | 24.52 | 4.43 | 0.62 | 14.96 | — | 17.93 | 74,223 | — |
+| APOS | APOLLO GLOBAL MANAGEMENT, IN | netnet | ▫️ | 25% | 24.52 | 4.43 | 0.62 | 14.96 | — | 17.93 | 74,223 | — |
+| APOS | APOLLO GLOBAL MANAGEMENT, IN | buffett | ▫️ | 17% | 24.52 | 4.43 | 0.62 | 14.96 | — | 17.93 | 74,223 | — |
+| APOS | APOLLO GLOBAL MANAGEMENT, IN | custom | ▫️ | 0% | 24.52 | 4.43 | 0.62 | 14.96 | — | 17.93 | 74,223 | — |
+| SFM | Sprouts Farmers Market, Inc. | buffett | ▫️ | 67% | 48.52 | 9.14 | 3.41 | 37.32 | 0.93 | 1.96 | 2M | — |
+| SFM | Sprouts Farmers Market, Inc. | graham | ▫️ | 56% | 48.52 | 9.14 | 3.41 | 37.32 | 0.93 | 1.96 | 2M | — |
+| SFM | Sprouts Farmers Market, Inc. | lynch | ▫️ | 50% | 48.52 | 9.14 | 3.41 | 37.32 | 0.93 | 1.96 | 2M | — |
 
 > Educational tool only — not investment advice. Data from SEC EDGAR and Stooq may be delayed or incomplete.
